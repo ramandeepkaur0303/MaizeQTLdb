@@ -1,0 +1,45 @@
+{
+  "species": "Zea mays (B73 RefGen_v5)",
+  "accession": "E-MTAB-3826",
+  "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-MTAB-3826/Results",
+  "tissues": [
+    {
+      "id": "g5",
+      "label": "Root",
+      "full_label": "root",
+      "group": "Root"
+    },
+    {
+      "id": "g6",
+      "label": "Tassel",
+      "full_label": "tassel",
+      "group": "Flower"
+    },
+    {
+      "id": "g4",
+      "label": "Pollen",
+      "full_label": "pollen",
+      "group": "Flower"
+    },
+    {
+      "id": "g1",
+      "label": "Ear",
+      "full_label": "ear",
+      "group": "Ear"
+    },
+    {
+      "id": "g2",
+      "label": "Embryo",
+      "full_label": "embryo",
+      "group": "Kernel"
+    },
+    {
+      "id": "g3",
+      "label": "Endosperm",
+      "full_label": "endosperm",
+      "group": "Kernel"
+    }
+  ],
+  "total_genes": 43459,
+  "expressed_genes": 28546
+}

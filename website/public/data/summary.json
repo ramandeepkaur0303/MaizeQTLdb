@@ -1,0 +1,172 @@
+{
+  "build_date": "2026-12-25",
+  "species": "Zea mays (Maize / Zea genus)",
+  "reference_genome": "Zm-B73-REFERENCE-NAM-5.0",
+  "chromosomes": [
+    "Chr01",
+    "Chr02",
+    "Chr03",
+    "Chr04",
+    "Chr05",
+    "Chr06",
+    "Chr07",
+    "Chr08",
+    "Chr09",
+    "Chr10"
+  ],
+  "chr_lengths": {
+    "Chr01": 308452471,
+    "Chr02": 243675191,
+    "Chr03": 238017767,
+    "Chr04": 250330460,
+    "Chr05": 226353449,
+    "Chr06": 181357234,
+    "Chr07": 185808916,
+    "Chr08": 182411202,
+    "Chr09": 163004744,
+    "Chr10": 152435371
+  },
+  "counts": {
+    "total_records": 30527,
+    "qtl": 228,
+    "gwas": 30299,
+    "mqtl": 1918,
+    "mqtl_high_conf": 193,
+    "hotspots": 55,
+    "cloned_genes": 25,
+    "reference_genes": 43459,
+    "studies_with_data": 176,
+    "papers_indexed": 1134,
+    "harmonized_traits": 383
+  },
+  "by_chromosome": [
+    {
+      "chromosome": "Chr01",
+      "length_mb": 308.45,
+      "qtl": 39,
+      "gwas": 5253,
+      "mqtl": 311,
+      "hotspots": 7,
+      "genes": 6555
+    },
+    {
+      "chromosome": "Chr02",
+      "length_mb": 243.68,
+      "qtl": 25,
+      "gwas": 3738,
+      "mqtl": 235,
+      "hotspots": 8,
+      "genes": 5291
+    },
+    {
+      "chromosome": "Chr03",
+      "length_mb": 238.02,
+      "qtl": 31,
+      "gwas": 3638,
+      "mqtl": 202,
+      "hotspots": 7,
+      "genes": 4580
+    },
+    {
+      "chromosome": "Chr04",
+      "length_mb": 250.33,
+      "qtl": 17,
+      "gwas": 2776,
+      "mqtl": 196,
+      "hotspots": 3,
+      "genes": 4591
+    },
+    {
+      "chromosome": "Chr05",
+      "length_mb": 226.35,
+      "qtl": 16,
+      "gwas": 3003,
+      "mqtl": 197,
+      "hotspots": 7,
+      "genes": 4960
+    },
+    {
+      "chromosome": "Chr06",
+      "length_mb": 181.36,
+      "qtl": 13,
+      "gwas": 2244,
+      "mqtl": 163,
+      "hotspots": 5,
+      "genes": 3819
+    },
+    {
+      "chromosome": "Chr07",
+      "length_mb": 185.81,
+      "qtl": 33,
+      "gwas": 2452,
+      "mqtl": 144,
+      "hotspots": 5,
+      "genes": 3418
+    },
+    {
+      "chromosome": "Chr08",
+      "length_mb": 182.41,
+      "qtl": 27,
+      "gwas": 2894,
+      "mqtl": 175,
+      "hotspots": 6,
+      "genes": 3924
+    },
+    {
+      "chromosome": "Chr09",
+      "length_mb": 163.0,
+      "qtl": 11,
+      "gwas": 2129,
+      "mqtl": 152,
+      "hotspots": 3,
+      "genes": 3335
+    },
+    {
+      "chromosome": "Chr10",
+      "length_mb": 152.44,
+      "qtl": 16,
+      "gwas": 2172,
+      "mqtl": 143,
+      "hotspots": 4,
+      "genes": 2986
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Kernel & Ear Yield",
+      "total": 13806
+    },
+    {
+      "category": "Plant Architecture & Height",
+      "total": 5936
+    },
+    {
+      "category": "Flowering & Maturity",
+      "total": 4601
+    },
+    {
+      "category": "Agronomic & Physiological",
+      "total": 1955
+    },
+    {
+      "category": "Biotic Stress Resistance",
+      "total": 1275
+    },
+    {
+      "category": "Leaf & Canopy Architecture",
+      "total": 1270
+    },
+    {
+      "category": "Root & Nutrient Efficiency",
+      "total": 1131
+    },
+    {
+      "category": "Kernel Quality & Nutrition",
+      "total": 376
+    },
+    {
+      "category": "Abiotic Stress Tolerance",
+      "total": 177
+    }
+  ]
+}
