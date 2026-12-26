@@ -3,6 +3,9 @@ import { Routes, Route, Navigate, Link, useLocation, useNavigate, useSearchParam
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell, Legend } from 'recharts'
 import { Download, ExternalLink, Filter, Search, Sprout } from 'lucide-react'
 import { dataUrl, fetchCsv, fetchJson } from './lib/data'
+import {
+  ManhattanPage, SyntenyPage, PangenomePage, PedigreePage, LinkageMapsPage, MultiTraitPage,
+} from './pages/SoybeanParityPages'
 
 type Rec = Record<string, string>
 type ExprTuple = [string, number, number, string, number, number, number, number[], string]
@@ -461,7 +464,9 @@ function DownloadsPage() {
 export default function App() {
   const { pathname } = useLocation()
   const nav = [
-    ['/', 'Home'], ['/search', 'Search'], ['/expression', 'Expression'], ['/circos', 'Circos'],
+    ['/', 'Home'], ['/search', 'Search'], ['/manhattan', 'Manhattan'], ['/circos', 'Circos'],
+    ['/expression', 'Expression'], ['/pedigree', 'Pedigree'], ['/pangenome', 'Pangenome'],
+    ['/synteny', 'Synteny'], ['/linkage-maps', 'Linkage Maps'], ['/multi-trait', 'Multi-Trait'],
     ['/trait-atlas', 'Trait Atlas'], ['/genome-map', 'Genome Map'], ['/convert', 'Convert'],
     ['/metaqtl', 'Meta-QTL'], ['/hotspots', 'Hotspots'], ['/genes', 'Cloned Genes'], ['/literature', 'Literature'], ['/downloads', 'Downloads'],
   ]
@@ -481,6 +486,12 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/search" element={<SearchPage />} />
+          <Route path="/manhattan" element={<ManhattanPage />} />
+          <Route path="/pedigree" element={<PedigreePage />} />
+          <Route path="/pangenome" element={<PangenomePage />} />
+          <Route path="/synteny" element={<SyntenyPage />} />
+          <Route path="/linkage-maps" element={<LinkageMapsPage />} />
+          <Route path="/multi-trait" element={<MultiTraitPage />} />
           <Route path="/expression" element={<ExpressionPage />} />
           <Route path="/circos" element={<CircosPage />} />
           <Route path="/trait-atlas" element={<TraitAtlasPage />} />

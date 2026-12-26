@@ -1,0 +1,67 @@
+cultivar,female_parent,male_parent,region_institute,year,group_type,key_traits_genes,source
+Reid Yellow Dent,Gordon Hopkins Red,Little Yellow,USA (Illinois),1847,Founder OPV,Foundational US Corn Belt Dent ancestor,MaizeGDB / USDA
+Lancaster Sure Crop,Landrace OPV,Landrace OPV,USA (Pennsylvania),1860,Non-Stiff Stalk,Foundational Lancaster heterotic group,MaizeGDB / USDA
+Iowa Stiff Stalk Synthetic (BSSS),16-line Stiff Stalk Synthetic,Reid Yellow Dent derived,USA (Iowa State),1933,Stiff Stalk (SS),"Created by G.F. Sprague; source of B14, B37, B73, B84",MaizeGDB / USDA
+Iodent,Reid Yellow Dent (selection),Reid Yellow Dent,USA (Iowa),1920,Iodent (NSS),Early-maturing heterotic pool; source of PH207,MaizeGDB / USDA
+Minnesota 13,Pride of the North,Open-pollinated,USA (Minnesota),1893,Northern Flint/Dent,Cold-adapted northern founder,MaizeGDB / USDA
+B14,Iowa Stiff Stalk Synthetic (BSSS),BSSS C0,USA (Iowa State),1953,Stiff Stalk (SS),Foundational BSSS C0 inbred; ancestor of A632 & LH132,MaizeGDB
+B37,Iowa Stiff Stalk Synthetic (BSSS),BSSS C0,USA (Iowa State),1958,Stiff Stalk (SS),BSSS C0 elite stalk-strength inbred,MaizeGDB
+B73,Iowa Stiff Stalk Synthetic (BSSS),BSSS C5 (HT),USA (Iowa State),1972,Stiff Stalk (SS),Reference Genome (B73 RefGen_v5); most influential inbred ever,MaizeGDB
+B84,Iowa Stiff Stalk Synthetic (BSSS),BSSS C7 (HT),USA (Iowa State),1978,Stiff Stalk (SS),High-yield BSSS C7 line,MaizeGDB
+A632,Mt42,B14*4,USA (Minnesota),1964,Stiff Stalk (SS),Early-maturing B14-derived northern Stiff Stalk,MaizeGDB
+CM105,V3,B14*2,Canada (AAFC),1972,Stiff Stalk (SS),Early cold-tolerant Canadian Stiff Stalk,MaizeGDB
+LH132,B73,H93//B73,USA (Holden's ex-PVP),1983,Stiff Stalk (SS),Major ex-PVP commercial Stiff Stalk female,USDA GRIN ex-PVP
+LH195,LH119,LH132,USA (Holden's ex-PVP),1989,Stiff Stalk (SS),Elite ex-PVP Stiff Stalk line,USDA GRIN ex-PVP
+PHG39,A3G-3-3-1-3,A34-16,USA (Pioneer ex-PVP),1983,Stiff Stalk (SS),Pioneer Stiff Stalk female founder,USDA GRIN ex-PVP
+PHJ40,PHB09,PHB36,USA (Pioneer ex-PVP),1986,Stiff Stalk (SS),Early Pioneer Stiff Stalk inbred,USDA GRIN ex-PVP
+N28,Iowa Stiff Stalk Synthetic (BSSS),BSSS C0,USA (Nebraska),1964,Stiff Stalk (SS),Stalk-strength & heat-tolerant BSSS line,MaizeGDB
+C103,Lancaster Sure Crop,Lancaster Sure Crop,USA (Connecticut),1949,Lancaster (NSS),Key Lancaster inbred; parent of Mo17,MaizeGDB
+CI187-2,Krug,Reid Yellow Dent,USA (USDA),1936,Non-Stiff Stalk,Parent of Mo17,MaizeGDB
+Mo17,CI187-2,C103,USA (Missouri),1964,Lancaster (NSS),Iconic male parent of B73×Mo17 hybrid; CAU2 reference,MaizeGDB
+Oh40B,Lancaster Sure Crop,8-line composite,USA (Ohio),1943,Lancaster (NSS),Parent of Oh43,MaizeGDB
+Oh43,Oh40B,W8,USA (Ohio),1949,Non-Stiff Stalk,NAM founder; major US commercial male ancestor,MaizeGDB
+A619,A171,Oh43*2,USA (Minnesota),1961,Non-Stiff Stalk,Early Oh43 conversion,MaizeGDB
+LH51,Mo17*2,H99,USA (Holden's ex-PVP),1982,Lancaster (NSS),Major ex-PVP Mo17-derived male,USDA GRIN ex-PVP
+LH82,610,LH7,USA (Holden's ex-PVP),1985,Non-Stiff Stalk,Early ex-PVP commercial male,USDA GRIN ex-PVP
+PH207,PHG35,PHG39-rel (Iodent),USA (Pioneer ex-PVP),1983,Iodent (NSS),Landmark Iodent sequenced genome; early dry-down,USDA GRIN ex-PVP
+PHG29,PH848,PH207,USA (Pioneer ex-PVP),1986,Iodent (NSS),Elite Pioneer Iodent male,USDA GRIN ex-PVP
+W22,W25,B10,USA (Wisconsin),1945,Non-Stiff Stalk,Genetics/transposon model genome (R1/Ac-Ds),MaizeGDB
+W64A,WF9,CI187-2,USA (Wisconsin),1954,Non-Stiff Stalk,Classic o2 opaque-2 endosperm model,MaizeGDB
+A188,4-29,64*4,USA (Minnesota),1965,Non-Stiff Stalk,Gold-standard maize tissue culture & transformation line,MaizeGDB
+H99,Illinois Synthetic 60C,Synthetic,USA (Purdue),1974,Non-Stiff Stalk,Disease resistance & transformation line,MaizeGDB
+B97,BSCB1(R)C9,Iowa Corn Borer Syn,USA (Iowa State),1992,Non-Stiff Stalk,NAM founder; European corn borer resistance,NAM / MaizeGDB
+CML52,Tuxpeño/Antigua,CIMMYT Pop 590,Mexico (CIMMYT),1991,Tropical,NAM founder; insect resistance,CIMMYT / NAM
+CML69,Antigua/Veracruz,CIMMYT Pop 590,Mexico (CIMMYT),1991,Tropical,NAM founder; tropical rust resistance,CIMMYT / NAM
+CML103,Pop 29,CIMMYT Subtropical,Mexico (CIMMYT),1992,Tropical,NAM founder; subtropical adaptation,CIMMYT / NAM
+CML228,Suwan-1,Thai Composite,Mexico (CIMMYT),1994,Tropical,NAM founder; downy mildew & stalk rot resistance,CIMMYT / NAM
+CML247,G24,Tuxpeño,Mexico (CIMMYT),1994,Tropical,NAM founder; gray leaf spot & foliar resistance,CIMMYT / NAM
+CML277,Pop 43,La Posta,Mexico (CIMMYT),1995,Tropical,NAM founder; drought & tropical yield,CIMMYT / NAM
+CML322,Pop 21,Tuxpeño Sequía,Mexico (CIMMYT),1996,Tropical,NAM founder; tropical drought tolerance,CIMMYT / NAM
+CML333,Pop 590,CIMMYT MBR,Mexico (CIMMYT),1997,Tropical,NAM founder; multiple borer resistance,CIMMYT / NAM
+Hp301,Supergold,Popcorn,USA (Purdue),1983,Popcorn,NAM founder; popping expansion & Ga1-s,NAM / MaizeGDB
+Il14H,Country Gentleman,Sweet corn,USA (Illinois),1955,Sweet corn,NAM founder; su1 sweet corn,NAM / MaizeGDB
+P39,Purdue Bantam,Golden Bantam,USA (Purdue),1933,Sweet corn,NAM founder; iconic su1 sweet corn inbred,NAM / MaizeGDB
+Ki3,Suwan-1(S)C4,Thai Composite,Thailand (Kasetsart),1982,Tropical,NAM founder; downy mildew resistance,Kasetsart / NAM
+Ki11,Suwan-1(S)C4,Thai Composite,Thailand (Kasetsart),1982,Tropical,NAM founder; tropical disease resistance,Kasetsart / NAM
+Ky21,Boone County White,White Dent,USA (Kentucky),1937,Mixed / White,NAM founder; male-fertility restoration,NAM / MaizeGDB
+M37W,21A,Jellicorse,South Africa,1975,Mixed / Tropical,"NAM founder; white endosperm, ear rot resistance",ARC South Africa / NAM
+M162W,K64r,B1138T,South Africa,1982,Mixed,NAM founder; southern African adaptation,ARC South Africa / NAM
+Mo18W,Mo22,WF9,USA (Missouri),1968,Mixed / White,NAM founder; white food-grade maize,NAM / MaizeGDB
+MS71,A619,R168,USA (Michigan State),1976,Non-Stiff Stalk,NAM founder; northern adaptation,NAM / MaizeGDB
+NC350,NC296,Tzi8,USA (NC State),1998,Tropical/Temperate,NAM founder; southern leaf blight & gray leaf spot,NCSU / NAM
+NC358,NC296,B73,USA (NC State),1998,Mixed,NAM founder; southern US disease resistance,NCSU / NAM
+Oh7B,Oh07,38-11,USA (Ohio),1956,Non-Stiff Stalk,NAM founder; high plant density tolerance,NAM / MaizeGDB
+Tx303,Yellow Surecropper,Texas OPV,USA (Texas A&M),1952,Tropical/Mixed,"NAM founder; heat, drought & aflatoxin resistance",Texas A&M / NAM
+Tzi8,TZSR-W,IITA Streak-Resistant,Nigeria (IITA),1985,Tropical,NAM founder; Maize Streak Virus (Msv1) resistance,IITA / NAM
+Huangzaosi,Tang Si Ping Tou,Chinese landrace,China (CAAS),1974,Tang SPT (China),Foundational Chinese heterotic group; parent of >70 hybrids,CAAS China
+Ye478,U8112,Shen5003,China (Shandong),1989,Reid-PA (China),Parent of Zheng58; high density & upright leaves,CAAS China
+Zheng58,Ye478 (variant),Ye478,China (Henan),1996,Reid-PA (China),Female parent of Zhengdan 958 (China's #1 hybrid),HAAS China
+Chang7-2,Huangzaosi,V59//S901,China (Henan),1996,Tang SPT (China),Male parent of Zhengdan 958; drought & density tolerance,HAAS China
+Zhengdan 958,Zheng58,Chang7-2,China (Henan),2000,Elite Hybrid,Grown on >40M ha cumulative in China,HAAS China
+Dan340,Bai Gu Lv 9,Pod corn,China (Liaoning),1982,Luda Red Cob,Major Chinese disease-resistant inbred,CAAS China
+F2,Lacaune,French Flint OPV,France (INRA),1958,European Flint,Iconic European cold-tolerant early flint founder,INRAE France
+F7,Lacaune,French Flint OPV,France (INRA),1958,European Flint,Major European flint inbred (F2×F7),INRAE France
+EP1,Lizargarate,Spanish Flint OPV,Spain (CSIC),1968,European Flint,Early European flint sequenced reference,CSIC Spain
+DK105,Baden Landrace,German Flint,Germany (KWS),1974,European Flint,European Flint sequenced reference; cold vigor,KWS / Germany
+CML312,Pop 500,CIMMYT Subtropical,Mexico / Africa (CIMMYT),1996,Subtropical,Key African drought-tolerant hybrid parent,CIMMYT
+CML444,Pop 43,CIMMYT Subtropical,Zimbabwe (CIMMYT),2001,Subtropical,Flagship Sub-Saharan Africa drought-tolerant inbred,CIMMYT
