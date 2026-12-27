@@ -6,9 +6,9 @@
    "path": "candidate_genes.csv",
    "file": "candidate_genes.csv",
    "description": "Genes the studies name as candidates.",
-   "rows": 7118,
+   "rows": 4706,
    "columns": 13,
-   "bytes": 1160680
+   "bytes": 794754
   },
   {
    "group": "Other",
@@ -48,7 +48,7 @@
    "description": "Every 1-Mb window with its study count and q value.",
    "rows": 2138,
    "columns": 8,
-   "bytes": 87430
+   "bytes": 87740
   },
   {
    "group": "Analyses",
@@ -56,9 +56,9 @@
    "path": "hotspots.csv",
    "file": "hotspots.csv",
    "description": "Regions where more independent studies map loci than chance gives.",
-   "rows": 45,
+   "rows": 2,
    "columns": 15,
-   "bytes": 28928
+   "bytes": 1949
   },
   {
    "group": "Other",
@@ -146,9 +146,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 5726,
+   "rows": 5739,
    "columns": 11,
-   "bytes": 952053
+   "bytes": 955119
   },
   {
    "group": "Other",
@@ -208,7 +208,7 @@
    "description": "The studies behind the records.",
    "rows": 1125,
    "columns": 14,
-   "bytes": 257224
+   "bytes": 261461
   },
   {
    "group": "Records",
@@ -218,7 +218,7 @@
    "description": "Every QTL and GWAS association, as the study published it.",
    "rows": 155860,
    "columns": 29,
-   "bytes": 38547633
+   "bytes": 38625623
   },
   {
    "group": "Other",
@@ -242,13 +242,23 @@
   },
   {
    "group": "Other",
+   "title": "Cross links",
+   "path": "cross_links.json",
+   "file": "cross_links.json",
+   "description": "Cross links",
+   "rows": null,
+   "columns": null,
+   "bytes": 922
+  },
+  {
+   "group": "Other",
    "title": "Homoeolog blocks",
    "path": "homoeolog_blocks.json",
    "file": "homoeolog_blocks.json",
    "description": "Homoeolog blocks",
    "rows": null,
    "columns": null,
-   "bytes": 2
+   "bytes": 21449
   },
   {
    "group": "Analyses",
@@ -258,7 +268,7 @@
    "description": "Hotspots summary",
    "rows": null,
    "columns": null,
-   "bytes": 663
+   "bytes": 694
   },
   {
    "group": "Other",

@@ -1701,6 +1701,7 @@ chromosome,start,end,n_traits,traits,n_records,qtl_names,reference,doi,year,stud
 9,158813547,158928121,3,Other; Phenology and flowering; Plant morphology,3,Days_to_anthesis; Ear_height; Nodes_per_plant,Wallace2014 GWAS data set,,,wallace2014 gwas data set
 9,160216803,160387998,3,Other; Phenology and flowering; Plant morphology,4,Days_to_anthesis; Days_to_silk; Plant_height,Wallace2014 GWAS data set,,,wallace2014 gwas data set
 9,160672256,160733646,3,Fungal disease resistance; Other; Phenology and flowering,3,Average_internode_length_(whole_plant); Height_per_day_(until_flowering); Southern_leaf_blight,Wallace2014 GWAS data set,,,wallace2014 gwas data set
+1,59613063,59613063,2,Other; Phenology and flowering,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
 1,32284957,32284957,2,Fungal disease resistance; Other,2,,Alves Mara Lisa 2019,,2019,alves mara lisa 2019
 1,32511974,32511974,2,Fungal disease resistance; Other,2,,Alves Mara Lisa 2019,,2019,alves mara lisa 2019
 1,15135610,15159937,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
@@ -2742,6 +2743,8 @@ chromosome,start,end,n_traits,traits,n_records,qtl_names,reference,doi,year,stud
 10,115070808,115070947,2,Physiology; Plant morphology,2,,Yi Q 2020,,2020,yi q 2020
 10,135469266,135469266,2,Grain size and weight; Other,2,,Zhang Chaoshu 2017,,2017,zhang chaoshu 2017
 10,138566525,138566525,2,Grain size and weight; Other,2,,Zhang Chaoshu 2017,,2017,zhang chaoshu 2017
+2,18995588,18995588,2,Other; Yield,3,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
+2,241498576,241498576,2,Other; Yield,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
 2,228705564,228705564,2,Fungal disease resistance; Other,2,,Baseggio Matheus 2020,,2020,baseggio matheus 2020
 2,229429263,229465573,2,Fungal disease resistance; Other,2,,Baseggio Matheus 2020,,2020,baseggio matheus 2020
 2,3415361,3508614,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
@@ -3188,6 +3191,7 @@ chromosome,start,end,n_traits,traits,n_records,qtl_names,reference,doi,year,stud
 2,12329213,12366359,2,Physiology; Plant morphology,2,,Yi Q 2020,,2020,yi q 2020
 2,21478469,21478469,2,Physiology; Yield,2,,Zaidi P H 2016,,2016,zaidi p h 2016
 2,145021718,145021718,2,Physiology; Yield,2,,Zaidi P H 2016,,2016,zaidi p h 2016
+3,5950551,5950551,2,Grain size and weight; Other,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
 3,164291069,164366823,2,Grain size and weight; Other,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 3,170537601,170562145,2,Grain size and weight; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 3,206421311,206578943,2,Grain size and weight; Other,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
@@ -3638,6 +3642,7 @@ chromosome,start,end,n_traits,traits,n_records,qtl_names,reference,doi,year,stud
 3,130040714,130040714,2,Physiology; Yield,3,,Zaidi P H 2016,,2016,zaidi p h 2016
 3,164252272,164252272,2,Phenology and flowering; Root architecture,2,,Zaidi P H 2016,,2016,zaidi p h 2016
 3,181360058,181360058,2,Physiology; Yield,3,,Zaidi P H 2016,,2016,zaidi p h 2016
+4,216350824,216350824,2,Other; Phenology and flowering,3,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
 4,26686475,26721997,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 4,136809088,136809088,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 4,161664214,161711501,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
@@ -4054,6 +4059,7 @@ chromosome,start,end,n_traits,traits,n_records,qtl_names,reference,doi,year,stud
 4,7056204,7096866,2,Grain size and weight; Phenology and flowering,4,,Xu Cheng 2018,,2018,xu cheng 2018
 4,244434116,244434116,2,Grain size and weight; Plant morphology,2,,Xu Cheng 2018,,2018,xu cheng 2018
 4,190432823,190432823,2,Other; Plant morphology,2,,Yu Feng 2018,,2018,yu feng 2018
+5,213695835,213695835,2,Grain size and weight; Other,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
 5,6930033,6956920,2,Grain size and weight; Other,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 5,8095977,8172922,2,Grain size and weight; Other,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 5,10706063,10768120,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
@@ -4428,6 +4434,9 @@ chromosome,start,end,n_traits,traits,n_records,qtl_names,reference,doi,year,stud
 5,19551979,19551979,2,Physiology; Yield,2,,Zaidi P H 2016,,2016,zaidi p h 2016
 5,61267927,61267927,2,Physiology; Yield,2,,Zaidi P H 2016,,2016,zaidi p h 2016
 5,191707497,191707497,2,Physiology; Yield,2,,Zaidi P H 2016,,2016,zaidi p h 2016
+6,89546385,89546385,2,Other; Yield,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
+6,126753475,126753475,2,Grain size and weight; Other,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
+6,159734917,159734917,2,Other; Plant morphology,4,,Genome-Wide Association Analysis Reveals Genetic Architecture and Candidate Genes Associated with Grain Yield and Other Traits under Low Soil Nitrogen in Early-Maturing White Quality Protein Maize Inb,10.3390/genes13050826,2022,10.3390/genes13050826
 6,35862999,35958490,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 6,139288798,139346799,2,Grain size and weight; Other,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 6,140909138,140970384,2,Other; Plant morphology,3,,Brown Patrick J 2011,,2011,brown patrick j 2011
@@ -4743,6 +4752,9 @@ chromosome,start,end,n_traits,traits,n_records,qtl_names,reference,doi,year,stud
 6,106991166,106991166,2,Plant morphology; Root architecture,2,,Wang Qing-Jun 2019,,2019,wang qing-jun 2019
 6,139286794,139286794,2,Plant morphology; Root architecture,2,,Wang Qing-Jun 2019,,2019,wang qing-jun 2019
 6,67449506,67540459,2,Grain size and weight; Phenology and flowering,2,,Xu Cheng 2018,,2018,xu cheng 2018
+7,4714364,4714364,2,Other; Phenology and flowering,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
+7,139259301,139259301,2,Grain size and weight; Other,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
+7,166501967,166501967,2,Grain size and weight; Other,3,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
 7,70176033,70191141,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 7,103975549,103975549,2,Other; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
 7,111910369,111911801,2,Grain size and weight; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
@@ -5052,6 +5064,7 @@ chromosome,start,end,n_traits,traits,n_records,qtl_names,reference,doi,year,stud
 7,142059226,142059226,2,Physiology; Yield,2,,Zaidi P H 2016,,2016,zaidi p h 2016
 7,160268298,160268298,2,Physiology; Yield,3,,Zaidi P H 2016,,2016,zaidi p h 2016
 7,164601249,164601249,2,Physiology; Yield,2,,Zaidi P H 2016,,2016,zaidi p h 2016
+8,152991912,152991912,2,Grain size and weight; Other,2,,Mapping of QTLs for morphophysiological and yield traits under water-deficit stress and well-watered conditions in maize,10.3389/fpls.2023.1124619,2023,10.3389/fpls.2023.1124619
 8,142643364,142643364,2,Fungal disease resistance; Other,2,,Azmach Girum 2018,,2018,azmach girum 2018
 8,13730703,13768013,2,Other; Plant morphology,3,,Brown Patrick J 2011,,2011,brown patrick j 2011
 8,14210000,14289650,2,Grain size and weight; Plant morphology,2,,Brown Patrick J 2011,,2011,brown patrick j 2011
