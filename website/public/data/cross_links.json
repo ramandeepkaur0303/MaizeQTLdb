@@ -1,0 +1,55 @@
+{
+ "crosses": {
+  "Chang7-2 \u00d7 Ye107": {
+   "parents": [
+    {
+     "name": "Chang7-2",
+     "node": "Chang7-2",
+     "found": true
+    },
+    {
+     "name": "Ye107",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 4
+  },
+  "DAN340/K22": {
+   "parents": [
+    {
+     "name": "DAN340",
+     "node": "Dan340",
+     "found": true
+    },
+    {
+     "name": "K22",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 47
+  },
+  "DE3/BY815": {
+   "parents": [
+    {
+     "name": "DE3",
+     "node": "DE3",
+     "found": true
+    },
+    {
+     "name": "BY815",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 59
+  }
+ },
+ "n_crosses_seen": 150,
+ "n_crosses_linked": 3,
+ "n_parents": 40,
+ "n_resolved": 3,
+ "coverage_percent": 7.5,
+ "note": "a parent with found=false is not in this pedigree; the compilations cover their own breeding programmes and not the whole of the species"
+}

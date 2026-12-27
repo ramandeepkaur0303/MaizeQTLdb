@@ -1,0 +1,134 @@
+/**
+ * Everything that differs between the species databases built on this framework.
+ * The rest of the site reads these constants; a new species is a new copy of this file plus its data.
+ *
+ * Written by PlantQTLome_shared/parity/port_site.py from species/maize.json - edit that, not this.
+ */
+export const SPECIES = {
+  id: "maize",
+  db: "MaizeQTLdb",
+  dbAccent: ["Maize", "QTL", "db"] as [string, string, string],
+  version: "v1.0",
+  tagline: "Curated maize QTL",
+  latin: "Zea mays",
+  common: "maize",
+  commonPlural: "maize",
+  /** Organ the trait-tissue rules call the harvested product. */
+  seedOrgan: "kernel",
+  assembly: {
+    "short": "B73 RefGen_v5",
+    "long": "B73 reference genome, Zm-B73-REFERENCE-NAM-5.0 (GCF_902167145.1)",
+    "url": "https://www.maizegdb.org/genome/assembly/Zm-B73-REFERENCE-NAM-5.0"
+  },
+  chromosomes: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+  /** Pseudomolecule lengths (bp), from the assembly's NCBI sequence report. */
+  lengths: {
+    "1": 308452471,
+    "2": 243675191,
+    "3": 238017767,
+    "4": 250330460,
+    "5": 226353449,
+    "6": 181357234,
+    "7": 185808916,
+    "8": 182411202,
+    "9": 163004744,
+    "10": 152435371
+  } as Record<string, number>,
+  centromeres: {
+
+  } as Record<string, number>,
+  centromereNote: "",
+  subgenomes: [] as string[],
+  traitCategories: [
+    'Fungal resistance',
+    'Bacterial resistance',
+    'Viral resistance',
+    'Nematode resistance',
+    'Insect resistance',
+    'Parasitic plant resistance',
+    'Drought tolerance',
+    'Heat tolerance',
+    'Cold tolerance',
+    'Salt tolerance',
+    'Waterlogging tolerance',
+    'Nutrient use efficiency',
+    'Lodging resistance',
+    'Herbicide tolerance',
+    'Yield',
+    'Grain and seed morphology',
+    'Grain quality and composition',
+    'Phenology and maturity',
+    'Plant morphology',
+    'Root traits',
+    'Physiology',
+    'Reproductive biology',
+    'Other',
+  ] as const,
+  traitColors: {
+    "Yield": "#2e7d32",
+    "Grain size and weight": "#c9973f",
+    "Grain composition and quality": "#a16207",
+    "Plant morphology": "#a05a2c",
+    "Phenology and flowering": "#0f9178",
+    "Root architecture": "#5d4037",
+    "Fungal disease resistance": "#c62828",
+    "Viral and bacterial resistance": "#7cb342",
+    "Insect and nematode resistance": "#c2185b",
+    "Abiotic stress tolerance": "#0e7490",
+    "Physiology": "#5e35b1",
+    "Other": "#94a3b8"
+  } as Record<string, string>,
+  traitClasses: {
+    'Biotic stress': ['Fungal resistance', 'Bacterial resistance', 'Viral resistance', 'Nematode resistance', 'Insect resistance', 'Parasitic plant resistance'],
+    'Abiotic stress': ['Drought tolerance', 'Heat tolerance', 'Cold tolerance', 'Salt tolerance', 'Waterlogging tolerance', 'Nutrient use efficiency', 'Lodging resistance', 'Herbicide tolerance'],
+    'Yield and its components': ['Yield', 'Grain and seed morphology'],
+    'Quality': ['Grain quality and composition'],
+    'Development': ['Phenology and maturity', 'Plant morphology', 'Root traits', 'Physiology', 'Reproductive biology'],
+    'Other': ['Other'],
+  } as Record<string, string[]>,
+  traitTissue: {
+    "Yield": "grain",
+    "Grain size and weight": "grain",
+    "Grain composition and quality": "grain",
+    "Plant morphology": "shoot",
+    "Phenology and flowering": "shoot",
+    "Root architecture": "root",
+    "Fungal disease resistance": "leaf",
+    "Viral and bacterial resistance": "leaf",
+    "Insect and nematode resistance": "leaf",
+    "Abiotic stress tolerance": "leaf",
+    "Physiology": "leaf",
+    "Other": "leaf"
+  } as Record<string, string>,
+  /** Gene models of the reference annotation. */
+  geneId: /^Zm00001eb\\d{6}$/,
+  pgdd: {
+    url: 'https://chibba.agtec.uga.edu',
+    code: "ZmayB735",
+    /** PGDD 2.0 locus id of a gene of the reference annotation. */
+    locus: (gene: string) => `ZmayB735_${gene}_T001`,
+    partners: [
+      ["Sbic", "sorghum"],
+      ["Osat", "rice"],
+      ["Hvul", "barley"],
+      ["Bdis", "Brachypodium distachyon"],
+      ["Sita", "foxtail millet"],
+    ] as [string, string][],
+    pangenome: "Zea_mays",
+    selfPlot: true,
+    /** False while PGDD holds no collinear blocks for this genome; the synteny page says so. */
+    hasBlocks: false,
+  },
+  links: {
+    gene: (g: string) => `https://www.maizegdb.org/gene_center/gene/${g}`,
+    geneLabel: "MaizeGDB",
+    genomeBrowser: "https://jbrowse.maizegdb.org/",
+    community: [
+      { name: "MaizeGDB", url: "https://www.maizegdb.org/" },
+      { name: "Gramene", url: "https://www.gramene.org/" },
+    ],
+  },
+  contactEmail: '',
+} as const
+
+export type SpeciesTraitCategory = (typeof SPECIES.traitCategories)[number]
