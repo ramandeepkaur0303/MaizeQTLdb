@@ -1,45 +1,41 @@
 {
-  "species": "Zea mays (B73 RefGen_v5)",
-  "accession": "E-MTAB-3826",
-  "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-MTAB-3826/Results",
-  "tissues": [
-    {
-      "id": "g5",
-      "label": "Root",
-      "full_label": "root",
-      "group": "Root"
-    },
-    {
-      "id": "g6",
-      "label": "Tassel",
-      "full_label": "tassel",
-      "group": "Flower"
-    },
-    {
-      "id": "g4",
-      "label": "Pollen",
-      "full_label": "pollen",
-      "group": "Flower"
-    },
-    {
-      "id": "g1",
-      "label": "Ear",
-      "full_label": "ear",
-      "group": "Ear"
-    },
-    {
-      "id": "g2",
-      "label": "Embryo",
-      "full_label": "embryo",
-      "group": "Kernel"
-    },
-    {
-      "id": "g3",
-      "label": "Endosperm",
-      "full_label": "endosperm",
-      "group": "Kernel"
-    }
-  ],
-  "total_genes": 43459,
-  "expressed_genes": 28546
+ "tissues": [
+  "root",
+  "tassel",
+  "pollen",
+  "ear",
+  "embryo",
+  "endosperm"
+ ],
+ "tissue_group": [
+  "Root",
+  "Flower",
+  "Flower",
+  "Ear",
+  "Kernel",
+  "Kernel"
+ ],
+ "groups": [
+  "Root",
+  "Flower",
+  "Ear",
+  "Kernel"
+ ],
+ "samples_per_tissue": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "n_samples": 6,
+ "n_genes": 43459,
+ "n_expressed": 28546,
+ "n_grain_preferential": 1056,
+ "pref_group": "Kernel",
+ "assembly": "B73 RefGen_v5",
+ "source": "Zea mays (B73 RefGen_v5)",
+ "doi": "https://www.ebi.ac.uk/gxa/experiments/E-MTAB-3826/Results",
+ "accession": "E-MTAB-3826"
 }

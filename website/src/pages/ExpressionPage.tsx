@@ -12,14 +12,13 @@ import {
 } from '../lib/expression'
 
 const EXAMPLES: { label: string; params: Record<string, string> }[] = [
-  { label: 'Rhg1 (SCN resistance), 8 1.60–1.68 Mb', params: { region: '8:1600000-1680000', label: 'Rhg1 locus', trait: 'Nematode resistance' } },
-  { label: 'Gene list (Rhg1 genes)', params: { genes: 'Zm00001eb000010, Zm00001eb000010, Zm00001eb000010' } },
-  { label: 'Seed oil/protein QTL, 10 31–33 Mb', params: { region: '10:31-33 Mb', trait: 'Seed protein and amino acids' } },
-  { label: 'Seed oil hotspot, 5 39–42 Mb', params: { region: '5:39-42 Mb', trait: 'Seed oil and fatty acids' } },
+  { label: "Busiest hotspot, chr 8 166\u2013167 Mb", params: {"region": "8:166-167 Mb", "label": "hotspot HS002", "trait": ""} },
+  { label: "Gene list (first genes on Chr01)", params: {"genes": "Zm00001eb000010, Zm00001eb000020, Zm00001eb000030"} },
+  { label: "Region around Zm00001eb032780", params: {"region": "1:183-185 Mb"} },
 ]
 
 /**
- * Expression of maize genes across organs: by gene id, or every gene in a
+ * Expression of Zea mays genes across organs: by gene id, or every gene in a
  * physical interval (from a QTL or MetaQTL row, or typed in).
  */
 export default function ExpressionPage() {
@@ -63,7 +62,7 @@ export default function ExpressionPage() {
         if (live) setGenes(g)
       } else if (region) {
         let r = parseRegion(region)
-        if (!r) throw new Error(`"${region}" is not a region. Write it as 8:1500000-1800000 or 8:1.5-1.8 Mb.`)
+        if (!r) throw new Error(`"${region}" is not a region. Write it as 1:1500000-1800000 or 1:1.5-1.8 Mb.`)
         setConverted(null)
         if (asm !== 'B73 RefGen_v5') {
           if (!(await ensureChain(asm, 'B73 RefGen_v5'))) throw new Error(`No correspondence published for ${asm} → B73 RefGen_v5.`)
@@ -105,7 +104,7 @@ export default function ExpressionPage() {
       <PageHero
         eyebrow="Data"
         title="Gene expression"
-        subtitle="Where and how strongly maize genes are expressed: 29 tissues from root and nodule to developing kernel. Look up genes by ID, or list every gene inside a QTL or MetaQTL interval."
+        subtitle="Where and how strongly Zea mays genes are expressed: 6 tissues grouped as root, flower, ear and kernel. Look up genes by ID, or list every gene inside a QTL or MetaQTL interval."
         variant="side"
       />
 
@@ -115,7 +114,7 @@ export default function ExpressionPage() {
           <div className="relative min-w-[260px] flex-1">
             <Search className="pointer-events-none absolute left-2 top-1/2 h-4 w-4 -translate-y-1/2 text-wheat-500" />
             <input id="expr-q" className="input pl-8" value={text} onChange={(e) => setText(e.target.value)}
-              placeholder="Zm00001eb000010, Zm00001eb020010 …  or  8:1.5-1.8 Mb" />
+              placeholder="Glyma.18G022500, Glyma.05G123400 …  or  Gm18:1.5-1.8 Mb" />
           </div>
           <button className="btn" type="submit">Show expression</button>
         </div>
@@ -183,10 +182,10 @@ export default function ExpressionPage() {
             {view === 'ranked'
               ? <GenePriorityTable key={`${region}|${geneParam}|${candTrait}|${traitParam}`} genes={genes} meta={meta} candidates={cidx?.genes}
                   trait={traitParam || undefined} reported={reportedCg} reportedLabel={label}
-                  filename={`maizeqtldb_ranked_genes_${r ? regionText(r).replace(/[:]/g, '_') : candTrait ? candTrait.replace(/\W+/g, '_') : 'genes'}.csv`} />
+                  filename={`soybeanqtldb_ranked_genes_${r ? regionText(r).replace(/[:]/g, '_') : candTrait ? candTrait.replace(/\W+/g, '_') : 'genes'}.csv`} />
               : <ExpressionHeatmap key={`${region}|${geneParam}|${candTrait}`} genes={genes} meta={meta} notes={notes}
                   candidates={cidx?.genes} initialShow={candTrait ? 'all' : 'expressed'}
-                  filename={`maizeqtldb_expression_${r ? regionText(r).replace(/[:]/g, '_') : candTrait ? `candidates_${candTrait.replace(/\W+/g, '_')}` : 'genes'}.csv`} />}
+                  filename={`soybeanqtldb_expression_${r ? regionText(r).replace(/[:]/g, '_') : candTrait ? `candidates_${candTrait.replace(/\W+/g, '_')}` : 'genes'}.csv`} />}
           </>
         ) : <p className="text-sm text-wheat-600">No gene found.</p>
       )}
@@ -195,15 +194,15 @@ export default function ExpressionPage() {
         <section className="mt-8 text-sm leading-relaxed text-wheat-700">
           <h2 className="mb-2 text-base font-semibold text-wheat-900">About these data</h2>
           <p>
-            Expression is the B73 RefGen_v5 gene atlas of the JGI Plant Gene Atlas:{' '}
+            Expression is the Williams 82 gene atlas of the JGI Plant Gene Atlas:{' '}
             {meta.n_samples} RNA-seq samples, collapsed into {meta.tissues.length} tissues (root, nodule, shoot tip, stem, leaf,
-            flower and eight kernel stages; the diurnal and nitrogen series are averaged within their tissue), published by{' '}
+            flower and eight seed stages; the diurnal and nitrogen series are averaged within their tissue), published by{' '}
             <a className="underline" href={meta.doi} target="_blank" rel="noreferrer">Sreedasyam et al. (2023) <em>Nucleic Acids Research</em> 51:8383</a>{' '}
-            and distributed by the <a className="underline" href="https://data.legumeinfo.org/Glycine/max/expression/" target="_blank" rel="noreferrer">LegumeInfo / MaizeGDB datastore</a>.
+            and distributed by the <a className="underline" href="https://data.legumeinfo.org/Glycine/max/expression/" target="_blank" rel="noreferrer">LegumeInfo / SoyBase datastore</a>.
             Values are the published TPM, not re-quantified, averaged over the replicates of each tissue (hover a column
-            name for its sample count). The atlas covers {meta.n_genes.toLocaleString()} of the B73 reference genome, Zm-B73-REFERENCE-NAM-5.0 (GCF_902167145.1) gene models;
+            name for its sample count). The atlas covers {meta.n_genes.toLocaleString()} of the B73 RefGen_v5 gene models;
             {' '}{meta.n_expressed.toLocaleString()} reach 1 TPM in at least one tissue and {meta.n_grain_preferential.toLocaleString()} are
-            kernel-preferential. The full table is on the <Link className="underline" to="/downloads">Downloads</Link> page.
+            seed-preferential. The full table is on the <Link className="underline" to="/downloads">Downloads</Link> page.
           </p>
           {cidx?.summary?.genes !== undefined && (
             <p className="mt-2">

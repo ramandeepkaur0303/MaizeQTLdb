@@ -81,8 +81,8 @@ export async function genesIn(chr: string, start: number, end: number): Promise<
 
 /** Chromosome encoded in a B73 RefGen_v5 gene id: Zm00001eb020010 -> 5. */
 export function chrOfGene(id: string): string | null {
-  const m = id.trim().replace(/^Glyma_/, '').match(/^Glyma\.(\d{2})G\d{6}/i)
-  return m && +m[1] >= 1 && +m[1] <= 20 ? `Gm${m[1]}` : null
+  // a maize v5 id carries no chromosome, so the caller searches them all
+  return null
 }
 
 export type GeneHit = { query: string; gene: GeneExpr | null; note?: string }
@@ -93,9 +93,13 @@ export async function findGenes(ids: string[]): Promise<GeneHit[]> {
   for (const raw of ids) {
     const q = raw.trim().replace(/^Glyma_/, '').replace(/\.Wm82\.a4\.v1$/i, '').replace(/\.\d+(\.p)?$/, '')
     const chr = chrOfGene(q)
-    if (!chr) { out.push({ query: raw, gene: null, note: /^Glyma\d{2}g\d{5}/i.test(q) ? 'Wm82.a1 id (Glyma01g...): convert to a4 first' : 'not a B73 RefGen_v5 gene id (Glyma.NNG...)' }); continue }
-    const genes = await genesOn(chr)
-    const g = genes.find((x) => x.id.toLowerCase() === q.toLowerCase()) ?? null
+    const chrs = chr ? [chr] : Array.from({ length: 10 }, (_v, i) => `Chr${String(i + 1).padStart(2, '0')}`)
+    let g: GeneExpr | null = null
+    for (const ch of chrs) {
+      const genes = await genesOn(ch)
+      const hit = genes.find((x) => x.id.toLowerCase() === q.toLowerCase())
+      if (hit) { g = hit; break }
+    }
     out.push({ query: raw, gene: g, note: !g ? 'no gene with this id in the B73 RefGen_v5 expression atlas' : undefined })
   }
   return out
@@ -109,13 +113,13 @@ const lengthOf = (chr: string) => ASSEMBLIES[DEFAULT_ASSEMBLY]?.lengths[chr] ?? 
 /** "5:3600000-4800000", "Gm5:3.6-4.8 Mb", "chr05 3.6 Mb". */
 export function parseRegion(text: string): Region | null {
   const s = text.replace(/,/g, '').trim()
-  const m = s.match(/^(?:chr|gm)?\s*(\d{1,2})\s*[: ]\s*([\d.]+)\s*(?:[-–]\s*([\d.]+))?\s*(mb|kb|bp)?$/i)
-  if (!m || +m[1] < 1 || +m[1] > 20) return null
+  const m = s.match(/^(?:chr)?\s*(\d{1,2})\s*[: ]\s*([\d.]+)\s*(?:[-–]\s*([\d.]+))?\s*(mb|kb|bp)?$/i)
+  if (!m || +m[1] < 1 || +m[1] > 10) return null
   const unit = (m[4] || '').toLowerCase()
   const f = unit === 'mb' ? 1e6 : unit === 'kb' ? 1e3 : 1
   const a = parseFloat(m[2]) * f
   const b = m[3] ? parseFloat(m[3]) * f : a
-  return { chr: `Gm${m[1].padStart(2, '0')}`, start: Math.max(0, Math.round(Math.min(a, b))), end: Math.round(Math.max(a, b)) }
+  return { chr: `Chr${m[1].padStart(2, '0')}`, start: Math.max(0, Math.round(Math.min(a, b))), end: Math.round(Math.max(a, b)) }
 }
 
 /**

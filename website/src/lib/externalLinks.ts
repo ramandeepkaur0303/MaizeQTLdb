@@ -224,10 +224,10 @@ export function referenceUrl(doi?: string | null, reference?: string | null): st
 // ---- PGDD 2.0 (Plant Genome Duplication Database) ---------------------------------------------------
 // Maize there is genome "Glyma": B73 RefGen_v5 a4 (B73 reference genome, Zm-B73-REFERENCE-NAM-5.0 (GCF_902167145.1)) genes, ids Glyma_<gene>.1.
 export const PGDD = 'https://chibba.agtec.uga.edu'
-export const PGDD_CODE = 'Glyma'
+export const PGDD_CODE = 'ZmayB735'
 /** Genomes with precomputed collinearity against Glyma in PGDD. */
 export const PGDD_PARTNERS: [string, string][] = [
-  ['Glyso', 'wild maize (G. soja)'], ['Pvu2', 'common bean'], ['Vun', 'cowpea'], ['Medtr', 'Medicago truncatula'], ['Ahy', 'peanut'],
+  ['Sbic', 'sorghum'], ['Osat', 'rice'], ['HvulMorex', 'barley'], ['Sita', 'foxtail millet'], ['Bdis', 'Brachypodium'],
 ]
 export function loadPgdd(): Promise<void> {
   return Promise.resolve()
