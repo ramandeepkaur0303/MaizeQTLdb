@@ -1,0 +1,1081 @@
+line,parent1,parent2,generation,n_children,is_founder,pedigree_string,source,top_founders
+((B68Ht x B73Ht)-S2),,,0,1,yes,,named as a parent only,
+((CM174 x LH74 (1))-S1),,,0,1,yes,,named as a parent only,
+((LH123Ht x LH51 (2))-S2),,,0,1,yes,,named as a parent only,
+(1067-1 x B73),,,0,1,yes,,named as a parent only,
+(1089HT x A634),,,0,1,yes,,named as a parent only,
+(1D11 x 1M12),,,0,1,yes,,named as a parent only,
+(1D11 x B73),,,0,1,yes,,named as a parent only,
+(203 x 549),,,0,1,yes,,named as a parent only,
+(377 x B386),,,0,1,yes,,named as a parent only,
+(38-11 x L317) 38-11 S4,,,0,1,yes,,named as a parent only,
+(A375 X Pioneer Long Ear),,,0,1,yes,,named as a parent only,
+(A662 x B73-S1),,,0,2,yes,,named as a parent only,
+(AS10631 x A632),,,0,1,yes,,named as a parent only,
+(B73 x 051),,,0,1,yes,,named as a parent only,
+(B73 x NC250),,,0,2,yes,,named as a parent only,
+(B73Ht x CM105),,,0,1,yes,,named as a parent only,
+(B73Ht x CQ187),,,0,1,yes,,named as a parent only,
+(B73Ht.1BC6),,,0,1,yes,,named as a parent only,
+(BS11LHC3-S3),,,0,1,yes,,named as a parent only,
+(BS11LHC3-S4),,,0,1,yes,,named as a parent only,
+(C11 X C23),,,0,1,yes,,named as a parent only,
+(CB59G x LH1),,,0,2,yes,,named as a parent only,
+(CH593-9/B73 S2),,,0,1,yes,,named as a parent only,
+(CML 408 / B104),,,0,1,yes,,named as a parent only,
+(CML 411/ B104),,,0,1,yes,,named as a parent only,
+(Dan340 × Danhuang11),,,0,1,yes,,named as a parent only,
+(Danhuang02 × Dan599),,,0,1,yes,,named as a parent only,
+(DULCILLO DE NO SON57/PHZ51),,,0,2,yes,,named as a parent only,
+(Duqing × E28),,,0,1,yes,,named as a parent only,
+(ELOTES OCCIDENT DGO236/PHZ51),,,0,1,yes,,named as a parent only,
+(ELOTES OCCIDENT NAY29/PHB47),,,0,1,yes,,named as a parent only,
+(Huangxiao162 × Zi330/02),,,0,1,yes,,named as a parent only,
+(Jora - ANC 1/PHZ61 B),,,0,2,yes,,named as a parent only,
+(LH117 x LHE137),,,0,1,yes,,named as a parent only,
+(LH145 X LH146Ht),,,0,1,yes,,named as a parent only,
+(Mo17 x H99),,,0,2,yes,,named as a parent only,
+(Mo17 x LH18),,,0,1,yes,,named as a parent only,
+(MORADO BOV567/PHB47),,,0,2,yes,,named as a parent only,
+(MTL × SMQPM),,,0,1,yes,,named as a parent only,
+(Oh514 x B68Ht),,,0,1,yes,,named as a parent only,
+(SML × SMQPM),,,0,1,yes,,named as a parent only,
+(VeiAi141 × ZhongXi017),,,0,1,yes,,named as a parent only,
+(W117 x Mo17 S2),,,0,1,yes,,named as a parent only,
+(Wf9 x Oh40B) S4,,,0,1,yes,,named as a parent only,
+(Zhongnuo No.2 × H99),,,0,1,yes,,named as a parent only,
+041Ht,,,0,1,yes,,named as a parent only,
+1094-H,,,0,1,yes,,named as a parent only,
+1132BC2F24,,,0,1,yes,,named as a parent only,
+11430,Oh43,H99 x Mo17 Composite,2,0,,Oh43 x H99 x Mo17 Composite,Ex-PVP and public founder inbreds (PMC5728570),H99 x Mo17 Composite 0.50; W8 0.25; Oh40B 0.25
+1538,PHI3901,AS3(synthetic),1,0,,PHI3901 x AS3(synthetic),Ex-PVP and public founder inbreds (PMC5728570),AS3(synthetic) 0.50; PHI3901 0.50
+2* M14,,,0,1,yes,,named as a parent only,
+2* unkown,,,0,3,yes,,named as a parent only,
+207,G3BD2,G3RZ1,1,0,,G3BD2 x G3RZ1,Ex-PVP and public founder inbreds (PMC5728570),G3BD2 0.50; G3RZ1 0.50
+2152-02_DK888_S11_F2S4_65,,,0,1,yes,,named as a parent only,
+2258-03_XL380_S11_F2S4_71,,,0,1,yes,,named as a parent only,
+2369,2702H,B73,1,0,,2702H x B73 (1),Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; 2702H 0.50
+24STE-17,,,0,1,yes,,named as a parent only,
+2702H,,,0,1,yes,,named as a parent only,
+27F1,,,0,1,yes,,named as a parent only,
+29MIBZ2,B87,PHI3901,1,0,,B87 x PHI3901,Ex-PVP and public founder inbreds (PMC5728570),B87 0.50; PHI3901 0.50
+2FACC,4676A,PB80,2,0,,4676A x PB80,Ex-PVP and public founder inbreds (PMC5728570),B-line Composite 0.50; (B73Ht.1BC6) 0.25; (1067-1 x B73) 0.25
+2FADB,4676A,PB80,2,0,,4676A x PB80,Ex-PVP and public founder inbreds (PMC5728570),B-line Composite 0.50; (B73Ht.1BC6) 0.25; (1067-1 x B73) 0.25
+2MA22,5P9-1,,1,1,,4780 x 5P9-1,Ex-PVP and public founder inbreds (PMC5728570),5P9-1 1.00
+2MCDB,2MA22,4780 Composite,2,0,,2MA22 x 4780 Composite,Ex-PVP and public founder inbreds (PMC5728570),4780 Composite 0.50; 5P9-1 0.50
+3IBZ2,IBC2,ZZZ38,2,0,,IBC2 x ZZZ38,Ex-PVP and public founder inbreds (PMC5728570),ZZZ38 0.50; Mo17Ht 0.25; J6 0.25
+3IJI1,IBI8,PHI3603,1,0,,IBI8 x PHI3603,Ex-PVP and public founder inbreds (PMC5728570),IBI8 0.50; PHI3603 0.50
+4-29(Silver King),,,0,1,yes,,named as a parent only,
+41.2504B,,,0,2,yes,,named as a parent only,
+45 X 4329,,,0,1,yes,,named as a parent only,
+46(N.W. Dent)4^4 N.W,,,0,1,yes,,named as a parent only,
+4608H,,,0,1,yes,,named as a parent only,
+4676A,B-line Composite,,1,2,,1067-1 x B-line Composite,Ex-PVP and public founder inbreds (PMC5728570),B-line Composite 1.00
+4726 (H4106 X 4301),,,0,1,yes,,named as a parent only,
+4780 Composite,,,0,1,yes,,named as a parent only,
+4N506,B73,BSSS2,1,0,,B73 x BSSS2,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; BSSS2 0.50
+5707,C123Ht,Va59,2,0,,C123Ht x Va59,Ex-PVP and public founder inbreds (PMC5728570),C123Ht 0.50; C103 0.25; T8 0.25
+5P9-1,,,0,2,yes,,named as a parent only,
+6103,(AS10631 x A632),RB14AHt,1,0,,(AS10631 x A632) x RB14AHt,Ex-PVP and public founder inbreds (PMC5728570),RB14AHt 0.50; (AS10631 x A632) 0.50
+622016-ZCN-2,(Zhongnuo No.2 × H99),H99 × H99,1,0,,,open-access literature (PMC5223130),H99 × H99 0.50; (Zhongnuo No.2 × H99) 0.50
+6F629,88051B,4608H,1,0,,88051B x 4608H,Ex-PVP and public founder inbreds (PMC5728570),4608H 0.50; 88051B 0.50
+6M502,MAWU,,1,0,,MAWU x 4913,Ex-PVP and public founder inbreds (PMC5728570),MAWU 1.00
+6M502A,MAWU,,1,0,,MAWU x 4913,Ex-PVP and public founder inbreds (PMC5728570),MAWU 1.00
+7309B,,,0,1,yes,,named as a parent only,
+740,Mo17,Mexican Deep Kernel,2,0,,Mo17 x Mexican Deep Kernel,Ex-PVP and public founder inbreds (PMC5728570),Mexican Deep Kernel 0.50; C.l.187-2 0.25; C103 0.25
+74‑R336,,,0,1,yes,,named as a parent only,
+764,B73,,1,0,,235 x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 1.00
+778,W117,B37Ht,1,0,,W117 x B37Ht,Ex-PVP and public founder inbreds (PMC5728570),W117 0.50; B37Ht 0.50
+779,CM7-24,W117,1,0,,CM7-24 x W117,Ex-PVP and public founder inbreds (PMC5728570),W117 0.50; CM7-24 0.50
+78002A,B73,A634,2,0,,B73 x A634,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; [(Mt42 x B14) B14 S1] 0.25; B14 0.25
+78004,B73,A634,2,0,,B73 x A634,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; [(Mt42 x B14) B14 S1] 0.25; B14 0.25
+78010,B73,A634,2,0,,B73 x A634,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; [(Mt42 x B14) B14 S1] 0.25; B14 0.25
+78060A,,,0,2,yes,,named as a parent only,
+78371A,Iowa Long Ear,,1,0,,4726 x Iowa Long Ear,Ex-PVP and public founder inbreds (PMC5728570),Iowa Long Ear 1.00
+78551S,78060A,LH38,2,0,,78060A x LH38,Ex-PVP and public founder inbreds (PMC5728570),78060A 0.50; A619HT 0.25; L120 0.25
+787,VA17,VA29,2,0,,VA17 x VA29,Ex-PVP and public founder inbreds (PMC5728570),VA29 0.50; T8 0.25; Wf9 0.25
+790,B73,,1,0,,235 x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 1.00
+793,B73,,1,0,,235 x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 1.00
+794,B73,,1,0,,235 x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 1.00
+800M,,,0,1,yes,,named as a parent only,
+807,W117,B37Ht,1,0,,W117 x B37Ht,Ex-PVP and public founder inbreds (PMC5728570),W117 0.50; B37Ht 0.50
+83IBI3,IBC2,IBI2,2,0,,IBC2 x IBI2,Ex-PVP and public founder inbreds (PMC5728570),IBI2 0.50; Mo17Ht 0.25; J6 0.25
+87916W,W37-2,B73,1,0,,W37-2 x B73 (2),Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; W37-2 0.50
+88051B,,,0,1,yes,,named as a parent only,
+88121A,,,0,1,yes,,named as a parent only,
+89[SUWAN8422],,,0,1,yes,,named as a parent only,
+8M129,78060A,,1,0,,78060A x 88144,Ex-PVP and public founder inbreds (PMC5728570),78060A 1.00
+91IFC2,FR23,IBC2,2,0,,FR23 x IBC2,Ex-PVP and public founder inbreds (PMC5728570),FR23 0.50; Mo17Ht 0.25; J6 0.25
+97-Blk/97-99,,,0,1,yes,,named as a parent only,
+97-Blk/98,,,0,1,yes,,named as a parent only,
+[(Golden Glow X M. Amargo) S5 X Duncan] S2,,,0,1,yes,,named as a parent only,
+[(Mt42 x B14) B14 S1],,,0,1,yes,,named as a parent only,
+[(Mt42 x B14) S1],,,0,1,yes,,named as a parent only,
+[[[NAW5867/P30SR]-43-2/[NAW5867/P30SR]-114-1]-9-3-3-B-1-B/CML395-1]-B-13-1-B-4-#,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-10-2-1-#-B,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-11-3-1-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-11-5-2-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-16-2-3-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-2-#-B,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-2-2-5-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-2-5-1-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-29-1-1-B,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-3-7-1-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-5-2-1-2-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-54-1-2-BBB,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-58-2-3-B,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-59-1-2-BBB,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-6-1-1-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-6-5-1-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-66-1-3-BBB,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-7-2-1-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-8-1-1-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-9-2-3-1-1,,,0,1,yes,,named as a parent only,
+[BETASYN]BC1-9-3-1-1-1,,,0,1,yes,,named as a parent only,
+[CML159/[MSRXPOOL9]C1F2-205-1(OSU23i)-5-3-X-X-1-BB]F2-3sx,,,0,1,yes,,named as a parent only,
+[DMRESR-W]EarlySel-#I-2-4-B/CML386,,,0,1,yes,,named as a parent only,
+[GQL5/[GQL5/[MSRXPOOL9]C1F2-205-1(OSU23i)-5-3-X-X-1-B-B]F2-4sx]-8-6-BB,,,0,1,yes,,named as a parent only,
+[GQL5/[GQL5/CML202]F2-1sx]-3-1-2-B,,,0,1,yes,,named as a parent only,
+[NPH28-1/G25),,,0,1,yes,,named as a parent only,
+[P47S3/MP78:518]#-7-1-1-1-1-1-B-#-BB,,,0,1,yes,,named as a parent only,
+A109,,,0,1,yes,,named as a parent only,
+A171,,,0,1,yes,,named as a parent only,
+A188,4-29(Silver King),46(N.W. Dent)4^4 N.W,1,0,,,open-access literature (PMC12906810),4-29(Silver King) 0.50; 46(N.W. Dent)4^4 N.W 0.50
+A208,(C11 X C23),C11,1,0,,,open-access literature (PMC12807035),C11 0.50; (C11 X C23) 0.50
+A237,,,0,1,yes,,named as a parent only,
+A239,A73,A347,2,0,,A73 x A347,Ex-PVP and public founder inbreds (PMC5728570),A347 0.50; G3 0.25; AR9 0.25
+A251,A73,Oh51A,2,0,,A73 x Oh51A,Ex-PVP and public founder inbreds (PMC5728570),Oh51A 0.50; G3 0.25; AR9 0.25
+A258,A73,Os420,2,0,,,open-access literature (PMC12807035),Os420 0.50; G3 0.25; AR9 0.25
+A265,B164,H76,1,0,,(B164 x H76) B164 (2),Ex-PVP and public founder inbreds (PMC5728570),B164 0.50; H76 0.50
+A295,A344,L317,1,0,,A344 x L317,Ex-PVP and public founder inbreds (PMC5728570),A344 0.50; L317 0.50
+A321,,,0,1,yes,,named as a parent only,
+A33GB4,,,0,1,yes,,named as a parent only,
+A344,,,0,1,yes,,named as a parent only,
+A347,,,0,2,yes,,named as a parent only,
+A34CB4,,,0,1,yes,,named as a parent only,
+A374,,,0,1,yes,,named as a parent only,
+A375,,,0,1,yes,,named as a parent only,
+A392,,,0,1,yes,,named as a parent only,
+A401,A347,K230,1,0,,,open-access literature (PMC12807035),A347 0.50; K230 0.50
+A405,,,0,1,yes,,named as a parent only,
+A427,CC36,A405,1,0,,,open-access literature (PMC12807035),A405 0.50; CC36 0.50
+A509,A78,A109,1,0,,A78 x A109,Ex-PVP and public founder inbreds (PMC5728570),A78 0.50; A109 0.50
+A548,(A375 X Pioneer Long Ear),A375,1,0,,,open-access literature (PMC12807035),A375 0.50; (A375 X Pioneer Long Ear) 0.50
+A554,WD,Wf9,1,0,,(WD x Wf9) WD (2),Ex-PVP and public founder inbreds (PMC5728570),Wf9 0.50; WD 0.50
+A556,B164-886,A237,1,0,,B164-886 x A237,Ex-PVP and public founder inbreds (PMC5728570),B164-886 0.50; A237 0.50
+A619,A171,Oh43,2,1,,(A171 x Oh43) Oh43,Ex-PVP and public founder inbreds (PMC5728570),A171 0.50; W8 0.25; Oh40B 0.25
+A619HT,,,0,1,yes,,named as a parent only,
+A627,A392,R61,1,0,,,open-access literature (PMC12807035),R61 0.50; A392 0.50
+A632,Mt42,B14,1,4,,(Mt42 x B14) B14 (3),Ex-PVP and public founder inbreds (PMC5728570),Mt42 0.50; B14 0.50
+A632 X RB14AHtA X RB14AHtB,,,0,1,yes,,named as a parent only,
+A632Ht,,,0,6,yes,,named as a parent only,
+A634,[(Mt42 x B14) B14 S1],B14,1,4,,[(Mt42 x B14) B14 S1] x B14 (2),Ex-PVP and public founder inbreds (PMC5728570),[(Mt42 x B14) B14 S1] 0.50; B14 0.50
+A634 (Mt42 X B14 BC3),,,0,2,yes,,named as a parent only,
+A634*10(yellow dent inbred),,,0,1,yes,,named as a parent only,
+A634H,,,0,1,yes,,named as a parent only,
+A635,ND302,B14,1,2,,(ND302 x B14) B14 (2),Ex-PVP and public founder inbreds (PMC5728570),B14 0.50; ND302 0.50
+A635 Cms Ht,,,0,1,yes,,named as a parent only,
+A635Ht,,,0,2,yes,,named as a parent only,
+A636,,,0,1,yes,,named as a parent only,
+A641,ND203,B14,1,1,,ND203 x B14,Ex-PVP and public founder inbreds (PMC5728570),B14 0.50; ND203 0.50
+A649,V3,A321,1,0,,,open-access literature (PMC12807035),V3 0.50; A321 0.50
+A656,[(Mt42 x B14) S1],B14,1,1,,[(Mt42 x B14) S1] x B14,Ex-PVP and public founder inbreds (PMC5728570),[(Mt42 x B14) S1] 0.50; B14 0.50
+A662,,,0,2,yes,,named as a parent only,
+A672,PI172326,A632,2,0,,,open-access literature (PMC12807035),PI172326 0.50; Mt42 0.25; B14 0.25
+A679,A662,B73,1,0,,,open-access literature (PMC12807035),B73 0.50; A662 0.50
+A680,A662,B73,1,0,,,open-access literature (PMC12807035),B73 0.50; A662 0.50
+A682,AS‑D,Mo17,2,0,,,open-access literature (PMC12807035),AS‑D 0.50; C.l.187-2 0.25; C103 0.25
+A73,G3,AR9,1,3,,,open-access literature (PMC12807035),G3 0.50; AR9 0.50
+A78,,,0,1,yes,,named as a parent only,
+A797NW,K64(4),HtN,1,0,,,open-access literature (PMC12807035),HtN 0.50; K64(4) 0.50
+ABA10,,,0,1,yes,,named as a parent only,
+AC26,,,0,1,yes,,named as a parent only,
+AC34,,,0,1,yes,,named as a parent only,
+AC54,,,0,1,yes,,named as a parent only,
+Ac8730SR-##-124-1-5-B-1-#,,,0,1,yes,,named as a parent only,
+AD18,,,0,1,yes,,named as a parent only,
+AQA3,ABA10,FBAB,1,0,,ABA10 x FBAB,Ex-PVP and public founder inbreds (PMC5728570),FBAB 0.50; ABA10 0.50
+AR9,,,0,2,yes,,named as a parent only,
+AS10631,,,0,1,yes,,named as a parent only,
+AS3(synthetic),,,0,1,yes,,named as a parent only,
+AS6103,AS10631,A632 X RB14AHtA X RB14AHtB,1,0,,,open-access literature (PMC12807035),AS10631 0.50; A632 X RB14AHtA X RB14AHtB 0.50
+ASA,,,0,1,yes,,named as a parent only,
+AST2 Selected Yellow Sweet S19,,,0,2,yes,,named as a parent only,
+AST2/236-2S1,,,0,1,yes,,named as a parent only,
+AST2/236-2S1/S17,,,0,1,yes,,named as a parent only,
+AST2/US 3-5S1,,,0,2,yes,,named as a parent only,
+AST2BC1F18,,,0,1,yes,,named as a parent only,
+AST2S1BC1F17,,,0,1,yes,,named as a parent only,
+AST2S1BC1F18,,,0,1,yes,,named as a parent only,
+AS‑D,,,0,1,yes,,named as a parent only,
+AT2,,,0,1,yes,,named as a parent only,
+B-line Composite,,,0,1,yes,,named as a parent only,
+B02,,,0,1,yes,,named as a parent only,
+B09,,,0,1,yes,,named as a parent only,
+B10,,,0,1,yes,,named as a parent only,
+B104,,,0,3,yes,,named as a parent only,
+B109,BS20SC1,B73,1,0,,,open-access literature (PMC12807035),BS20SC1 0.50; B73 0.50
+B110XFR2128-B,,,0,1,yes,,named as a parent only,
+B14,,,0,11,yes,,named as a parent only,
+B14 x B96 x I205 x IDT,,,0,1,yes,,named as a parent only,
+B14A,Cuzco,B14,1,1,,Cuzco x B14 (8),Ex-PVP and public founder inbreds (PMC5728570),Cuzco 0.50; B14 0.50
+B14AH,,,0,1,yes,,named as a parent only,
+B14AHt,,,0,1,yes,,named as a parent only,
+B164,,,0,1,yes,,named as a parent only,
+B164-886,,,0,1,yes,,named as a parent only,
+B33,,,0,1,yes,,named as a parent only,
+B36,,,0,1,yes,,named as a parent only,
+B37,,,0,8,yes,,named as a parent only,
+B37H,,,0,1,yes,,named as a parent only,
+B37Ht,,,0,4,yes,,named as a parent only,
+B37Ht X C103 X Mp3204,,,0,1,yes,,named as a parent only,
+B46,W22,B10,2,0,,,open-access literature (PMC12807035),B10 0.50; W25 0.25; Ill_B10 0.25
+B47,B37,SD105,1,1,,B37 x SD105,Ex-PVP and public founder inbreds (PMC5728570),B37 0.50; SD105 0.50
+B59,N32,B14,1,0,,N32 x B14 (2),Ex-PVP and public founder inbreds (PMC5728570),B14 0.50; N32 0.50
+B6,,,0,1,yes,,named as a parent only,
+B64,41.2504B,B14,1,1,,41.2504B x B14 (3),Ex-PVP and public founder inbreds (PMC5728570),41.2504B 0.50; B14 0.50
+B65,Ky114,Wf9 (4) X 41.2504B,1,0,,,open-access literature (PMC12807035),Wf9 (4) X 41.2504B 0.50; Ky114 0.50
+B66,B33,Oh43,2,0,,,open-access literature (PMC12807035),B33 0.50; W8 0.25; Oh40B 0.25
+B68,41.2504B,B14,1,1,,41.2504B x B14 (3),Ex-PVP and public founder inbreds (PMC5728570),41.2504B 0.50; B14 0.50
+B70,M14,C103,2,0,,,open-access literature (PMC12807035),C103 0.50; BR10 0.25; R8 0.25
+B73,,,0,39,yes,,named as a parent only,
+B73(3); shares a common BC3F1 family with NC292,,,0,2,yes,,named as a parent only,
+B73Ht,,,0,5,yes,,named as a parent only,
+B76,C.I.31A,B37,1,1,,(C.I.31A x B37) B37,Ex-PVP and public founder inbreds (PMC5728570),B37 0.50; C.I.31A 0.50
+B83,,,0,1,yes,,named as a parent only,
+B84,,,0,4,yes,,named as a parent only,
+B84(BS13),,,0,1,yes,,named as a parent only,
+B87,,,0,1,yes,,named as a parent only,
+B89,,,0,1,yes,,named as a parent only,
+B97,,,0,2,yes,,named as a parent only,
+BA702,,,0,1,yes,,named as a parent only,
+BCC03,LH51,,1,0,,3224 x LH51,Ex-PVP and public founder inbreds (PMC5728570),LH51 1.00
+BETASYN,,,0,8,yes,,named as a parent only,
+BGEM-0087-N,(DULCILLO DE NO SON57/PHZ51),PHZ51 #001-(2n)-001-001-B,1,0,,,open-access literature (PMC10587583),PHZ51 #001-(2n)-001-001-B 0.50; (DULCILLO DE NO SON57/PHZ51) 0.50
+BGEM-0088-N,(DULCILLO DE NO SON57/PHZ51),PHZ51 #002-(2n)-002,1,0,,,open-access literature (PMC10587583),PHZ51 #002-(2n)-002 0.50; (DULCILLO DE NO SON57/PHZ51) 0.50
+BGEM-0108-S,(ELOTES OCCIDENT NAY29/PHB47),PHB47 #002-(2n)-001-001-B,1,0,,,open-access literature (PMC10587583),(ELOTES OCCIDENT NAY29/PHB47) 0.50; PHB47 #002-(2n)-001-001-B 0.50
+BGEM-0109-N,(ELOTES OCCIDENT DGO236/PHZ51),PHZ51 #004-(2n)-002-002-B,1,0,,,open-access literature (PMC10587583),PHZ51 #004-(2n)-002-002-B 0.50; (ELOTES OCCIDENT DGO236/PHZ51) 0.50
+BGEM-0120-N,(Jora - ANC 1/PHZ61 B),PHZ51,2,0,,,open-access literature (PMC10587583),(Jora - ANC 1/PHZ61 B) 0.50; PH848 0.25; PH814 0.25
+BGEM-0121-N,(Jora - ANC 1/PHZ61 B),PHZ51,2,0,,,open-access literature (PMC10587583),(Jora - ANC 1/PHZ61 B) 0.50; PH848 0.25; PH814 0.25
+BGEM-0162-S,(MORADO BOV567/PHB47),PHB47 #002-(2n)-001,1,0,,,open-access literature (PMC10587583),(MORADO BOV567/PHB47) 0.50; PHB47 #002-(2n)-001 0.50
+BGEM-0167-S,(MORADO BOV567/PHB47),PHB47 #005-(2n)-003,1,0,,,open-access literature (PMC10587583),(MORADO BOV567/PHB47) 0.50; PHB47 #005-(2n)-003 0.50
+BR10,,,0,1,yes,,named as a parent only,
+Brazil inbred 479,,,0,1,yes,,named as a parent only,
+BS16(Syn),,,0,1,yes,,named as a parent only,
+BS20SC1,,,0,1,yes,,named as a parent only,
+BSSS2,,,0,1,yes,,named as a parent only,
+C.I.31A,,,0,1,yes,,named as a parent only,
+C.I.90A,,,0,1,yes,,named as a parent only,
+C.l.187-2,,,0,2,yes,,named as a parent only,
+C.l.540,,,0,1,yes,,named as a parent only,
+C060,,,0,1,yes,,named as a parent only,
+C102,,,0,1,yes,,named as a parent only,
+C103,,,0,8,yes,,named as a parent only,
+C103G,,,0,1,yes,,named as a parent only,
+C11,,,0,1,yes,,named as a parent only,
+C123,C102,C103,1,0,,C102 x C103,Ex-PVP and public founder inbreds (PMC5728570),C103 0.50; C102 0.50
+C123Ht,,,0,1,yes,,named as a parent only,
+C195C,Huawei 204,Thai Introduced Open Pollinated Line,1,0,,,open-access literature (PMC12584308),Thai Introduced Open Pollinated Line 0.50; Huawei 204 0.50
+C241C,Richao-1,AST2 Selected Yellow Sweet S19,1,0,,,open-access literature (PMC12584308),AST2 Selected Yellow Sweet S19 0.50; Richao-1 0.50
+C243C,Richao-1,AST2 Selected Yellow Sweet S19,1,0,,,open-access literature (PMC12584308),AST2 Selected Yellow Sweet S19 0.50; Richao-1 0.50
+C251C,Richao-1,AST2BC1F18,1,0,,,open-access literature (PMC12584308),AST2BC1F18 0.50; Richao-1 0.50
+C263C,Richao-1,AST2S1BC1F18,1,0,,,open-access literature (PMC12584308),AST2S1BC1F18 0.50; Richao-1 0.50
+C273C,Richao-1,AST2S1BC1F17,1,0,,,open-access literature (PMC12584308),AST2S1BC1F17 0.50; Richao-1 0.50
+C286C,Richao-1,Richao-1 Selected Yellow Hard S15,1,0,,,open-access literature (PMC12584308),Richao-1 Selected Yellow Hard S15 0.50; Richao-1 0.50
+C298C,AST2/236-2S1,Richao-1/AST2S1/S16,1,0,,,open-access literature (PMC12584308),Richao-1/AST2S1/S16 0.50; AST2/236-2S1 0.50
+C299C,AST2/US 3-5S1,Richao-1/AST2S1/S17,1,0,,,open-access literature (PMC12584308),AST2/US 3-5S1 0.50; Richao-1/AST2S1/S17 0.50
+C300C,AST2/US 3-5S1,AST2/236-2S1/S17,1,0,,,open-access literature (PMC12584308),AST2/236-2S1/S17 0.50; AST2/US 3-5S1 0.50
+C45C,Fan,1132BC2F24,1,0,,,open-access literature (PMC12584308),1132BC2F24 0.50; Fan 0.50
+C76C,Population 2,Induced Selection Sweet White,1,0,,,open-access literature (PMC12584308),Population 2 0.50; Induced Selection Sweet White 0.50
+CB59G,,,0,5,yes,,named as a parent only,
+CC36,,,0,1,yes,,named as a parent only,
+CD1,,,0,1,yes,,named as a parent only,
+CE18,,,0,1,yes,,named as a parent only,
+CH753-4,A635,A636,2,0,,,open-access literature (PMC12807035),A636 0.50; B14 0.25; ND302 0.25
+Chang7-2,HZ4,WeiChun,1,0,,,open-access literature (PMC5223130),WeiChun 0.50; HZ4 0.50
+CHO5015,,,0,1,yes,,named as a parent only,
+CI 540,,,0,1,yes,,named as a parent only,
+CI187-2,,,0,1,yes,,named as a parent only,
+CIMBL10,(CML 408 / B104),(CML 411/ B104),1,0,,,open-access literature (PMC12810056),(CML 408 / B104) 0.50; (CML 411/ B104) 0.50
+CIMBL106,MAS[206/312]-23-2-1-1-BBB,[BETASYN]BC1-10-2-1-#-B,1,0,,,open-access literature (PMC12810056),MAS[206/312]-23-2-1-1-BBB 0.50; [BETASYN]BC1-10-2-1-#-B 0.50
+CIMBL107,MAS[206/312]-23-2-1-1-BBB,[BETASYN]BC1-11-3-1-1-1,1,0,,,open-access literature (PMC12810056),MAS[206/312]-23-2-1-1-BBB 0.50; [BETASYN]BC1-11-3-1-1-1 0.50
+CIMBL108,MAS[206/312]-23-2-1-1-BBB,[BETASYN]BC1-3-7-1-1-1,1,0,,,open-access literature (PMC12810056),MAS[206/312]-23-2-1-1-BBB 0.50; [BETASYN]BC1-3-7-1-1-1 0.50
+CIMBL109,MAS[206/312]-23-2-1-1-BBB,[BETASYN]BC1-6-1-1-1-1,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-6-1-1-1-1 0.50; MAS[206/312]-23-2-1-1-BBB 0.50
+CIMBL110,MAS[206/312]-23-2-1-1-BBB,[BETASYN]BC1-9-3-1-1-1,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-9-3-1-1-1 0.50; MAS[206/312]-23-2-1-1-BBB 0.50
+CIMBL111,MAS[MSR/312]-117-2-2-1-BBB,[BETASYN]BC1-11-5-2-1-1,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-11-5-2-1-1 0.50; MAS[MSR/312]-117-2-2-1-BBB 0.50
+CIMBL116,OBATANPA-SRc1F3(balbulk1)-#bal,[BETASYN]BC1-54-1-2-BBB,1,0,,,open-access literature (PMC12810056),OBATANPA-SRc1F3(balbulk1)-#bal 0.50; [BETASYN]BC1-54-1-2-BBB 0.50
+CIMBL119,P390Am,CMLc4F253-B-2-2-4-1-BB,1,0,,,open-access literature (PMC12810056),CMLc4F253-B-2-2-4-1-BB 0.50; P390Am 0.50
+CIMBL13,CML285,B104,1,0,,,open-access literature (PMC12810056),B104 0.50; CML285 0.50
+CIMBL133,SAM4(Angola),[BETASYN]BC1-66-1-3-BBB,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-66-1-3-BBB 0.50; SAM4(Angola) 0.50
+CIMBL15,CL-RCY020,CL-02450,1,0,,,open-access literature (PMC12810056),CL-RCY020 0.50; CL-02450 0.50
+CIMBL155,ZM305,[BETASYN]BC1-29-1-1-B,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-29-1-1-B 0.50; ZM305 0.50
+CIMBL156,ZM305,[BETASYN]BC1-58-2-3-B,1,0,,,open-access literature (PMC12810056),ZM305 0.50; [BETASYN]BC1-58-2-3-B 0.50
+CIMBL157,ZM305,[BETASYN]BC1-59-1-2-BBB,1,0,,,open-access literature (PMC12810056),ZM305 0.50; [BETASYN]BC1-59-1-2-BBB 0.50
+CIMBL16,CML 288,NC300,1,0,,,open-access literature (PMC12810056),CML 288 0.50; NC300 0.50
+CIMBL17,CML 326,B104,1,0,,,open-access literature (PMC12810056),B104 0.50; CML 326 0.50
+CIMBL18,CML161,CL-02603,1,0,,,open-access literature (PMC12810056),CML161 0.50; CL-02603 0.50
+CIMBL21,CML285,NC300,1,0,,,open-access literature (PMC12810056),CML285 0.50; NC300 0.50
+CIMBL22,CML454,CL-02603,1,0,,,open-access literature (PMC12810056),CL-02603 0.50; CML454 0.50
+CIMBL23,CML454,CL-02603,1,0,,,open-access literature (PMC12810056),CL-02603 0.50; CML454 0.50
+CIMBL24,CML454,CML451,2,0,,,open-access literature (PMC12810056),CML454 0.50; NPH28]-1-2-1-1-3-1-B*6 0.25; [NPH28-1/G25) 0.25
+CIMBL25,CML479,CLQ-RCYQ41,2,0,,,open-access literature (PMC12810056),CLQ-RCYQ41 0.50; P24STE-5 0.25; 24STE-17 0.25
+CIMBL26,CML479,CLQ-RCYQ41,2,0,,,open-access literature (PMC12810056),CLQ-RCYQ41 0.50; P24STE-5 0.25; 24STE-17 0.25
+CIMBL27,CML479,CLQ-RCYQ41,2,0,,,open-access literature (PMC12810056),CLQ-RCYQ41 0.50; P24STE-5 0.25; 24STE-17 0.25
+CIMBL28,CML479,CLQ-RCYQ41,2,0,,,open-access literature (PMC12810056),CLQ-RCYQ41 0.50; P24STE-5 0.25; 24STE-17 0.25
+CIMBL29,CML481,CML454,1,0,,,open-access literature (PMC12810056),CML481 0.50; CML454 0.50
+CIMBL30,KU1409,DE3/KU1409,1,0,,,open-access literature (PMC12810056),KU1409 0.50; DE3/KU1409 0.50
+CIMBL31,KU1409,KU1414-SR/CI187,1,0,,,open-access literature (PMC12810056),KU1409 0.50; KU1414-SR/CI187 0.50
+CIMBL32,KU1409,KU1414-SR/KUI2007,1,0,,,open-access literature (PMC12810056),KU1409 0.50; KU1414-SR/KUI2007 0.50
+CIMBL33,KU1409,KU1414-SR/KVI11,1,0,,,open-access literature (PMC12810056),KU1409 0.50; KU1414-SR/KVI11 0.50
+CIMBL34,KU1409,KU1414-SR/KVI3,1,0,,,open-access literature (PMC12810056),KU1409 0.50; KU1414-SR/KVI3 0.50
+CIMBL38,KU1409,KU1414-SR/SC213,1,0,,,open-access literature (PMC12810056),KU1409 0.50; KU1414-SR/SC213 0.50
+CIMBL39,KU1409,KU1414-SR/SC55,1,0,,,open-access literature (PMC12810056),KU1409 0.50; KU1414-SR/SC55 0.50
+CIMBL40,KU1409,SC55/KU1409,1,0,,,open-access literature (PMC12810056),KU1409 0.50; SC55/KU1409 0.50
+CIMBL42,NC300,Tx772,1,0,,,open-access literature (PMC12810056),Tx772 0.50; NC300 0.50
+CIMBL44,SYN-Y-STR-34-1-1-1-1-2-1-BBBBB,NC354/SYN-Y-STR-34-1-1-1-1-2-1-BBBBB,1,0,,,open-access literature (PMC12810056),NC354/SYN-Y-STR-34-1-1-1-1-2-1-BBBBB 0.50; SYN-Y-STR-34-1-1-1-1-2-1-BBBBB 0.50
+CIMBL45,Tx601XB104-B,B110XFR2128-B,1,0,,,open-access literature (PMC12810056),B110XFR2128-B 0.50; Tx601XB104-B 0.50
+CIMBL46,[[[NAW5867/P30SR]-43-2/[NAW5867/P30SR]-114-1]-9-3-3-B-1-B/CML395-1]-B-13-1-B-4-#,[BETASYN]BC1-8-1-1-1-1,1,0,,,open-access literature (PMC12810056),[[[NAW5867/P30SR]-43-2/[NAW5867/P30SR]-114-1]-9-3-3-B-1-B/CML395-1]-B-13-1-B-4-# 0.50; [BETASYN]BC1-8-1-1-1-1 0.50
+CIMBL47,DTPYC9-F11-2-3-1-1-BB,DTPYC9-F46-1-2-1-1-B,1,0,,,open-access literature (PMC12810056),DTPYC9-F11-2-3-1-1-BB 0.50; DTPYC9-F46-1-2-1-1-B 0.50
+CIMBL48,DTPYC9-F46-1-2-1-1-B,DTPYC9-F74-1-1-1-1-BB,1,0,,,open-access literature (PMC12810056),DTPYC9-F46-1-2-1-1-B 0.50; DTPYC9-F74-1-1-1-1-BB 0.50
+CIMBL49,DTPYC9-F65-2-2-1-1-BB,DTPYC9-F65-2-3-1-1-BB,1,0,,,open-access literature (PMC12810056),DTPYC9-F65-2-2-1-1-BB 0.50; DTPYC9-F65-2-3-1-1-BB 0.50
+CIMBL51,[GQL5/[GQL5/[MSRXPOOL9]C1F2-205-1(OSU23i)-5-3-X-X-1-B-B]F2-4sx]-8-6-BB,[BETASYN]BC1-6-5-1-1-1,1,0,,,open-access literature (PMC12810056),[GQL5/[GQL5/[MSRXPOOL9]C1F2-205-1(OSU23i)-5-3-X-X-1-B-B]F2-4sx]-8-6-BB 0.50; [BETASYN]BC1-6-5-1-1-1 0.50
+CIMBL52,[GQL5/[GQL5/CML202]F2-1sx]-3-1-2-B,[BETASYN]BC1-2-5-1-1-1,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-2-5-1-1-1 0.50; [GQL5/[GQL5/CML202]F2-1sx]-3-1-2-B 0.50
+CIMBL53,SAM4,BETASYN,1,0,,,open-access literature (PMC12810056),BETASYN 0.50; SAM4 0.50
+CIMBL54,SAM4,BETASYN,1,0,,,open-access literature (PMC12810056),BETASYN 0.50; SAM4 0.50
+CIMBL55,SAM4,BETASYN,1,0,,,open-access literature (PMC12810056),BETASYN 0.50; SAM4 0.50
+CIMBL56,SAM4,BETASYN,1,0,,,open-access literature (PMC12810056),BETASYN 0.50; SAM4 0.50
+CIMBL57,ZM305,BETASYN,1,0,,,open-access literature (PMC12810056),BETASYN 0.50; ZM305 0.50
+CIMBL58,ZM305,BETASYN,1,0,,,open-access literature (PMC12810056),BETASYN 0.50; ZM305 0.50
+CIMBL59,ZM305,BETASYN,1,0,,,open-access literature (PMC12810056),BETASYN 0.50; ZM305 0.50
+CIMBL6,Ac8730SR-##-124-1-5-B-1-#,[BETASYN]BC1-16-2-3-1-1,1,0,,,open-access literature (PMC12810056),Ac8730SR-##-124-1-5-B-1-# 0.50; [BETASYN]BC1-16-2-3-1-1 0.50
+CIMBL60,ZM305,BETASYN,1,0,,,open-access literature (PMC12810056),BETASYN 0.50; ZM305 0.50
+CIMBL73,CML329,MBR C3 AmF25-2-1-1-BBB,1,0,,,open-access literature (PMC12810056),MBR C3 AmF25-2-1-1-BBB 0.50; CML329 0.50
+CIMBL74,CML445,[BETASYN]BC1-2-2-5-1-1,1,0,,,open-access literature (PMC12810056),CML445 0.50; [BETASYN]BC1-2-2-5-1-1 0.50
+CIMBL75,CML445,[BETASYN]BC1-9-2-3-1-1,1,0,,,open-access literature (PMC12810056),CML445 0.50; [BETASYN]BC1-9-2-3-1-1 0.50
+CIMBL77,CML489,[BETASYN]BC1-2-#-B,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-2-#-B 0.50; CML489 0.50
+CIMBL78,CML489,[BETASYN]BC1-5-2-1-2-1,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-5-2-1-2-1 0.50; CML489 0.50
+CIMBL79,CML489,[BETASYN]BC1-7-2-1-1-1,1,0,,,open-access literature (PMC12810056),[BETASYN]BC1-7-2-1-1-1 0.50; CML489 0.50
+CIMBL8,B104,NC300,1,0,,,open-access literature (PMC12810056),B104 0.50; NC300 0.50
+CIMBL81,Cuba,Guad C3 F125 -2-2-1-BBB,1,0,,,open-access literature (PMC12810056),Guad C3 F125 -2-2-1-BBB 0.50; Cuba 0.50
+CIMBL82,Cuba,Guad C3 F42-2-1-1-BBB,1,0,,,open-access literature (PMC12810056),Guad C3 F42-2-1-1-BBB 0.50; Cuba 0.50
+CL-02450,,,0,1,yes,,named as a parent only,
+CL-02603,,,0,3,yes,,named as a parent only,
+CL-RCY020,,,0,1,yes,,named as a parent only,
+CLQ-RCYQ41,,,0,4,yes,,named as a parent only,
+CM105,CMV3,B14,1,4,,CMV3 x B14 (2),Ex-PVP and public founder inbreds (PMC5728570),CMV3 0.50; B14 0.50
+CM11,,,0,1,yes,,named as a parent only,
+CM65,,,0,1,yes,,named as a parent only,
+CM7,W85,CMV3,1,1,,W85 x CMV3,Ex-PVP and public founder inbreds (PMC5728570),CMV3 0.50; W85 0.50
+CM7-24,,,0,1,yes,,named as a parent only,
+CML 288,,,0,1,yes,,named as a parent only,
+CML 326,,,0,1,yes,,named as a parent only,
+CML121,PI218191/PI209135//PI226685/P1317328,P47/MPSWCB4,1,0,,,open-access literature (PMC12810056),PI218191/PI209135//PI226685/P1317328 0.50; P47/MPSWCB4 0.50
+CML122,MP704,MP78:518,1,0,,,open-access literature (PMC12810056),MP704 0.50; MP78:518 0.50
+CML159,,,0,1,yes,,named as a parent only,
+CML161,,,0,1,yes,,named as a parent only,
+CML176,,,0,1,yes,,named as a parent only,
+CML206,EV7992#,EVPO44SRBC3,1,0,,,open-access literature (PMC5223130),EV7992# 0.50; EVPO44SRBC3 0.50
+CML285,,,0,2,yes,,named as a parent only,
+CML287,P24F26,27F1,1,0,,,open-access literature (PMC12810056),27F1 0.50; P24F26 0.50
+CML290,P28,TSR,1,0,,,open-access literature (PMC12810056),P28 0.50; TSR 0.50
+CML329,,,0,1,yes,,named as a parent only,
+CML330,89[SUWAN8422],[P47S3/MP78:518]#-7-1-1-1-1-1-B-#-BB,1,0,,,open-access literature (PMC5223130),89[SUWAN8422] 0.50; [P47S3/MP78:518]#-7-1-1-1-1-1-B-#-BB 0.50
+CML389,,,0,1,yes,,named as a parent only,
+CML415,KC3001,KC3002-22-2-1-B-4-BBBBBBBB,1,0,,,open-access literature (PMC12810056),KC3002-22-2-1-B-4-BBBBBBBB 0.50; KC3001 0.50
+CML445,,,0,2,yes,,named as a parent only,
+CML451,[NPH28-1/G25),NPH28]-1-2-1-1-3-1-B*6,1,1,,,open-access literature (PMC12810056),NPH28]-1-2-1-1-3-1-B*6 0.50; [NPH28-1/G25) 0.50
+CML454,,,0,4,yes,,named as a parent only,
+CML479,P24STE-5,24STE-17,1,4,,,open-access literature (PMC12810056),P24STE-5 0.50; 24STE-17 0.50
+CML481,,,0,1,yes,,named as a parent only,
+CML489,,,0,3,yes,,named as a parent only,
+CML504,COMPE2/P43SR,COMPE2,1,0,,,open-access literature (PMC5223130),COMPE2/P43SR 0.50; COMPE2 0.50
+CMLc4F253-B-2-2-4-1-BB,,,0,1,yes,,named as a parent only,
+CMV3,,,0,2,yes,,named as a parent only,
+COMPE2,,,0,1,yes,,named as a parent only,
+COMPE2/P43SR,,,0,1,yes,,named as a parent only,
+CQ702rc,KS1030,,1,0,,KS1030 x 3535,Ex-PVP and public founder inbreds (PMC5728570),KS1030 1.00
+CR14,(B73Ht x CM105),(B73Ht x CQ187),1,0,,(B73Ht x CM105) x (B73Ht x CQ187),Ex-PVP and public founder inbreds (PMC5728570),(B73Ht x CQ187) 0.50; (B73Ht x CM105) 0.50
+CR1Ht,W117Ht,Mo17Ht,2,0,,W117Ht x Mo17Ht,Ex-PVP and public founder inbreds (PMC5728570),Minnesota No. 13 0.50; Mo17Ht 0.50
+CS405,B73,K81,1,0,,B73 x K81,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; K81 0.50
+CS608,(Oh514 x B68Ht),CD1,1,0,,(Oh514 x B68Ht) x CD1,Ex-PVP and public founder inbreds (PMC5728570),CD1 0.50; (Oh514 x B68Ht) 0.50
+Cuba,,,0,2,yes,,named as a parent only,
+CUBA164,,,0,1,yes,,named as a parent only,
+Cuzco,,,0,1,yes,,named as a parent only,
+Dan340,Lu Jiu Kuan,C060,1,0,,,open-access literature (PMC5223130),Lu Jiu Kuan 0.50; C060 0.50
+Dan598,(Dan340 × Danhuang11),(Danhuang02 × Dan599),1,0,,,open-access literature (PMC5223130),(Danhuang02 × Dan599) 0.50; (Dan340 × Danhuang11) 0.50
+DE2,P3140,P3751,1,0,,,open-access literature (PMC12807035),P3140 0.50; P3751 0.50
+DE3,XL212,N11a,1,0,,,open-access literature (PMC12807035),XL212 0.50; N11a 0.50
+DE3/KU1409,,,0,1,yes,,named as a parent only,
+DE4,DKXL212,N11a,1,0,,,open-access literature (PMC12807035),DKXL212 0.50; N11a 0.50
+DE811,B68,B37Ht X C103 X Mp3204,2,0,,,open-access literature (PMC12807035),B37Ht X C103 X Mp3204 0.50; 41.2504B 0.25; B14 0.25
+Derived from B73,,,0,1,yes,,named as a parent only,
+DJ7,BS16(Syn),B73,1,0,,BS16(Syn) x B73 (3),Ex-PVP and public founder inbreds (PMC5728570),BS16(Syn) 0.50; B73 0.50
+DK78002A,B73,A634 (Mt42 X B14 BC3),1,0,,,open-access literature (PMC12807035),B73 0.50; A634 (Mt42 X B14 BC3) 0.50
+DK78010,B73,A634(Mt42 X B14 BC3),1,0,,,open-access literature (PMC12807035),B73 0.50; A634 (Mt42 X B14 BC3) 0.50
+DK78371A,4726 (H4106 X 4301),Iowa long ear,1,0,,,open-access literature (PMC12807035),4726 (H4106 X 4301) 0.50; Iowa Long Ear 0.50
+DKFAPW,B14AHt,B37Ht,1,0,,,open-access literature (PMC12807035),B37Ht 0.50; B14AHt 0.50
+DKFBHJ,FBAB(B14 X LH43),B84(BS13),1,0,,,open-access literature (PMC12807035),B84(BS13) 0.50; FBAB(B14 X LH43) 0.50
+DKIB014,H99,PH3901,1,0,,,open-access literature (PMC12807035),PH3901 0.50; H99 0.50
+DKMBNA,Mo17-H (187-2 X C103/Ht),MDA-28 (BPA X E00M Comp),1,0,,,open-access literature (PMC12807035),Mo17-H (187-2 X C103/Ht) 0.50; MDA-28 (BPA X E00M Comp) 0.50
+DKXL212,,,0,1,yes,,named as a parent only,
+DTPWC8F31-4-2-1-6/CML444,,,0,1,yes,,named as a parent only,
+DTPYC9-F11-2-3-1-1-BB,,,0,1,yes,,named as a parent only,
+DTPYC9-F46-1-2-1-1-B,,,0,2,yes,,named as a parent only,
+DTPYC9-F65-2-2-1-1-BB,,,0,1,yes,,named as a parent only,
+DTPYC9-F65-2-3-1-1-BB,,,0,1,yes,,named as a parent only,
+DTPYC9-F74-1-1-1-1-BB,,,0,1,yes,,named as a parent only,
+E8501,FRMo17,,1,0,,387 x FRMo17,Ex-PVP and public founder inbreds (PMC5728570),FRMo17 1.00
+early Krug line,,,0,1,yes,,named as a parent only,
+Ent320:92SEW2-77,,,0,1,yes,,named as a parent only,
+EV7992#,,,0,1,yes,,named as a parent only,
+EVPO44SRBC3,,,0,1,yes,,named as a parent only,
+F118,B73,T220,1,0,,B73 x T220,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; T220 0.50
+Fan,,,0,1,yes,,named as a parent only,
+FAPW,B14AH,B37H,1,0,,B14AH x B37H,Ex-PVP and public founder inbreds (PMC5728570),B37H 0.50; B14AH 0.50
+FBAB,,,0,2,yes,,named as a parent only,
+FBAB(B14 X LH43),,,0,1,yes,,named as a parent only,
+FBHJ,B84,FBAB,1,0,,B84 x FBAB (1),Ex-PVP and public founder inbreds (PMC5728570),FBAB 0.50; B84 0.50
+FBLA,1094-H,A656,2,0,,1094-H x A656,Ex-PVP and public founder inbreds (PMC5728570),1094-H 0.50; [(Mt42 x B14) S1] 0.25; B14 0.25
+Fengle303,Jing725,Jing2416,1,0,,,open-access literature (PMC10451083),Jing725 0.50; Jing2416 0.50
+FR 19,W438,A635,2,0,,W438 x A635,Ex-PVP and public founder inbreds (PMC5728570),W438 0.50; B14 0.25; ND302 0.25
+FR23,,,0,1,yes,,named as a parent only,
+FR805 X B73,,,0,1,yes,,named as a parent only,
+FRMo17,,,0,1,yes,,named as a parent only,
+G21,,,0,2,yes,,named as a parent only,
+G27,,,0,1,yes,,named as a parent only,
+G3,,,0,1,yes,,named as a parent only,
+G35,PHG3BD2,H7FS6 (or PH595),1,2,,PHG3BD2 x H7FS6 (or PH595),Ex-PVP and public founder inbreds (PMC5728570),PHG3BD2 0.50; H7FS6 (or PH595) 0.50
+G39,B37,B14 x B96 x I205 x IDT,1,4,,B37 x B14 x B96 x I205 x IDT,Ex-PVP and public founder inbreds (PMC5728570),B37 0.50; B14 x B96 x I205 x IDT 0.50
+G3BD2,,,0,2,yes,,named as a parent only,
+G3RZ1,,,0,1,yes,,named as a parent only,
+G42,,,0,1,yes,,named as a parent only,
+G48,,,0,1,yes,,named as a parent only,
+G50,,,0,5,yes,,named as a parent only,
+G93H,,,0,1,yes,,named as a parent only,
+G96,,,0,1,yes,,named as a parent only,
+GE440,,,0,3,yes,,named as a parent only,
+GEMS21,2152-02_DK888_S11_F2S4_65,97-Blk/97-99,1,0,,,open-access literature (PMC12906810),97-Blk/97-99 0.50; 2152-02_DK888_S11_F2S4_65 0.50
+GEMS30,2258-03_XL380_S11_F2S4_71,97-Blk/98,1,0,,,open-access literature (PMC12906810),2258-03_XL380_S11_F2S4_71 0.50; 97-Blk/98 0.50
+GLAMOS,,,0,1,yes,,named as a parent only,
+Golden Glow,,,0,2,yes,,named as a parent only,
+Guad C3 F125 -2-2-1-BBB,,,0,1,yes,,named as a parent only,
+Guad C3 F42-2-1-1-BBB,,,0,1,yes,,named as a parent only,
+H110,Oh514,PI 209135,1,0,,,open-access literature (PMC12807035),PI 209135 0.50; Oh514 0.50
+H113,H60,H55,1,0,,,open-access literature (PMC12807035),H55 0.50; H60 0.50
+H122w,74‑R336,FR805 X B73,1,0,,,open-access literature (PMC12807035),74‑R336 0.50; FR805 X B73 0.50
+H21,,,0,1,yes,,named as a parent only,
+H4101,,,0,1,yes,,named as a parent only,
+H42,CI187-2,2* M14,1,0,,,open-access literature (PMC12807035),2* M14 0.50; CI187-2 0.50
+H55,,,0,2,yes,,named as a parent only,
+H56,,,0,1,yes,,named as a parent only,
+H60,,,0,1,yes,,named as a parent only,
+H71,W22(2),NC24,2,0,,,open-access literature (PMC12807035),NC24 0.50; W25 0.25; Ill_B10 0.25
+H76,,,0,1,yes,,named as a parent only,
+H7FS6,,,0,1,yes,,named as a parent only,
+H7FS6 (or PH595),,,0,1,yes,,named as a parent only,
+H84,B37,GE440,1,0,,(B37 x GE440) HtHt,Ex-PVP and public founder inbreds (PMC5728570),B37 0.50; GE440 0.50
+H8431,(377 x B386),,1,0,,(377 x B386) x 347,Ex-PVP and public founder inbreds (PMC5728570),(377 x B386) 1.00
+H91,B14,GE440,1,0,,,open-access literature (PMC12807035),GE440 0.50; B14 0.50
+H93,B37,GE440,1,2,,(B37 x GE440) B37 (4) HtHt,Ex-PVP and public founder inbreds (PMC5728570),B37 0.50; GE440 0.50
+H95,Oh43,C.I.90A,2,0,,,open-access literature (PMC12807035),C.I.90A 0.50; W8 0.25; Oh40B 0.25
+H96,H55,H56,1,0,,,open-access literature (PMC12807035),H55 0.50; H56 0.50
+H99,,,0,2,yes,,named as a parent only,
+H99 x Mo17 Composite,,,0,1,yes,,named as a parent only,
+H99 × H99,,,0,1,yes,,named as a parent only,
+Half-sib pollinations within an S5 line derived from Peterson's ABPl3,,,0,1,yes,,named as a parent only,
+HB8229,A634H,,1,0,,8200 x A634H,Ex-PVP and public founder inbreds (PMC5728570),A634H 1.00
+HBA1,PHI3195,PHI3199,1,1,,PHI3195 x PHI3199,Ex-PVP and public founder inbreds (PMC5728570),PHI3195 0.50; PHI3199 0.50
+HD12,,,0,1,yes,,named as a parent only,
+HD38,,,0,1,yes,,named as a parent only,
+Hooker's Ht B Source,,,0,1,yes,,named as a parent only,
+HtN,,,0,1,yes,,named as a parent only,
+Huang C,(Huangxiao162 × Zi330/02),Tuxpeno,1,0,,,open-access literature (PMC5223130),(Huangxiao162 × Zi330/02) 0.50; Tuxpeno 0.50
+Huawei 204,,,0,1,yes,,named as a parent only,
+Hy,,,0,1,yes,,named as a parent only,
+HZ4,,,0,1,yes,,named as a parent only,
+IA2132,TSR,45 X 4329,1,0,,,open-access literature (PMC12807035),TSR 0.50; 45 X 4329 0.50
+IB014,H99,,1,1,,H99 x 3901 (1),Ex-PVP and public founder inbreds (PMC5728570),H99 1.00
+IB02,IBI,7309B,1,0,,IBI x 7309B,Ex-PVP and public founder inbreds (PMC5728570),IBI 0.50; 7309B 0.50
+IBB14,PHI3710,PHI3732,1,0,,PHI3710 x PHI3732,Ex-PVP and public founder inbreds (PMC5728570),PHI3732 0.50; PHI3710 0.50
+IBB15,J6,W70884,1,0,,J6 x W70884,Ex-PVP and public founder inbreds (PMC5728570),W70884 0.50; J6 0.50
+IBC2,Mo17Ht,J6,1,3,,Mo17Ht x J6 (1),Ex-PVP and public founder inbreds (PMC5728570),Mo17Ht 0.50; J6 0.50
+IBI,,,0,1,yes,,named as a parent only,
+IBI2,,,0,1,yes,,named as a parent only,
+IBI8,,,0,1,yes,,named as a parent only,
+ICI 193,PHI3732,CB59G,1,0,,PHI3732 x CB59G,Ex-PVP and public founder inbreds (PMC5728570),PHI3732 0.50; CB59G 0.50
+ICI 441,PHI3377,LH132,3,0,,PHI3377 x LH132,Ex-PVP and public founder inbreds (PMC5728570),PHI3377 0.50; B73 0.25; B37 0.12; GE440 0.12
+ICI 581,LH39,LH58,3,0,,LH39 x LH58,Ex-PVP and public founder inbreds (PMC5728570),LH58 0.50; L120 0.25; W8 0.12; Oh40B 0.12
+ICI 740,PHI3377,LH132,3,0,,PHI3377 x LH132,Ex-PVP and public founder inbreds (PMC5728570),PHI3377 0.50; B73 0.25; B37 0.12; GE440 0.12
+ICI 893,Pa91,B73,2,0,,Pa91 x B73 (1),Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; (Wf9 x Oh40B) S4 0.25; (38-11 x L317) 38-11 S4 0.25
+III.L,,,0,1,yes,,named as a parent only,
+IL557a,,,0,1,yes,,named as a parent only,
+IL677a,,,0,1,yes,,named as a parent only,
+Il778d,IL557a,IL677a,1,0,,,open-access literature (PMC12807035),IL677a 0.50; IL557a 0.50
+Ill L,,,0,1,yes,,named as a parent only,
+Ill_B10,,,0,1,yes,,named as a parent only,
+Illinois High Oi,,,0,1,yes,,named as a parent only,
+Illinois High Oil(2),,,0,1,yes,,named as a parent only,
+Induced Selection Sweet White,,,0,1,yes,,named as a parent only,
+Iowa Long Ear,,,0,2,yes,,named as a parent only,
+IRF314,PA91,LH98A,2,0,,,open-access literature (PMC12906810),LH98A 0.50; (Wf9 x Oh40B) S4 0.25; (38-11 x L317) 38-11 S4 0.25
+J6,,,0,2,yes,,named as a parent only,
+J8606,P101,C103G,1,0,,P101 x C103G,Ex-PVP and public founder inbreds (PMC5728570),C103G 0.50; P101 0.50
+Jing2416,,,0,7,yes,,named as a parent only,
+Jing2416D,,,0,1,yes,,named as a parent only,
+Jing2417,,,0,1,yes,,named as a parent only,
+Jing2418,,,0,1,yes,,named as a parent only,
+Jing4055,,,0,1,yes,,named as a parent only,
+Jing464,,,0,1,yes,,named as a parent only,
+Jing724,,,0,3,yes,,named as a parent only,
+Jing72464,,,0,1,yes,,named as a parent only,
+Jing725,,,0,2,yes,,named as a parent only,
+Jing88,,,0,1,yes,,named as a parent only,
+Jing92,,,0,3,yes,,named as a parent only,
+Jing92H,,,0,2,yes,,named as a parent only,
+JingB547,,,0,2,yes,,named as a parent only,
+JingDH3345,,,0,1,yes,,named as a parent only,
+Jingke665,Jing725,Jing92,1,0,,,open-access literature (PMC10451083),Jing725 0.50; Jing92 0.50
+Jingke968,Jing724,Jing92,1,0,,,open-access literature (PMC10451083),Jing724 0.50; Jing92 0.50
+JingMC01,,,0,3,yes,,named as a parent only,
+Jingnongke728,JingMC01,Jing2416,1,0,,,open-access literature (PMC10451083),Jing2416 0.50; JingMC01 0.50
+Jingnongke729,JingMC01,Jing2418,1,0,,,open-access literature (PMC10451083),Jing2418 0.50; JingMC01 0.50
+Jingnongke828,Jing88,Jing2416,1,0,,,open-access literature (PMC10451083),Jing88 0.50; Jing2416 0.50
+JK9681,Jing724,Jing92H,1,0,,,open-access literature (PMC10451083),Jing724 0.50; Jing92H 0.50
+JK9685,JingMC01,Jing92H,1,0,,,open-access literature (PMC10451083),JingMC01 0.50; Jing92H 0.50
+K1-172B,,,0,1,yes,,named as a parent only,
+K155,,,0,1,yes,,named as a parent only,
+K230,,,0,1,yes,,named as a parent only,
+K47,YELLOW S AMER VARIETY,SA 2,1,0,,,open-access literature (PMC12807035),YELLOW S AMER VARIETY 0.50; SA 2 0.50
+K55(3),,,0,1,yes,,named as a parent only,
+K64(4),,,0,1,yes,,named as a parent only,
+K81,,,0,1,yes,,named as a parent only,
+K81-336,,,0,1,yes,,named as a parent only,
+KC3001,,,0,1,yes,,named as a parent only,
+KC3002-22-2-1-B-4-BBBBBBBB,,,0,1,yes,,named as a parent only,
+KS1030,,,0,1,yes,,named as a parent only,
+KU1409,,,0,8,yes,,named as a parent only,
+KU1414-SR/CI187,,,0,1,yes,,named as a parent only,
+KU1414-SR/KUI2007,,,0,1,yes,,named as a parent only,
+KU1414-SR/KVI11,,,0,1,yes,,named as a parent only,
+KU1414-SR/KVI3,,,0,1,yes,,named as a parent only,
+KU1414-SR/SC213,,,0,1,yes,,named as a parent only,
+KU1414-SR/SC55,,,0,1,yes,,named as a parent only,
+Ky114,,,0,1,yes,,named as a parent only,
+L 127,PHI3901,W117,1,0,,PHI3901 x W117,Ex-PVP and public founder inbreds (PMC5728570),PHI3901 0.50; W117 0.50
+L 135,PHI3901,W117,1,0,,PHI3901 x W117,Ex-PVP and public founder inbreds (PMC5728570),PHI3901 0.50; W117 0.50
+L 139,PHI3901,PHI3780,1,0,,PHI3901 x PHI3780,Ex-PVP and public founder inbreds (PMC5728570),PHI3901 0.50; PHI3780 0.50
+L 155,P-3901,A632,2,0,,P-3901 x A632,Ex-PVP and public founder inbreds (PMC5728570),P-3901 0.50; Mt42 0.25; B14 0.25
+L120,,,0,2,yes,,named as a parent only,
+L122,,,0,1,yes,,named as a parent only,
+L20,,,0,1,yes,,named as a parent only,
+L317,,,0,1,yes,,named as a parent only,
+la153,,,0,1,yes,,named as a parent only,
+LH1,B37,,1,0,,B37 x 644,Ex-PVP and public founder inbreds (PMC5728570),B37 1.00
+LH117,,,0,2,yes,,named as a parent only,
+LH119,H93,B73,2,4,,H93 x B73 (2),Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; B37 0.25; GE440 0.25
+LH122,,,0,3,yes,,named as a parent only,
+LH123Ht,,,0,5,yes,,named as a parent only,
+LH124,,,0,1,yes,,named as a parent only,
+LH127,LH58,L122,1,0,,LH58 x L122 (1),Ex-PVP and public founder inbreds (PMC5728570),LH58 0.50; L122 0.50
+LH128,LH51,(BS11LHC3-S4),1,0,,LH51 x (BS11LHC3-S4),Ex-PVP and public founder inbreds (PMC5728570),LH51 0.50; (BS11LHC3-S4) 0.50
+LH132,H93,B73,2,7,,H93 x B73 (2),Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; B37 0.25; GE440 0.25
+LH143,A635Ht,A632Ht,1,0,,A635Ht x A632Ht (2),Ex-PVP and public founder inbreds (PMC5728570),A635Ht 0.50; A632Ht 0.50
+LH143 (Maintainer),A635Ht,A632Ht,1,0,,,open-access literature (PMC12807035),A635Ht 0.50; A632Ht 0.50
+LH145,A632Ht,CM105,2,0,,A632Ht x CM105,Ex-PVP and public founder inbreds (PMC5728570),A632Ht 0.50; CMV3 0.25; B14 0.25
+LH145Ht,,,0,1,yes,,named as a parent only,
+LH146Ht,B73,CM105,2,0,,B73 x CM105 (1),Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; CMV3 0.25; B14 0.25
+LH149,(A662 x B73-S1),B73,1,0,,(A662 x B73-S1) x B73 (2),Ex-PVP and public founder inbreds (PMC5728570),(A662 x B73-S1) 0.50; B73 0.50
+LH156,Va85,Pa91,2,0,,Va85 x Pa91,Ex-PVP and public founder inbreds (PMC5728570),Va85 0.50; (Wf9 x Oh40B) S4 0.25; (38-11 x L317) 38-11 S4 0.25
+LH160,ND246,Mo17,2,0,,ND246 x Mo17,Ex-PVP and public founder inbreds (PMC5728570),C.l.187-2 0.25; C103 0.25; W755 0.25; W771 0.25
+LH162,ND246,Mo17,2,0,,ND246 x Mo17,Ex-PVP and public founder inbreds (PMC5728570),C.l.187-2 0.25; C103 0.25; W755 0.25; W771 0.25
+LH165,LH82,LH51,2,0,,LH82 x LH51,Ex-PVP and public founder inbreds (PMC5728570),LH51 0.50; LH7 0.50
+LH166,LH82,LH124,2,0,,LH82 x LH124,Ex-PVP and public founder inbreds (PMC5728570),LH124 0.50; LH7 0.50
+LH172,LH122,LH82,2,0,,LH122 x LH82 (1),Ex-PVP and public founder inbreds (PMC5728570),LH122 0.50; LH7 0.50
+LH181,LH58,LH122,1,0,,LH58 x LH122,Ex-PVP and public founder inbreds (PMC5728570),LH58 0.50; LH122 0.50
+LH183,LH122,LH51,1,0,,LH122 x LH51 (1),Ex-PVP and public founder inbreds (PMC5728570),LH122 0.50; LH51 0.50
+LH184,LH123Ht,LH51,1,0,,LH123Ht x LH51 (1),Ex-PVP and public founder inbreds (PMC5728570),LH51 0.50; LH123Ht 0.50
+LH185,LH59,LH123Ht,2,0,,,open-access literature (PMC12807035),LH123Ht 0.50; LH53 0.25; (Mo17 x H99) 0.25
+LH190,((B68Ht x B73Ht)-S2),B73,1,0,,((B68Ht x B73Ht)-S2) x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; ((B68Ht x B73Ht)-S2) 0.50
+LH191,LH132,PHI3184,3,0,,LH132 x PHI3184,Ex-PVP and public founder inbreds (PMC5728570),PHI3184 0.50; B73 0.25; B37 0.12; GE440 0.12
+LH192,LHE137,LHE136,1,0,,LHE137 x LHE136,Ex-PVP and public founder inbreds (PMC5728570),LHE136 0.50; LHE137 0.50
+LH193,LHE137,LHE136,1,0,,LHE137 x LHE136,Ex-PVP and public founder inbreds (PMC5728570),LHE136 0.50; LHE137 0.50
+LH194,LH117,LHE137,1,0,,LH117 x LHE137,Ex-PVP and public founder inbreds (PMC5728570),LH117 0.50; LHE137 0.50
+LH195,LH117,LH132,3,0,,LH117 x LH132,Ex-PVP and public founder inbreds (PMC5728570),LH117 0.50; B73 0.25; B37 0.12; GE440 0.12
+LH196,LH74,LH119,3,0,,LH74 x LH119,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; B37 0.12; GE440 0.12; Mt42 0.12
+LH197,LH132,B84,3,0,,LH132 x B84,Ex-PVP and public founder inbreds (PMC5728570),B84 0.50; B73 0.25; B37 0.12; GE440 0.12
+LH198,B84,LH132,3,0,,B84 x LH132 (2),Ex-PVP and public founder inbreds (PMC5728570),B84 0.50; B73 0.25; B37 0.12; GE440 0.12
+LH199,(LH117 x LHE137),LH132,3,0,,(LH117 x LHE137) x LH132,Ex-PVP and public founder inbreds (PMC5728570),(LH117 x LHE137) 0.50; B73 0.25; B37 0.12; GE440 0.12
+LH202,((A662 x B73)-S1),B73,1,0,,((A662 x B73)-S1) x B73 (2),Ex-PVP and public founder inbreds (PMC5728570),(A662 x B73-S1) 0.50; B73 0.50
+LH204,(CB59G x LH1),B73,1,0,,(CB59G x LH1) x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; (CB59G x LH1) 0.50
+LH205,LH74,LH119,3,0,,LH74 x LH119,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; B37 0.12; GE440 0.12; Mt42 0.12
+LH206,(CB59G x LH1),B73,1,0,,(CB59G x LH1) x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; (CB59G x LH1) 0.50
+LH208,LH74,CB59G,3,0,,LH74 x CB59G,Ex-PVP and public founder inbreds (PMC5728570),CB59G 0.50; B73 0.25; Mt42 0.12; B14 0.12
+LH209,LH74,LH119,3,0,,LH74 x LH119,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; B37 0.12; GE440 0.12; Mt42 0.12
+LH210,LH51,(BS11LHC3-S3),1,0,,LH51 x (BS11LHC3-S3),Ex-PVP and public founder inbreds (PMC5728570),(BS11LHC3-S3) 0.50; LH51 0.50
+LH211,Mo17,PHI3535,2,0,,Mo17 x PHI3535,Ex-PVP and public founder inbreds (PMC5728570),PHI3535 0.50; C.l.187-2 0.25; C103 0.25
+LH212Ht,LH24,LH123Ht,1,0,,LH24 x LH123Ht (1),Ex-PVP and public founder inbreds (PMC5728570),LH24 0.50; LH123Ht 0.50
+LH213,LH123Ht,LH51,1,0,,LH123Ht x LH51,Ex-PVP and public founder inbreds (PMC5728570),LH51 0.50; LH123Ht 0.50
+LH214,LH123Ht,LH51,1,0,,LH123Ht x LH51,Ex-PVP and public founder inbreds (PMC5728570),LH51 0.50; LH123Ht 0.50
+LH215,R177,Mo17C2,1,0,,R177 x Mo17C2,Ex-PVP and public founder inbreds (PMC5728570),Mo17C2 0.50; R177 0.50
+LH216,((LH123Ht x LH51 (2))-S2),LH51,1,0,,((LH123Ht x LH51 (2))-S2) x LH51,Ex-PVP and public founder inbreds (PMC5728570),LH51 0.50; ((LH123Ht x LH51 (2))-S2) 0.50
+LH220Ht,LH74,LH145Ht,3,0,,LH74 x LH145Ht,Ex-PVP and public founder inbreds (PMC5728570),LH145Ht 0.50; B73 0.25; Mt42 0.12; B14 0.12
+LH222,((CM174 x LH74 (1))-S1),LH74,3,0,,((CM174 x LH74 (1))-S1) x LH74,Ex-PVP and public founder inbreds (PMC5728570),((CM174 x LH74 (1))-S1) 0.50; B73 0.25; Mt42 0.12; B14 0.12
+LH223,CB59G,CM105,2,0,,CB59G x CM105,Ex-PVP and public founder inbreds (PMC5728570),CB59G 0.50; CMV3 0.25; B14 0.25
+LH224,LH74,CB59G,3,0,,LH74 x CB59G (2),Ex-PVP and public founder inbreds (PMC5728570),CB59G 0.50; B73 0.25; Mt42 0.12; B14 0.12
+LH227,(LH145 X LH146Ht),LH119,3,0,,,open-access literature (PMC12807035),(LH145 X LH146Ht) 0.50; B73 0.25; B37 0.12; GE440 0.12
+LH24,,,0,1,yes,,named as a parent only,
+LH38,A619HT,L120,1,7,,A619HT x L120,Ex-PVP and public founder inbreds (PMC5728570),A619HT 0.50; L120 0.50
+LH39,Oh43,L120,2,1,,Oh43 x L120,Ex-PVP and public founder inbreds (PMC5728570),L120 0.50; W8 0.25; Oh40B 0.25
+LH47,,,0,1,yes,,named as a parent only,
+LH51,,,0,9,yes,,named as a parent only,
+LH52,Mo17,,2,0,,610 x Mo17 (2),Ex-PVP and public founder inbreds (PMC5728570),C.l.187-2 0.50; C103 0.50
+LH53,,,0,3,yes,,named as a parent only,
+LH54,Mo17,,2,0,,610 x Mo17 (2),Ex-PVP and public founder inbreds (PMC5728570),C.l.187-2 0.50; C103 0.50
+LH55,,,0,1,yes,,named as a parent only,
+LH57,(Mo17 x H99),LH53,1,0,,(Mo17 x H99) x LH53,Ex-PVP and public founder inbreds (PMC5728570),LH53 0.50; (Mo17 x H99) 0.50
+LH58,,,0,3,yes,,named as a parent only,
+LH59,(Mo17 x H99),LH53,1,1,,(Mo17 x H99) x LH53,Ex-PVP and public founder inbreds (PMC5728570),LH53 0.50; (Mo17 x H99) 0.50
+LH60,LH55,LH47,1,0,,LH55 x LH47,Ex-PVP and public founder inbreds (PMC5728570),LH55 0.50; LH47 0.50
+LH61,ASA,Mo17,2,0,,ASA x Mo17 (3),Ex-PVP and public founder inbreds (PMC5728570),ASA 0.50; C.l.187-2 0.25; C103 0.25
+LH65,(Mo17 x LH18),LH53,1,0,,(Mo17 x LH18) x LH53,Ex-PVP and public founder inbreds (PMC5728570),(Mo17 x LH18) 0.50; LH53 0.50
+LH7,,,0,1,yes,,named as a parent only,
+LH74,A632,B73,2,7,,A632 x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; Mt42 0.25; B14 0.25
+LH82,LH7,,1,3,,610 x LH7,Ex-PVP and public founder inbreds (PMC5728570),LH7 1.00
+LH98A,,,0,1,yes,,named as a parent only,
+LHE136,,,0,2,yes,,named as a parent only,
+LHE137,,,0,3,yes,,named as a parent only,
+LIBC4,MBNS,PHI3901,1,0,,MBNS x PHI3901,Ex-PVP and public founder inbreds (PMC5728570),PHI3901 0.50; MBNS 0.50
+LK2,,,0,1,yes,,named as a parent only,
+LP1 CMS HT,A635 Cms Ht,A632Ht,1,0,,A635 Cms Ht x A632Ht (5),Ex-PVP and public founder inbreds (PMC5728570),A632Ht 0.50; A635 Cms Ht 0.50
+LP1 NR HT,A632Ht,PN042,1,0,,A632Ht x PN042,Ex-PVP and public founder inbreds (PMC5728570),PN042 0.50; A632Ht 0.50
+Lp215D,Mo17,Lp216D,2,0,,Mo17 x Lp216D,Ex-PVP and public founder inbreds (PMC5728570),Lp216D 0.50; C.l.187-2 0.25; C103 0.25
+Lp216D,,,0,1,yes,,named as a parent only,
+Lp5,GLAMOS,B73Ht,1,0,,GLAMOS x B73Ht (1),Ex-PVP and public founder inbreds (PMC5728570),GLAMOS 0.50; B73Ht 0.50
+Lu Jiu Kuan,,,0,2,yes,,named as a parent only,
+LX9801,Ye502,H21,1,0,,,open-access literature (PMC5223130),H21 0.50; Ye502 0.50
+M14,BR10,R8,1,1,,,open-access literature (PMC12807035),BR10 0.50; R8 0.50
+Maize Amargo,,,0,1,yes,,named as a parent only,
+MANS,,,0,2,yes,,named as a parent only,
+MAS[206/312]-23-2-1-1-BBB,,,0,5,yes,,named as a parent only,
+MAS[MSR/312]-117-2-2-1-BBB,,,0,1,yes,,named as a parent only,
+MAWU,,,0,2,yes,,named as a parent only,
+MBNA,Mo17Ht,MDA-28,1,0,,Mo17Ht x MDA-28,Ex-PVP and public founder inbreds (PMC5728570),Mo17Ht 0.50; MDA-28 0.50
+MBNS,,,0,1,yes,,named as a parent only,
+MBR C3 AmF25-2-1-1-BBB,,,0,1,yes,,named as a parent only,
+MBSJ,LH38,5P9-1,2,0,,LH38 x 5P9-1,Ex-PVP and public founder inbreds (PMC5728570),5P9-1 0.50; A619HT 0.25; L120 0.25
+MBST,LH38,,2,0,,LH38 x 4726-1,Ex-PVP and public founder inbreds (PMC5728570),A619HT 0.50; L120 0.50
+MBUB,LH38,MANS,2,0,,LH38 x MANS,Ex-PVP and public founder inbreds (PMC5728570),MANS 0.50; A619HT 0.25; L120 0.25
+MBWZ,HBA1,IB014,2,0,,HBA1 x IB014,Ex-PVP and public founder inbreds (PMC5728570),H99 0.50; PHI3195 0.25; PHI3199 0.25
+MC121,Jing72464,Jing2416,1,0,,,open-access literature (PMC10451083),Jing72464 0.50; Jing2416 0.50
+MC4592,Jing4055,Jing92,1,0,,,open-access literature (PMC10451083),Jing4055 0.50; Jing92 0.50
+MC738,Jing724,Jing2416,1,0,,,open-access literature (PMC10451083),Jing2416 0.50; Jing724 0.50
+MC812,JingB547,Jing2416,1,0,,,open-access literature (PMC10451083),Jing2416 0.50; JingB547 0.50
+McNair inbred line 14,,,0,1,yes,,named as a parent only,
+McNair inbred line 18 (largely C103 origin); derived from the same S4 family as NC290,,,0,1,yes,,named as a parent only,
+McNair14 X McNair18 which were in turn derived from Coker 811A,,,0,1,yes,,named as a parent only,
+MDA-28,,,0,1,yes,,named as a parent only,
+MDA-28 (BPA X E00M Comp),,,0,1,yes,,named as a parent only,
+MDF-13D,H4101,800M,1,0,,H4101 x 800M,Ex-PVP and public founder inbreds (PMC5728570),H4101 0.50; 800M 0.50
+Mexican Deep Kernel,,,0,2,yes,,named as a parent only,
+Minnesota No. 13,,,0,1,yes,,named as a parent only,
+MKSDTE C10,,,0,1,yes,,named as a parent only,
+ML606,LK2,LH38,2,0,,LK2 x LH38,Ex-PVP and public founder inbreds (PMC5728570),LK2 0.50; A619HT 0.25; L120 0.25
+MM402A,LH38,MANS,2,0,,LH38 x MANS,Ex-PVP and public founder inbreds (PMC5728570),MANS 0.50; A619HT 0.25; L120 0.25
+MM501D,LH38,88121A,2,0,,LH38 x 88121A,Ex-PVP and public founder inbreds (PMC5728570),88121A 0.50; A619HT 0.25; L120 0.25
+Mo17,C.l.187-2,C103,1,16,,C.l.187-2 x C103,Ex-PVP and public founder inbreds (PMC5728570),C.l.187-2 0.50; C103 0.50
+Mo17-H (187-2 X C103/Ht),,,0,1,yes,,named as a parent only,
+Mo17C2,,,0,1,yes,,named as a parent only,
+Mo17Ht,,,0,3,yes,,named as a parent only,
+Mo1W,Mo22/2,Wf9,1,0,,,open-access literature (PMC12807035),Mo22/2 0.50; Wf9 0.50
+Mo22/2,,,0,1,yes,,named as a parent only,
+Mo5,K55(3),N6,1,0,,,open-access literature (PMC12807035),K55(3) 0.50; N6 0.50
+MP704,,,0,1,yes,,named as a parent only,
+MP78:518,,,0,1,yes,,named as a parent only,
+MQ305,PHI3901,CB59G,1,0,,PHI3901 x CB59G,Ex-PVP and public founder inbreds (PMC5728570),PHI3901 0.50; CB59G 0.50
+MS1334,Golden Glow,Maize Amargo,1,0,,(Golden Glow x Maize Amargo) Golden Glow,Ex-PVP and public founder inbreds (PMC5728570),Maize Amargo 0.50; Golden Glow 0.50
+MS200,MS24(2),Illinois High Oi,1,0,,,open-access literature (PMC12807035),MS24(2) 0.50; Illinois High Oi 0.50
+MS206,,,0,1,yes,,named as a parent only,
+MS24(2),,,0,1,yes,,named as a parent only,
+MS24A,[(Golden Glow X M. Amargo) S5 X Duncan] S2,Golden Glow,1,0,,,open-access literature (PMC12807035),[(Golden Glow X M. Amargo) S5 X Duncan] S2 0.50; Golden Glow 0.50
+MS71,A619,R168,3,0,,,open-access literature (PMC12807035),R168 0.50; A171 0.25; W8 0.12; Oh40B 0.12
+MS72,W10,MS206,1,0,,,open-access literature (PMC12807035),MS206 0.50; W10 0.50
+Mt42,,,0,1,yes,,named as a parent only,
+N11a,,,0,2,yes,,named as a parent only,
+N197,Mo17(2),early Krug line,2,0,,,open-access literature (PMC12807035),early Krug line 0.50; C.l.187-2 0.25; C103 0.25
+N201,N28,B73,1,0,,,open-access literature (PMC12807035),B73 0.50; N28 0.50
+N28,,,0,1,yes,,named as a parent only,
+N32,,,0,1,yes,,named as a parent only,
+N6,,,0,1,yes,,named as a parent only,
+N7A,Oh07,Stiff Stalk Synthetic,2,0,,,open-access literature (PMC12807035),Stiff Stalk Synthetic 0.50; C.l.540 0.25; III.L 0.25
+NC24,,,0,1,yes,,named as a parent only,
+NC250,Nigeria Composite ARb,B37,1,2,,,open-access literature (PMC12807035),B37 0.50; Nigeria Composite ARb 0.50
+NC250-type materials,,,0,1,yes,,named as a parent only,
+NC290A,McNair inbred line 14,McNair inbred line 18 (largely C103 origin); derived from the same S4 family as NC290,1,0,,,open-access literature (PMC12807035),McNair inbred line 14 0.50; McNair inbred line 18 (largely C103 origin); derived from the same S4 family as NC290 0.50
+NC294,B73(4),NC250,2,0,,,open-access literature (PMC12807035),B73 0.50; B37 0.25; Nigeria Composite ARb 0.25
+NC300,,,0,4,yes,,named as a parent only,
+NC310,NC250,B73,2,0,,,open-access literature (PMC12807035),B73 0.50; B37 0.25; Nigeria Composite ARb 0.25
+NC326,(B73 x NC250),B73(3); shares a common BC3F1 family with NC292,1,0,,,open-access literature (PMC12807035),B73(3); shares a common BC3F1 family with NC292 0.50; (B73 x NC250) 0.50
+NC328,(B73 x NC250),B73(3); shares a common BC3F1 family with NC292,1,0,,,open-access literature (PMC12807035),B73(3); shares a common BC3F1 family with NC292 0.50; (B73 x NC250) 0.50
+NC342,McNair14 X McNair18 which were in turn derived from Coker 811A,C103,1,0,,,open-access literature (PMC12807035),C103 0.50; McNair14 X McNair18 which were in turn derived from Coker 811A 0.50
+NC354/SYN-Y-STR-34-1-1-1-1-2-1-BBBBB,,,0,1,yes,,named as a parent only,
+NC368,Derived from B73,NC250-type materials,1,0,,,open-access literature (PMC12807035),NC250-type materials 0.50; Derived from B73 0.50
+NC412,Pioneer,x105A X H5 X Agroceres_155 X 3 X NC262A,1,0,,,open-access literature (PMC12807035),Pioneer 0.50; x105A X H5 X Agroceres_155 X 3 X NC262A 0.50
+ND203,,,0,1,yes,,named as a parent only,
+ND246,W755,W771,1,3,,W755 x W771,Ex-PVP and public founder inbreds (PMC5728570),W755 0.50; W771 0.50
+ND247,W755,W771,1,0,,,open-access literature (PMC12807035),W755 0.50; W771 0.50
+ND302,,,0,1,yes,,named as a parent only,
+Nigeria Composite ARb,,,0,1,yes,,named as a parent only,
+NK235,,,0,1,yes,,named as a parent only,
+NK718,Jing464,Jing2416,1,0,,,open-access literature (PMC10451083),Jing2416 0.50; Jing464 0.50
+NK740,Mexican_Deep_Kernel,Mo17,2,0,,,open-access literature (PMC12807035),Mexican Deep Kernel 0.50; C.l.187-2 0.25; C103 0.25
+NK764,NK235,B73,1,0,,,open-access literature (PMC5223130),NK235 0.50; B73 0.50
+NK778,W117,B73Ht,1,0,,,open-access literature (PMC12807035),W117 0.50; B73Ht 0.50
+NK807,W117,B37Ht,1,0,,,open-access literature (PMC12807035),W117 0.50; B37Ht 0.50
+NL001,(1089HT x A634),B73,1,0,,(1089HT x A634) x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; (1089HT x A634) 0.50
+Nongda372,X24621,BA702,1,0,,,open-access literature (PMC10451083),BA702 0.50; X24621 0.50
+NPH28]-1-2-1-1-3-1-B*6,,,0,1,yes,,named as a parent only,
+NS501,A634,K1-172B,2,0,,A634 x K1-172B,Ex-PVP and public founder inbreds (PMC5728570),K1-172B 0.50; [(Mt42 x B14) B14 S1] 0.25; B14 0.25
+NS701,A632,B73Ht,2,0,,A632 x B73Ht,Ex-PVP and public founder inbreds (PMC5728570),B73Ht 0.50; Mt42 0.25; B14 0.25
+NY3,,,0,1,yes,,named as a parent only,
+OBATANPA-SRc1F3(balbulk1)-#bal,,,0,1,yes,,named as a parent only,
+OC19,Half-sib pollinations within an S5 line derived from Peterson's ABPl3,Rainbow.,1,0,,,open-access literature (PMC12807035),Rainbow. 0.50; Half-sib pollinations within an S5 line derived from Peterson's ABPl3 0.50
+Oh07,C.l.540,III.L,1,2,,C.l.540 x III.L,Ex-PVP and public founder inbreds (PMC5728570),C.l.540 0.50; III.L 0.50
+Oh07B,Oh07,,2,1,,(Oh07 x 38-11) Oh07,Ex-PVP and public founder inbreds (PMC5728570),C.l.540 0.50; III.L 0.50
+Oh40B,,,0,1,yes,,named as a parent only,
+Oh43,W8,Oh40B,1,7,,W8 x Oh40B,Ex-PVP and public founder inbreds (PMC5728570),W8 0.50; Oh40B 0.50
+Oh514,,,0,1,yes,,named as a parent only,
+Oh51A,,,0,1,yes,,named as a parent only,
+Oh7,CI 540,Ill L,1,0,,,open-access literature (PMC12807035),CI 540 0.50; Ill L 0.50
+OQ101,PHI3906,ND246,2,0,,PHI3906 x ND246,Ex-PVP and public founder inbreds (PMC5728570),PHI3906 0.50; W755 0.25; W771 0.25
+OQ403,PHI3901,K81-336,1,0,,PHI3901 x K81-336,Ex-PVP and public founder inbreds (PMC5728570),PHI3901 0.50; K81-336 0.50
+Os420,,,0,1,yes,,named as a parent only,
+OS602,PH3901,CM105,2,0,,PH3901 x CM105,Ex-PVP and public founder inbreds (PMC5728570),PH3901 0.50; CMV3 0.25; B14 0.25
+P-3901,,,0,1,yes,,named as a parent only,
+P101,,,0,1,yes,,named as a parent only,
+P24F26,,,0,1,yes,,named as a parent only,
+P24STE-5,,,0,1,yes,,named as a parent only,
+P28,,,0,1,yes,,named as a parent only,
+P3140,,,0,1,yes,,named as a parent only,
+P3751,,,0,1,yes,,named as a parent only,
+P390Am,,,0,1,yes,,named as a parent only,
+P47/MPSWCB4,,,0,1,yes,,named as a parent only,
+Pa405,NY3,Pa54,1,0,,,open-access literature (PMC12807035),Pa54 0.50; NY3 0.50
+Pa54,,,0,1,yes,,named as a parent only,
+Pa70L,,,0,1,yes,,named as a parent only,
+Pa762,Oh43,Pa70L,2,0,,,open-access literature (PMC12807035),Pa70L 0.50; W8 0.25; Oh40B 0.25
+Pa778,C103,Hooker's Ht B Source,1,0,,,open-access literature (PMC12807035),C103 0.50; Hooker's Ht B Source 0.50
+Pa91,(Wf9 x Oh40B) S4,(38-11 x L317) 38-11 S4,1,4,,(Wf9 x Oh40B) S4 x (38-11 x L317) 38-11 S4,Ex-PVP and public founder inbreds (PMC5728570),(Wf9 x Oh40B) S4 0.50; (38-11 x L317) 38-11 S4 0.50
+PAG1202,,,0,1,yes,,named as a parent only,
+PB80,(1067-1 x B73),(B73Ht.1BC6),1,2,,(1067-1 x B73) x (B73Ht.1BC6),Ex-PVP and public founder inbreds (PMC5728570),(B73Ht.1BC6) 0.50; (1067-1 x B73) 0.50
+PH005,,,0,1,yes,,named as a parent only,
+PH01N,,,0,1,yes,,named as a parent only,
+PH09B,,,0,1,yes,,named as a parent only,
+PH157,,,0,1,yes,,named as a parent only,
+PH207,PHG3BD2,PHG3RZ1,1,5,,,open-access literature (PMC12807035),PHG3BD2 0.50; PHG3RZ1 0.50
+PH331,,,0,1,yes,,named as a parent only,
+PH383,,,0,1,yes,,named as a parent only,
+PH3901,,,0,2,yes,,named as a parent only,
+PH495,,,0,1,yes,,named as a parent only,
+PH4CV,PH7VO,PHBE,1,0,,,open-access literature (PMC5223130),PHBE 0.50; PH7VO 0.50
+PH595,,,0,1,yes,,named as a parent only,
+PH6WC,PH01N,PH09B,1,0,,,open-access literature (PMC5223130),PH09B 0.50; PH01N 0.50
+PH7VO,,,0,1,yes,,named as a parent only,
+PH806,,,0,3,yes,,named as a parent only,
+PH814,,,0,4,yes,,named as a parent only,
+PH848,,,0,2,yes,,named as a parent only,
+PH861,,,0,1,yes,,named as a parent only,
+PH891,,,0,1,yes,,named as a parent only,
+PHAW6,PHN82,PHM49,4,0,,PHN82 x PHM49,Ex-PVP and public founder inbreds (PMC5728570),HD38 0.25; PHR33 0.25; PHB81 0.25; PH806 0.12
+PHB47,SD105,B37,1,1,,,open-access literature (PMC12807035),B37 0.50; SD105 0.50
+PHB47 #002-(2n)-001,,,0,1,yes,,named as a parent only,
+PHB47 #002-(2n)-001-001-B,,,0,1,yes,,named as a parent only,
+PHB47 #005-(2n)-003,,,0,1,yes,,named as a parent only,
+PHB49,,,0,1,yes,,named as a parent only,
+PHB60,,,0,1,yes,,named as a parent only,
+PHB72,,,0,1,yes,,named as a parent only,
+PHB81,,,0,1,yes,,named as a parent only,
+PHB82,,,0,1,yes,,named as a parent only,
+PHB89,,,0,1,yes,,named as a parent only,
+PHBA6,PHZ51,PHG47,2,0,,PHZ51 x PHG47,Ex-PVP and public founder inbreds (PMC5728570),MKSDTE C10 0.50; PH848 0.25; PH814 0.25
+PHBB3,PHK29,PHW52,3,0,,PHK29 x PHW52,Ex-PVP and public founder inbreds (PMC5728570),B37 0.25; AC54 0.25; B73 0.25; SD105 0.12
+PHBE,,,0,1,yes,,named as a parent only,
+PHBT4,,,0,1,yes,,named as a parent only,
+PHBW8,PHJ40,PHW52,3,0,,PHJ40 x PHW52,Ex-PVP and public founder inbreds (PMC5728570),B73 0.25; B36 0.25; B09 0.25; B37 0.12
+PHDF2,,,0,1,yes,,named as a parent only,
+PHDK6,,,0,1,yes,,named as a parent only,
+PHDT2,,,0,1,yes,,named as a parent only,
+PHEG9,PHG86,PHW52,3,0,,PHG86 x PHW52,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; 41.2504B 0.12; B14 0.12; B37 0.12
+PHEJ8,,,0,1,yes,,named as a parent only,
+PHEM7,PHT64,PHW23,1,0,,PHT64 x PHW23,Ex-PVP and public founder inbreds (PMC5728570),PHT64 0.50; PHW23 0.50
+PHFA0,,,0,1,yes,,named as a parent only,
+PHFM5,,,0,1,yes,,named as a parent only,
+PHG16,,,0,2,yes,,named as a parent only,
+PHG21,,,0,1,yes,,named as a parent only,
+PHG29,PH806,PH207,2,5,,,open-access literature (PMC12807035),PH806 0.50; PHG3BD2 0.25; PHG3RZ1 0.25
+PHG35,G3BD2,H7FS6,1,2,,,open-access literature (PMC12807035),H7FS6 0.50; G3BD2 0.50
+PHG36,,,0,1,yes,,named as a parent only,
+PHG39,,,0,2,yes,,named as a parent only,
+PHG3BD2,,,0,2,yes,,named as a parent only,
+PHG3RZ1,,,0,1,yes,,named as a parent only,
+PHG40,,,0,1,yes,,named as a parent only,
+PHG41,,,0,2,yes,,named as a parent only,
+PHG42,,,0,1,yes,,named as a parent only,
+PHG44,,,0,2,yes,,named as a parent only,
+PHG47,MKSDTE C10,,1,6,,041 x MKSDTE C10,Ex-PVP and public founder inbreds (PMC5728570),MKSDTE C10 1.00
+PHG49,,,0,1,yes,,named as a parent only,
+PHG50,PH848,PH207,2,1,,,open-access literature (PMC12807035),PH848 0.50; PHG3BD2 0.25; PHG3RZ1 0.25
+PHG53,,,0,1,yes,,named as a parent only,
+PHG61,,,0,1,yes,,named as a parent only,
+PHG63,,,0,1,yes,,named as a parent only,
+PHG65,,,0,3,yes,,named as a parent only,
+PHG68,,,0,2,yes,,named as a parent only,
+PHG69,,,0,2,yes,,named as a parent only,
+PHG71,A632Ht,,1,1,,A632Ht x 207,Ex-PVP and public founder inbreds (PMC5728570),A632Ht 1.00
+PHG72,PH891,PH207,2,4,,,open-access literature (PMC12807035),PH891 0.50; PHG3BD2 0.25; PHG3RZ1 0.25
+PHG73,,,0,1,yes,,named as a parent only,
+PHG80,PH495,PH331,1,0,,,open-access literature (PMC12807035),PH331 0.50; PH495 0.50
+PHG83,PH814,PH207,2,1,,,open-access literature (PMC5223130),PH814 0.50; PHG3BD2 0.25; PHG3RZ1 0.25
+PHG84,,,0,2,yes,,named as a parent only,
+PHG86,B64,B73,2,1,,B64 x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; 41.2504B 0.25; B14 0.25
+PHGG7,PHT64,PHG49,1,0,,PHT64 x PHG49,Ex-PVP and public founder inbreds (PMC5728570),PHT64 0.50; PHG49 0.50
+PHGP8,,,0,1,yes,,named as a parent only,
+PHGV6,PH814,PHG65,1,0,,PH814 x PHG65,Ex-PVP and public founder inbreds (PMC5728570),PHG65 0.50; PH814 0.50
+PHGW7,PHR25,PHR64,2,0,,PHR25 x PHR64,Ex-PVP and public founder inbreds (PMC5728570),B83 0.50; PHR64 0.50
+PHH93,PH806,,1,0,,PH806 x 207,Ex-PVP and public founder inbreds (PMC5728570),PH806 1.00
+PHHH9,PHJ29,PHBT4,1,0,,PHJ29 x PHBT4,Ex-PVP and public founder inbreds (PMC5728570),PHBT4 0.50; PHJ29 0.50
+PHHV4,PHG69,PHM44,1,0,,PHG69 x PHM44,Ex-PVP and public founder inbreds (PMC5728570),PHM44 0.50; PHG69 0.50
+PHI3184,,,0,1,yes,,named as a parent only,
+PHI3195,,,0,1,yes,,named as a parent only,
+PHI3199,,,0,1,yes,,named as a parent only,
+PHI3358,,,0,2,yes,,named as a parent only,
+PHI3377,,,0,2,yes,,named as a parent only,
+PHI3535,,,0,1,yes,,named as a parent only,
+PHI3603,,,0,1,yes,,named as a parent only,
+PHI3710,,,0,1,yes,,named as a parent only,
+PHI3713,,,0,2,yes,,named as a parent only,
+PHI3732,,,0,2,yes,,named as a parent only,
+PHI3780,,,0,1,yes,,named as a parent only,
+PHI3901,,,0,8,yes,,named as a parent only,
+PHI3906,,,0,1,yes,,named as a parent only,
+PHJ29,,,0,1,yes,,named as a parent only,
+PHJ31,B97,,1,0,,B97 x 595,Ex-PVP and public founder inbreds (PMC5728570),B97 1.00
+PHJ33,PHG83,CE18,3,0,,PHG83 x CE18,Ex-PVP and public founder inbreds (PMC5728570),CE18 0.50; PH814 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHJ40,B09,B36,1,3,,B09 x B36,Ex-PVP and public founder inbreds (PMC5728570),B36 0.50; B09 0.50
+PHJ65,PHG63,PHG65,1,0,,PHG63 x PHG65,Ex-PVP and public founder inbreds (PMC5728570),PHG63 0.50; PHG65 0.50
+PHJ70,AC26,B73Ht,1,0,,AC26 x B73Ht,Ex-PVP and public founder inbreds (PMC5728570),AC26 0.50; B73Ht 0.50
+PHJ75,G96,,1,0,,207 x G96,Ex-PVP and public founder inbreds (PMC5728570),G96 1.00
+PHJ89,PHT77,PHG47,2,0,,PHT77 x PHG47,Ex-PVP and public founder inbreds (PMC5728570),PHT77 0.50; MKSDTE C10 0.50
+PHJ90,G50,PHK42,1,0,,G50 x PHK42,Ex-PVP and public founder inbreds (PMC5728570),G50 0.50; PHK42 0.50
+PHJR5,PHG73,PHT10,3,0,,PHG73 x PHT10,Ex-PVP and public founder inbreds (PMC5728570),PHG73 0.50; B73 0.25; B37 0.12; B14 x B96 x I205 x IDT 0.12
+PHK05,CM7,,2,1,,CM7 x 051,Ex-PVP and public founder inbreds (PMC5728570),CMV3 0.50; W85 0.50
+PHK29,B47,AC54,2,4,,B47 x AC54,Ex-PVP and public founder inbreds (PMC5728570),AC54 0.50; B37 0.25; SD105 0.25
+PHK35,AC34,G93H,1,0,,AC34 x G93H,Ex-PVP and public founder inbreds (PMC5728570),AC34 0.50; G93H 0.50
+PHK42,,,0,1,yes,,named as a parent only,
+PHK46,PHG65,,1,0,,PHG65 x 207,Ex-PVP and public founder inbreds (PMC5728570),PHG65 1.00
+PHK56,PHG47,PHG35,2,0,,PHG47 x PHG35,Ex-PVP and public founder inbreds (PMC5728570),MKSDTE C10 0.50; H7FS6 0.25; G3BD2 0.25
+PHK74,PHFA0,PHG72,3,0,,PHFA0 x PHG72,Ex-PVP and public founder inbreds (PMC5728570),PHFA0 0.50; PH891 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHK76,AD18,B02,1,2,,AD18 x B02,Ex-PVP and public founder inbreds (PMC5728570),AD18 0.50; B02 0.50
+PHK93,PHB72,PHT60,2,0,,PHB72 x PHT60,Ex-PVP and public founder inbreds (PMC5728570),PHB72 0.50; PHV80 0.25; PHW94 0.25
+PHKE6,PHG29,PHG47,3,0,,PHG29 x PHG47,Ex-PVP and public founder inbreds (PMC5728570),MKSDTE C10 0.50; PH806 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHM10,PHG39,,1,0,,PHG39 x 207,Ex-PVP and public founder inbreds (PMC5728570),PHG39 1.00
+PHM44,,,0,1,yes,,named as a parent only,
+PHM49,PHB81,PHR33,1,1,,PHB81 x PHR33,Ex-PVP and public founder inbreds (PMC5728570),PHR33 0.50; PHB81 0.50
+PHM57,B97,,1,0,,B97 x 595,Ex-PVP and public founder inbreds (PMC5728570),B97 1.00
+PHM81,PHG72,PHG68,3,0,,PHG72 x PHG68,Ex-PVP and public founder inbreds (PMC5728570),PHG68 0.50; PH891 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHN11,PH806,PH207,2,0,,,open-access literature (PMC12807035),PH806 0.50; PHG3BD2 0.25; PHG3RZ1 0.25
+PHN29,PHG69,PHG40,1,0,,PHG69 x PHG40,Ex-PVP and public founder inbreds (PMC5728570),PHG40 0.50; PHG69 0.50
+PHN34,SC359,PH157,1,0,,SC359 x PH157,Ex-PVP and public founder inbreds (PMC5728570),SC359 0.50; PH157 0.50
+PHN37,CM11,041Ht,1,1,,CM11 x 041Ht,Ex-PVP and public founder inbreds (PMC5728570),041Ht 0.50; CM11 0.50
+PHN41,PHDK6,PHNN2,1,0,,PHDK6 x PHNN2,Ex-PVP and public founder inbreds (PMC5728570),PHNN2 0.50; PHDK6 0.50
+PHN46,PHZ51,PHV78,2,0,,,open-access literature (PMC12807035),G42 0.50; PH848 0.25; PH814 0.25
+PHN47,PHB60,,1,0,,207 x PHB60,Ex-PVP and public founder inbreds (PMC5728570),PHB60 1.00
+PHN66,PHG53,PHG21,1,0,,PHG53 x PHG21,Ex-PVP and public founder inbreds (PMC5728570),PHG21 0.50; PHG53 0.50
+PHN73,PHG35,,2,0,,041 x PHG35,Ex-PVP and public founder inbreds (PMC5728570),H7FS6 0.50; G3BD2 0.50
+PHN82,PHG29,HD38,3,1,,PHG29 x HD38,Ex-PVP and public founder inbreds (PMC5728570),HD38 0.50; PH806 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHNN2,,,0,1,yes,,named as a parent only,
+PHP02,PHG44,PHG29,3,0,,PHG44 x PHG29,Ex-PVP and public founder inbreds (PMC5728570),PHG44 0.50; PH806 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHP38,PHG39,PHK29,3,0,,PHG39 x PHK29,Ex-PVP and public founder inbreds (PMC5728570),PHG39 0.50; AC54 0.25; B37 0.12; SD105 0.12
+PHP55,PHG44,PHG29,3,0,,PHG44 x PHG29,Ex-PVP and public founder inbreds (PMC5728570),PHG44 0.50; PH806 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHP60,AT2,,1,0,,AT2 x 805,Ex-PVP and public founder inbreds (PMC5728570),AT2 1.00
+PHP76,PHG50,PHEJ8,3,0,,PHG50 x PHEJ8,Ex-PVP and public founder inbreds (PMC5728570),PHEJ8 0.50; PH848 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHP85,PHK29,PHW52,3,0,,PHK29 x PHW52,Ex-PVP and public founder inbreds (PMC5728570),B37 0.25; AC54 0.25; B73 0.25; SD105 0.12
+PHPR5,PHK76,PHW52,3,0,,PHK76 x PHW52,Ex-PVP and public founder inbreds (PMC5728570),AD18 0.25; B02 0.25; B73 0.25; B37 0.12
+PHR03,PHT19,PHG84,1,0,,PHT19 x PHG84,Ex-PVP and public founder inbreds (PMC5728570),PHG84 0.50; PHT19 0.50
+PHR25,B83,,1,1,,B83 x 207,Ex-PVP and public founder inbreds (PMC5728570),B83 1.00
+PHR30,PHFM5,PHG47,2,0,,PHFM5 x PHG47,Ex-PVP and public founder inbreds (PMC5728570),MKSDTE C10 0.50; PHFM5 0.50
+PHR31,G50,PHRH7,1,0,,G50 x PHRH7,Ex-PVP and public founder inbreds (PMC5728570),G50 0.50; PHRH7 0.50
+PHR32,PHB82,PHG61,1,0,,PHB82 x PHG61,Ex-PVP and public founder inbreds (PMC5728570),PHG61 0.50; PHB82 0.50
+PHR33,,,0,1,yes,,named as a parent only,
+PHR36,(203 x 549),,1,0,,(203 x 549) x 848,Ex-PVP and public founder inbreds (PMC5728570),(203 x 549) 1.00
+PHR47,G39,PHB49,2,0,,G39 x PHB49,Ex-PVP and public founder inbreds (PMC5728570),PHB49 0.50; B37 0.25; B14 x B96 x I205 x IDT 0.25
+PHR55,PH005,PHG84,1,0,,PH005 x PHG84,Ex-PVP and public founder inbreds (PMC5728570),PH005 0.50; PHG84 0.50
+PHR58,PH383,PHG16,1,0,,PH383 x PHG16,Ex-PVP and public founder inbreds (PMC5728570),PHG16 0.50; PH383 0.50
+PHR62,G50,G35,2,0,,G50 x G35,Ex-PVP and public founder inbreds (PMC5728570),G50 0.50; PHG3BD2 0.25; H7FS6 (or PH595) 0.25
+PHR63,PHG29,B89,3,0,,PHG29 x B89,Ex-PVP and public founder inbreds (PMC5728570),B89 0.50; PH806 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHR64,,,0,1,yes,,named as a parent only,
+PHR73,,,0,1,yes,,named as a parent only,
+PHRH7,,,0,1,yes,,named as a parent only,
+PHT10,B73,G39,2,1,,B73 x G39,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; B37 0.25; B14 x B96 x I205 x IDT 0.25
+PHT19,,,0,1,yes,,named as a parent only,
+PHT22,HD12,,1,0,,207 x HD12,Ex-PVP and public founder inbreds (PMC5728570),HD12 1.00
+PHT47,PHB47,G39,2,0,,PHB47 x G39,Ex-PVP and public founder inbreds (PMC5728570),B37 0.50; SD105 0.25; B14 x B96 x I205 x IDT 0.25
+PHT55,A33GB4,A34CB4,1,0,,A33GB4 x A34CB4,Ex-PVP and public founder inbreds (PMC5728570),A34CB4 0.50; A33GB4 0.50
+PHT60,PHW94,PHV80,1,1,,PHW94 x PHV80,Ex-PVP and public founder inbreds (PMC5728570),PHV80 0.50; PHW94 0.50
+PHT64,,,0,2,yes,,named as a parent only,
+PHT69,PHR73,PHJ40,2,0,,PHR73 x PHJ40,Ex-PVP and public founder inbreds (PMC5728570),PHR73 0.50; B36 0.25; B09 0.25
+PHT73,PHK05,PHG68,3,0,,PHK05 x PHG68,Ex-PVP and public founder inbreds (PMC5728570),PHG68 0.50; CMV3 0.25; W85 0.25
+PHT77,,,0,1,yes,,named as a parent only,
+PHT90,,,0,1,yes,,named as a parent only,
+PHTM9,PHG47,PHG36,2,0,,PHG47 x PHG36,Ex-PVP and public founder inbreds (PMC5728570),MKSDTE C10 0.50; PHG36 0.50
+PHV07,PHG41,G21,1,0,,PHG41 x G21,Ex-PVP and public founder inbreds (PMC5728570),PHG41 0.50; G21 0.50
+PHV15,,,0,1,yes,,named as a parent only,
+PHV37,G27,G21,1,0,,G27 x G21,Ex-PVP and public founder inbreds (PMC5728570),G21 0.50; G27 0.50
+PHV53,PHB89,PHDT2,1,0,,PHB89 x PHDT2,Ex-PVP and public founder inbreds (PMC5728570),PHB89 0.50; PHDT2 0.50
+PHV57,G50,PHG72,3,0,,G50 x PHG72,Ex-PVP and public founder inbreds (PMC5728570),G50 0.50; PH891 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHV63,Zap<4CB,,1,0,,555 x Zap<4CB,Ex-PVP and public founder inbreds (PMC5728570),Zap<4CB 1.00
+PHV78,G42,,1,1,,G42 x 595,Ex-PVP and public founder inbreds (PMC5728570),G42 1.00
+PHV80,,,0,1,yes,,named as a parent only,
+PHVA9,PHK29,PHGP8,3,0,,PHK29 x PHGP8,Ex-PVP and public founder inbreds (PMC5728570),PHGP8 0.50; AC54 0.25; B37 0.12; SD105 0.12
+PHVJ4,PHJ40,,2,0,,PHJ40 x 207,Ex-PVP and public founder inbreds (PMC5728570),B36 0.50; B09 0.50
+PHW03,G48,,1,0,,801 x G48,Ex-PVP and public founder inbreds (PMC5728570),G48 1.00
+PHW17,(1D11 x B73),(B73 x 051),1,0,,(1D11 x B73) x (B73 x 051),Ex-PVP and public founder inbreds (PMC5728570),(B73 x 051) 0.50; (1D11 x B73) 0.50
+PHW20,(1D11 x 1M12),B76,2,0,,(1D11 x 1M12) x B76,Ex-PVP and public founder inbreds (PMC5728570),(1D11 x 1M12) 0.50; B37 0.25; C.I.31A 0.25
+PHW23,,,0,1,yes,,named as a parent only,
+PHW30,PHG42,PHV15,1,0,,PHG42 x PHV15,Ex-PVP and public founder inbreds (PMC5728570),PHG42 0.50; PHV15 0.50
+PHW43,G35,,2,0,,995 x G35,Ex-PVP and public founder inbreds (PMC5728570),PHG3BD2 0.50; H7FS6 (or PH595) 0.50
+PHW51,PHDF2,PHG41,1,0,,PHDF2 x PHG41,Ex-PVP and public founder inbreds (PMC5728570),PHG41 0.50; PHDF2 0.50
+PHW52,B73,G39,2,5,,B73 x G39,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; B37 0.25; B14 x B96 x I205 x IDT 0.25
+PHW53,G50,PHZ51,2,0,,G50 x PHZ51,Ex-PVP and public founder inbreds (PMC5728570),G50 0.50; PH848 0.25; PH814 0.25
+PHW65,PH861,PH595,1,0,,,open-access literature (PMC12807035),PH861 0.50; PH595 0.50
+PHW79,PHT90,,1,0,,PHT90 x 595,Ex-PVP and public founder inbreds (PMC5728570),PHT90 1.00
+PHW80,PHK76,PHN37,2,0,,PHK76 x PHN37,Ex-PVP and public founder inbreds (PMC5728570),AD18 0.25; B02 0.25; 041Ht 0.25; CM11 0.25
+PHW86,PHG71,PHG72,3,0,,PHG71 x PHG72,Ex-PVP and public founder inbreds (PMC5728570),A632Ht 0.50; PH891 0.25; PHG3BD2 0.12; PHG3RZ1 0.12
+PHW94,,,0,1,yes,,named as a parent only,
+PHWG5,PH814,PHG16,1,0,,PH814 x PHG16,Ex-PVP and public founder inbreds (PMC5728570),PHG16 0.50; PH814 0.50
+PHZ51,PH814,PH848,1,5,,,open-access literature (PMC12807035),PH848 0.50; PH814 0.50
+PHZ51 #001-(2n)-001-001-B,,,0,1,yes,,named as a parent only,
+PHZ51 #002-(2n)-002,,,0,1,yes,,named as a parent only,
+PHZ51 #004-(2n)-002-002-B,,,0,1,yes,,named as a parent only,
+PI 209135,,,0,1,yes,,named as a parent only,
+PI172326,,,0,1,yes,,named as a parent only,
+PI218191/PI209135//PI226685/P1317328,,,0,1,yes,,named as a parent only,
+Pioneer,,,0,1,yes,,named as a parent only,
+PN042,,,0,1,yes,,named as a parent only,
+Population 2,,,0,1,yes,,named as a parent only,
+Population70,,,0,1,yes,,named as a parent only,
+Qi205,(VeiAi141 × ZhongXi017),Population70,1,0,,,open-access literature (PMC5223130),Population70 0.50; (VeiAi141 × ZhongXi017) 0.50
+QMqP,Qq,qq,1,0,,,open-access literature (PMC2519836),Qq 1.00
+Qq,,,0,1,yes,,named as a parent only,
+R168,,,0,1,yes,,named as a parent only,
+R177,,,0,1,yes,,named as a parent only,
+R229,Brazil inbred 479,B73,1,0,,,open-access literature (PMC12807035),B73 0.50; Brazil inbred 479 0.50
+R61,,,0,1,yes,,named as a parent only,
+R78,Illinois High Oil(2),Hy,1,0,,,open-access literature (PMC12807035),Hy 0.50; Illinois High Oil(2) 0.50
+R8,,,0,1,yes,,named as a parent only,
+Rainbow.,,,0,1,yes,,named as a parent only,
+RB14AHt,,,0,1,yes,,named as a parent only,
+Richao-1,,,0,6,yes,,named as a parent only,
+Richao-1 Selected Yellow Hard S15,,,0,1,yes,,named as a parent only,
+Richao-1/AST2S1/S16,,,0,1,yes,,named as a parent only,
+Richao-1/AST2S1/S17,,,0,1,yes,,named as a parent only,
+RS710,PAG1202,A641,2,0,,PAG1202 x A641,Ex-PVP and public founder inbreds (PMC5728570),PAG1202 0.50; B14 0.25; ND203 0.25
+S8324,(CH593-9/B73 S2),B73,1,0,,(CH593-9/B73 S2) x B73,Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; (CH593-9/B73 S2) 0.50
+S8326,(W117 x Mo17 S2),Mo17,2,0,,(W117 x Mo17 S2) x Mo17,Ex-PVP and public founder inbreds (PMC5728570),(W117 x Mo17 S2) 0.50; C.l.187-2 0.25; C103 0.25
+SA 2,,,0,1,yes,,named as a parent only,
+SAM4,,,0,4,yes,,named as a parent only,
+SAM4(Angola),,,0,1,yes,,named as a parent only,
+San Geronimo,,,0,1,yes,,named as a parent only,
+SC359,,,0,1,yes,,named as a parent only,
+SC55/KU1409,,,0,1,yes,,named as a parent only,
+SCRO1,,,0,1,yes,,named as a parent only,
+SD101,CM65,SD37 related line,1,0,,,open-access literature (PMC12807035),CM65 0.50; SD37 related line 0.50
+SD105,,,0,2,yes,,named as a parent only,
+SD107,A634*10(yellow dent inbred),SD316W(white dent),1,0,,,open-access literature (PMC12807035),A634*10(yellow dent inbred) 0.50; SD316W(white dent) 0.50
+SD30,,,0,1,yes,,named as a parent only,
+SD316W(white dent),,,0,1,yes,,named as a parent only,
+SD37 related line,,,0,1,yes,,named as a parent only,
+SD44,SDp309,SD30,1,0,,,open-access literature (PMC12807035),SDp309 0.50; SD30 0.50
+SDp309,,,0,1,yes,,named as a parent only,
+Seagull Seventeen,Mo17,,2,0,,Mo17 x Unknown,Ex-PVP and public founder inbreds (PMC5728570),C.l.187-2 0.50; C103 0.50
+Shen5003,,,0,1,yes,,named as a parent only,
+Shuoqiu518,JingB547,Jing2416D,1,0,,,open-access literature (PMC10451083),JingB547 0.50; Jing2416D 0.50
+SK4517,JingDH3345,Jing2417,1,0,,,open-access literature (PMC10451083),Jing2417 0.50; JingDH3345 0.50
+Stiff Stalk Synthetic,,,0,1,yes,,named as a parent only,
+SYN-Y-STR-34-1-1-1-1-2-1-BBBBB,,,0,1,yes,,named as a parent only,
+T220,,,0,2,yes,,named as a parent only,
+T242,L20,T220,1,0,,,open-access literature (PMC12807035),L20 0.50; T220 0.50
+T8,,,0,3,yes,,named as a parent only,
+Thai Introduced Open Pollinated Line,,,0,1,yes,,named as a parent only,
+TR0395,(SML × SMQPM),(MTL × SMQPM),1,0,,,open-access literature (PMC5223130),(MTL × SMQPM) 0.50; (SML × SMQPM) 0.50
+TR0397,CML159,[CML159/[MSRXPOOL9]C1F2-205-1(OSU23i)-5-3-X-X-1-BB]F2-3sx,1,0,,,open-access literature (PMC5223130),[CML159/[MSRXPOOL9]C1F2-205-1(OSU23i)-5-3-X-X-1-BB]F2-3sx 0.50; CML159 0.50
+TR0403,CML389,CML176,1,0,,,open-access literature (PMC5223130),CML389 0.50; CML176 0.50
+TR0412,DTPWC8F31-4-2-1-6/CML444,ZM521B-66-4-1-1-1-BB,1,0,,,open-access literature (PMC5223130),DTPWC8F31-4-2-1-6/CML444 0.50; ZM521B-66-4-1-1-1-BB 0.50
+TR0415,Ent320:92SEW2-77,[DMRESR-W]EarlySel-#I-2-4-B/CML386,1,0,,,open-access literature (PMC5223130),[DMRESR-W]EarlySel-#I-2-4-B/CML386 0.50; Ent320:92SEW2-77 0.50
+TSR,,,0,2,yes,,named as a parent only,
+Tuxpeno,,,0,1,yes,,named as a parent only,
+Tuxpeno (82C232),,,0,1,yes,,named as a parent only,
+Tuxpeno (82C43),,,0,2,yes,,named as a parent only,
+Tx601XB104-B,,,0,1,yes,,named as a parent only,
+Tx772,,,0,1,yes,,named as a parent only,
+U8112,,,0,1,yes,,named as a parent only,
+Unknown (waxy gene donor),,,0,1,yes,,named as a parent only,
+V3,,,0,1,yes,,named as a parent only,
+Va102,Va59,Va60,2,0,,,open-access literature (PMC12807035),Va60 0.50; C103 0.25; T8 0.25
+VA17,Wf9,T8,1,2,,Wf9 x T8,Ex-PVP and public founder inbreds (PMC5728570),T8 0.50; Wf9 0.50
+Va22,C103,Va17,2,0,,,open-access literature (PMC12807035),C103 0.50; T8 0.25; Wf9 0.25
+Va26,Oh43,K155,2,0,,Oh43 x K155,Ex-PVP and public founder inbreds (PMC5728570),K155 0.50; W8 0.25; Oh40B 0.25
+VA29,,,0,1,yes,,named as a parent only,
+Va35,C103,T8,1,0,,,open-access literature (PMC12807035),C103 0.50; T8 0.50
+Va59,C103,T8,1,2,,[(C103 x T8) (2)] [(K4 x C103) (2)],Ex-PVP and public founder inbreds (PMC5728570),C103 0.50; T8 0.50
+Va60,,,0,1,yes,,named as a parent only,
+Va85,,,0,1,yes,,named as a parent only,
+Va99,Oh07B,Pa91,3,0,,,open-access literature (PMC12807035),C.l.540 0.25; III.L 0.25; (Wf9 x Oh40B) S4 0.25; (38-11 x L317) 38-11 S4 0.25
+W10,,,0,1,yes,,named as a parent only,
+W117,,,0,7,yes,,named as a parent only,
+W117Ht,Minnesota No. 13,,1,1,,643 x Minnesota No. 13,Ex-PVP and public founder inbreds (PMC5728570),Minnesota No. 13 1.00
+W153R,la153,W8,1,1,,(la153 x W8) la153,Ex-PVP and public founder inbreds (PMC5728570),la153 0.50; W8 0.50
+W182E,WD,W22,2,0,,,open-access literature (PMC12807035),WD 0.50; W25 0.25; Ill_B10 0.25
+W22,Ill_B10,W25,1,3,,,open-access literature (PMC12807035),W25 0.50; Ill_B10 0.50
+W25,,,0,1,yes,,named as a parent only,
+W32,WR3,AR9,1,0,,,open-access literature (PMC12807035),WR3 0.50; AR9 0.50
+W37-2,,,0,1,yes,,named as a parent only,
+W37A,Wisconsin_No_25_C2,A374,1,0,,,open-access literature (PMC12807035),Wisconsin_No_25_C2 0.50; A374 0.50
+W438,,,0,1,yes,,named as a parent only,
+W552,W153R(2),San Geronimo,2,0,,,open-access literature (PMC12807035),San Geronimo 0.50; la153 0.25; W8 0.25
+W606S,SCRO1,2* unkown,1,0,,,open-access literature (PMC12807035),SCRO1 0.50; 2* unkown 0.50
+W607S,CHO5015,2* unkown,1,0,,,open-access literature (PMC12807035),2* unkown 0.50; CHO5015 0.50
+W610S,CUBA164,2* unkown,1,0,,,open-access literature (PMC12807035),2* unkown 0.50; CUBA164 0.50
+W64A,Wf9,C.l.187-2,1,0,,Wf9 x C.l.187-2,Ex-PVP and public founder inbreds (PMC5728570),C.l.187-2 0.50; Wf9 0.50
+W70884,,,0,1,yes,,named as a parent only,
+W755,,,0,2,yes,,named as a parent only,
+W771,,,0,2,yes,,named as a parent only,
+W8,,,0,2,yes,,named as a parent only,
+W8304,B14A,B73,2,0,,B14A x B73 (1),Ex-PVP and public founder inbreds (PMC5728570),B73 0.50; Cuzco 0.25; B14 0.25
+W85,,,0,1,yes,,named as a parent only,
+W8555,B73Ht,B84,1,0,,B73Ht x B84,Ex-PVP and public founder inbreds (PMC5728570),B84 0.50; B73Ht 0.50
+WD,,,0,2,yes,,named as a parent only,
+WeiChun,,,0,1,yes,,named as a parent only,
+Wf9,,,0,4,yes,,named as a parent only,
+Wf9 (4) X 41.2504B,,,0,1,yes,,named as a parent only,
+WIL900,Mo17,Tuxpeno (82C43),2,0,,Mo17 x Tuxpeno (82C43),Ex-PVP and public founder inbreds (PMC5728570),Tuxpeno (82C43) 0.50; C.l.187-2 0.25; C103 0.25
+WIL901,Mo17,Tuxpeno (82C232),2,0,,Mo17 x Tuxpeno (82C232),Ex-PVP and public founder inbreds (PMC5728570),Tuxpeno (82C232) 0.50; C.l.187-2 0.25; C103 0.25
+WIL903,Mo17,Tuxpeno (82C43),2,0,,Mo17 x Tuxpeno (82C43),Ex-PVP and public founder inbreds (PMC5728570),Tuxpeno (82C43) 0.50; C.l.187-2 0.25; C103 0.25
+Wisconsin_No_25_C2,,,0,1,yes,,named as a parent only,
+WR3,,,0,1,yes,,named as a parent only,
+WXB6,B6,Unknown (waxy gene donor),1,0,,,open-access literature (PMC12807035),Unknown (waxy gene donor) 0.50; B6 0.50
+x105A X H5 X Agroceres_155 X 3 X NC262A,,,0,1,yes,,named as a parent only,
+X24621,,,0,1,yes,,named as a parent only,
+XinA3,,,0,1,yes,,named as a parent only,
+XL212,,,0,1,yes,,named as a parent only,
+Ye478,U8112,Shen5003,1,0,,,open-access literature (PMC5223130),U8112 0.50; Shen5003 0.50
+Ye502,,,0,1,yes,,named as a parent only,
+YELLOW S AMER VARIETY,,,0,1,yes,,named as a parent only,
+YuA9241,,,0,1,yes,,named as a parent only,
+YuDan606,YuA9241,XinA3,1,0,,,open-access literature (PMC10451083),YuA9241 0.50; XinA3 0.50
+Zap<4CB,,,0,1,yes,,named as a parent only,
+Zheng22,(Duqing × E28),Lu JiuKuan,1,0,,,open-access literature (PMC5223130),Lu Jiu Kuan 0.50; (Duqing × E28) 0.50
+ZM305,,,0,7,yes,,named as a parent only,
+ZM521B-66-4-1-1-1-BB,,,0,1,yes,,named as a parent only,
+ZS365,PHI3358,PHI3713,1,0,,PHI3358 x PHI3713,Ex-PVP and public founder inbreds (PMC5728570),PHI3358 0.50; PHI3713 0.50
+ZS635,PHI3358,PHI3713,1,0,,PHI3358 x PHI3713,Ex-PVP and public founder inbreds (PMC5728570),PHI3358 0.50; PHI3713 0.50
+ZZZ38,,,0,1,yes,,named as a parent only,

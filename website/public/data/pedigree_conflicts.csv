@@ -1,0 +1,86 @@
+line,parent1,parent2,source
+1538,Pioneer 3901,AS3,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+29MIBZ2,B87,PH3901,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+2MA22,4780 (A2F X MDF-13A),5P9-1 (A295 X 3J3),PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+2MCDB,2MA22,related to 4780,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+3IJI1,IBI8,Pioneer 3603,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+4N506,B73,BSSS syn2,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+78010,B73,A634(Mt42 X B14 BC3),PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+87916W,B73,W37-2 -B1-1-B1,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+91IFC2,FR23 (A654 X M017),IBC2,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+A634,Mt42,B14,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+B14A,Cuzco/Early Dent)Selection,B14(8) ;Selected for rust resistance,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+B47,A392,R61,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+B76,(CI31A/B37)F2,B37,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+CM105,V3,B14,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+CQ702RC,KS1030,Pioneer 3535,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+CR14,from a synthetic population with the background of B73Ht(2),CM105 X CQ187,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+DJ7,B73,BS16_Synthetic,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+FAPW,B14AHt,B37Ht,PMC5223130:table_01.tsv
+FBLA,1094-H (B14 and Mt42 background),A656 (B14 and Mt42 background,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+H84,B37,GE440 X HtHt,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+IBB14,P3710,P3732,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+IBC2,J6(2),Mo17Ht,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+ICI 193,BAAJ,CB59G X P3732,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+ICI 441,P3377,LH132,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+ICI 740,P3377,LH132,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+L 127,P3901,W117,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+L 135,P3901,W117,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+L 139,P3901,P3780,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH119,B73 (2),H93,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH127,LH122,LH58,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH132,B73 (2),H93,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH149,A662,B73,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH172,LH82,LH122,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH184,LH51(2),LH123,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH190,B73Ht,B68Ht,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH191,LH132,Pioneer 3184,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH198,LH132(2),B84,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH202,A662,B73,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH206,CB59G,LH1 X B73,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH211,LH58,LH123Ht,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH213,LH123,LH51,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH214,LH1213Ht,LH51,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH215,synthetic population R177,Mo17C2,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH216,LH51(3),LH123Ht,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH222,CM174,LHLH74,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH224,CB59G(2),LH74,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH38,A619,L120,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH54,Mo17(3),Holden line 610 (610 = W153R type),PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH61,Mo17(3),ASA,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH65,Mo17,LH18,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LH82,Holden line 610 (610 = W153R type),LH7,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+LP5,Yugoslavion_GLAMOS,B73Ht,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+MBWZ,DKHBA1,DKIB014,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+ML606,(H99 X Va26),H99,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+MM501D,(H99 X Va26),H99,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+Mo17,C.I.187‑2,C103,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+MQ305,Pioneer3901,CB59G,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+NS501,A634,K1,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+OQ403,Pioneer 3901,K81-336,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHG47,PH041,MKSDTE,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHH93,PH806,PH207,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHJR5,PHR73,PHT10,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHK76,PHAD18,PHB02,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHM10,G39,P207,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHN29,G69,C40,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHP55,G44,PHG29,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHP76,G50,PHEJ8,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHR36,PH203,PH549(2) X PH848,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHR47,G39,PHB49)X3311X,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHT22,P207,HD12,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHT47,B47,G39,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHT55,PHA33GB4,PHA34CB4,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHV63,PH555,Zap<4CB (Zapalote chico and Corn Belt inbreds put together to develop insect tolerance),PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHV78,G42,PH595,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHVJ4,PHJ40,PH207,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHW03,P801,G48,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHW17,PHID11,PH051 X B73,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHW20,1D11,1M12 X B76,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHW43,P995,G35,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+PHW79,PHT90,PH595,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+S8326,W117,Mo17,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+Va59,(T82 X C1032),(C103 X K4),PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+W64A,Wf9,C.I.187‑2,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+ZS365,LH132,LH117,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv
+ZS635,Pioneer 3713,Pioneer 3358,PMC12807035:TPG2-14-e20115-s001.xlsx.Supplemental_Table_1.tsv

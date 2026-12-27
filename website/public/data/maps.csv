@@ -1,7 +1,5 @@
-map_id,name,source,species,n_linkage_groups,n_loci,length_cm,year,reference,pmcid
-MAP_PMC10217162,Wang 2023 (Zea genetic map),Europe PMC OA,Zea mays,22,25,478.3,2023,Mapping and Functional Analysis of QTL for Kernel Number per Row in Tropical and Temperate–Tropical Introgress,PMC10217162
-MAP_PMC10661943,Omondi 2023 (Zea genetic map),Europe PMC OA,Zea mays,22,23,263.0,2023,,PMC10661943
-MAP_PMC12030292,Wu 2025 (Zea genetic map),Europe PMC OA,Zea mays,20,20,3859.5,2025,,PMC12030292
-MAP_PMC12251859,Li 2025 (Zea genetic map),Europe PMC OA,Zea mays,9,18,2313.2,2025,Meta-QTL Analysis and Genes Responsible for Plant and Ear Height in Maize (Zea mays L.),PMC12251859
-MAP_PMC12526611,Li 2025 (Zea genetic map),Europe PMC OA,Zea mays,10,26,3142.2,2025,Genetic Architecture and Meta-QTL Identification of Yield Traits in Maize (Zea mays L.),PMC12526611
-MAP_PMC13808833,Zhang 2026 (Zea genetic map),Europe PMC OA,Zea mays,7,17,1833.3,2026,QTL mapping and transcriptome analysis reveal genetic loci and candidate genes associated with drought-related,PMC13808833
+map,n_linkage_groups,n_markers,total_cm,source,url
+BNL 1996,10,1183,1884.8,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+Cornell Wilson 1999,10,546,2066.7,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+IBM 2002,10,1352,6246.0,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+UMC 1998,10,1593,1749.5,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/

@@ -1,0 +1,28 @@
+{
+ "window_mb": 1.0,
+ "n_windows": 2138,
+ "n_perm": 1000,
+ "fdr": 0.01,
+ "threshold_studies": 17,
+ "records_placed": 40615,
+ "studies_placed": 130,
+ "n_sig_windows": 57,
+ "n_hotspots": 45,
+ "genome_fraction": 0.0267,
+ "fraction_records_in_hotspots": 0.0705,
+ "null_mean": 7.46,
+ "null_p99": 13.0,
+ "by_chromosome": {
+  "1": 6,
+  "2": 6,
+  "3": 5,
+  "4": 1,
+  "5": 7,
+  "6": 4,
+  "7": 3,
+  "8": 6,
+  "9": 3,
+  "10": 4
+ },
+ "method": "Each study counts once per 1-Mb window; the null keeps every study its number of occupied windows and places them uniformly over the assembly (1000 permutations, Benjamini-Hochberg q < 0.01); adjacent significant windows merge."
+}

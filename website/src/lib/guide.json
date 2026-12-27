@@ -1,0 +1,517 @@
+[
+  {
+    "id": "home",
+    "title": "Home page",
+    "intro": "The home page is the starting point: search the whole database, see how much it holds, and jump straight to a task.",
+    "image": "01-home.png",
+    "width": 2800,
+    "height": 2080,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Menu",
+        "text": "The sidebar lists every page, grouped as Explore the genome (map, hotspots, Manhattan plot, genes and expression, synteny, pangenome, multi-trait loci), Data tables, Tools and Help. On a phone it opens from the menu button."
+      },
+      {
+        "n": 2,
+        "label": "Search box",
+        "text": "Type a trait, QTL name, marker (Satt309), Glyma gene ID, a region such as Gm18:1.5-1.8 Mb, or an author, and press Search. The examples below it run a search in one click."
+      },
+      {
+        "n": 3,
+        "label": "Live counts",
+        "text": "QTL, GWAS associations, meta-QTL, hotspots, cloned genes and publications, computed from the current data each time the page loads. Click a number to open the matching records."
+      },
+      {
+        "n": 4,
+        "label": "Tasks",
+        "text": "Shortcuts to the common tasks, each with a worked example: find QTL for a trait, look up a gene or region, rank candidate genes, see hotspots, browse the map, download the data."
+      }
+    ]
+  },
+  {
+    "id": "search",
+    "title": "Search",
+    "intro": "Search combines free text with filters. Filters narrow the table as you set them, and the web address changes with them, so a search can be bookmarked or shared.",
+    "image": "02-search.png",
+    "width": 2800,
+    "height": 2160,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Free text",
+        "text": "Matches QTL name, trait, parameter, marker, candidate gene, reference and population. A region (Gm18:1.5-1.8 Mb) or a Glyma gene ID finds the records whose Wm82.a4 interval covers it (next section)."
+      },
+      {
+        "n": 2,
+        "label": "Trait class",
+        "text": "A broad trait class (yield and seed, seed composition, biotic stress, abiotic stress, development and morphology, others). Choosing one limits the Trait list."
+      },
+      {
+        "n": 3,
+        "label": "Trait",
+        "text": "One of the 16 trait categories, such as Seed oil and fatty acids or Nematode resistance."
+      },
+      {
+        "n": 4,
+        "label": "Chromosome and record type",
+        "text": "Limit the results to one chromosome, and to QTL or GWAS associations."
+      },
+      {
+        "n": 5,
+        "label": "PVE range",
+        "text": "Keep only records whose phenotypic variance explained falls between a minimum and a maximum (in %)."
+      },
+      {
+        "n": 6,
+        "label": "Result count",
+        "text": "How many records match, out of the whole database."
+      },
+      {
+        "n": 7,
+        "label": "Export CSV",
+        "text": "Downloads exactly the rows that match, with every column, for use in R, Python or Excel."
+      }
+    ]
+  },
+  {
+    "id": "search-locus",
+    "title": "Search by region or gene",
+    "intro": "Type a physical region or a Glyma gene ID to see everything mapped there: the QTL, GWAS associations and meta-QTL whose Wm82.a4 intervals overlap, the genes in the region, any hotspot, and links to synteny in PGDD 2.0.",
+    "image": "03-search-locus.png",
+    "width": 2800,
+    "height": 1960,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Region or gene",
+        "text": "Gm18:1.5-1.8, Gm18:1.5-1.8 Mb, a base-pair range or Glyma.18G022500. Only records placed on Wm82.a4 are matched."
+      },
+      {
+        "n": 2,
+        "label": "What is there",
+        "text": "How many records and meta-QTL overlap the region (or contain the gene)."
+      },
+      {
+        "n": 3,
+        "label": "Genes in the region",
+        "text": "Ranked genes opens the genes ranked by expression and annotation evidence; the grid button beside it opens their tissue-expression heatmap in place."
+      },
+      {
+        "n": 4,
+        "label": "Hotspots",
+        "text": "Hotspots that overlap the region, with the number of independent studies behind each."
+      },
+      {
+        "n": 5,
+        "label": "PGDD 2.0",
+        "text": "Synteny of soybean with wild soybean, common bean, cowpea, Medicago and peanut in PGDD 2.0 (Plant Genome Duplication Database), as dot plots or riparian plots."
+      }
+    ]
+  },
+  {
+    "id": "table",
+    "title": "Working with a table",
+    "intro": "Every table works the same way, whether it holds QTL, meta-QTL, candidate genes or publications.",
+    "image": "04-table.png",
+    "width": 2800,
+    "height": 1800,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Filter the table",
+        "text": "Filters the rows as you type. Every word must appear somewhere in the row, so “oil Gm20” keeps seed-oil records on chromosome Gm20."
+      },
+      {
+        "n": 2,
+        "label": "Columns and link",
+        "text": "Columns hides or shows columns (remembered in your browser); Link copies a link to this exact view."
+      },
+      {
+        "n": 3,
+        "label": "Export CSV",
+        "text": "Downloads the rows currently shown."
+      },
+      {
+        "n": 4,
+        "label": "Sort and definitions",
+        "text": "Click a column heading to sort by it; click again to reverse. Hover the small “?” for the definition of the column."
+      },
+      {
+        "n": 5,
+        "label": "Genes in the interval",
+        "text": "For records with an interval on Wm82.a4: the number of genes inside opens them ranked by evidence; the grid button opens their expression heatmap."
+      }
+    ]
+  },
+  {
+    "id": "statistics",
+    "title": "Statistics",
+    "intro": "The Statistics page summarises what the database holds. All numbers are computed from the current data when the page opens.",
+    "image": "05-statistics.png",
+    "width": 2800,
+    "height": 2120,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Totals",
+        "text": "Records, GWAS associations, meta-QTL and source publications."
+      },
+      {
+        "n": 2,
+        "label": "Trait classes",
+        "text": "The six trait classes with their totals; the bar length is proportional to the number of records."
+      },
+      {
+        "n": 3,
+        "label": "Trait categories",
+        "text": "Each category with its count and its share of all records. The rows add up to the total."
+      }
+    ]
+  },
+  {
+    "id": "map-circos",
+    "title": "Genome map: Circos view",
+    "intro": "The Map page draws QTL and meta-QTL on the soybean genome. The Circos view shows the 20 chromosomes in a circle, with the blocks left by soybean’s two whole-genome duplications drawn as links in the centre.",
+    "image": "06-map-circos.png",
+    "width": 2800,
+    "height": 3000,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Layers",
+        "text": "Switch QTL and meta-QTL on or off."
+      },
+      {
+        "n": 2,
+        "label": "Choose the view",
+        "text": "Ideogram, Circos and Landscape show records by physical position on Wm82.a4."
+      },
+      {
+        "n": 3,
+        "label": "Export",
+        "text": "Save the current view as SVG, PNG or JPEG. PNG and JPEG are saved at print resolution."
+      },
+      {
+        "n": 4,
+        "label": "Highlight traits",
+        "text": "Click one or several traits to show only those. The colours here are the colours used in the plot."
+      },
+      {
+        "n": 5,
+        "label": "Duplicated blocks",
+        "text": "Links join paralogous blocks from PGDD 2.0, coloured by the duplication that made them: the Glycine WGD (about 13 million years ago, Ks < 0.3) or the early-legume WGD (about 59 million years ago). A QTL on both copies of a block is a candidate duplicated QTL."
+      }
+    ]
+  },
+  {
+    "id": "map-ideogram",
+    "title": "Genome map: Ideogram view",
+    "intro": "The Ideogram view lays the chromosomes side by side, each at its true physical length on Wm82.a4.",
+    "image": "07-map-ideogram.png",
+    "width": 2800,
+    "height": 2500,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Chromosomes",
+        "text": "Height is proportional to physical length; the pinch marks the approximate centromere. The strip beside each chromosome shows record density; boxes are QTL intervals and triangles meta-QTL, coloured by trait."
+      }
+    ]
+  },
+  {
+    "id": "linkage-maps",
+    "title": "Linkage maps",
+    "intro": "The SoyBase genetic maps behind the QTL. Records published only in cM were placed on Wm82.a4 through these maps.",
+    "image": "08-linkage-maps.png",
+    "width": 2800,
+    "height": 2360,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Maps",
+        "text": "All 26 maps have their marker positions and can be drawn."
+      },
+      {
+        "n": 2,
+        "label": "Choose a map",
+        "text": "The consensus maps (GmComposite1999, GmComposite2003) and the population maps of individual studies."
+      }
+    ]
+  },
+  {
+    "id": "hotspots",
+    "title": "QTL hotspots",
+    "intro": "Hotspots are regions where more independent studies map QTL than chance would give: candidates for loci that act on several traits or recur across populations and environments.",
+    "image": "09-hotspots.png",
+    "width": 2800,
+    "height": 2360,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Summary",
+        "text": "Number of hotspots, the share of the genome they cover and how many studies a 1-Mb window needs to be significant."
+      },
+      {
+        "n": 2,
+        "label": "Karyotype",
+        "text": "All 20 chromosomes to scale with hotspots in violet. Click a chromosome to show its profile below."
+      },
+      {
+        "n": 3,
+        "label": "Study profile",
+        "text": "Independent studies per 1-Mb window along the chosen chromosome; hover a bar for its counts. The dashed line is the significance threshold."
+      }
+    ]
+  },
+  {
+    "id": "expression",
+    "title": "Gene expression and prioritisation",
+    "intro": "The genes of a QTL interval, hotspot or region, ranked for follow-up by expression in the tissues where the trait is formed, annotation and reported candidate genes. Expression comes from the Williams 82 gene atlas (199 RNA-seq samples in 29 tissues; Sreedasyam et al. 2023). Here: the seed-oil hotspot on Gm05.",
+    "image": "10-expression.png",
+    "width": 2800,
+    "height": 2160,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Trait",
+        "text": "The trait decides which tissues count and which annotation words match: seed for oil and protein, root for nematodes, leaf for most foliar diseases."
+      },
+      {
+        "n": 2,
+        "label": "Evidence",
+        "text": "One point each: Expr expressed in the trait tissues, Pref preferentially there, Func annotation matches the trait, Cand proposed as a candidate gene by a study."
+      },
+      {
+        "n": 3,
+        "label": "Profile",
+        "text": "The gene in 29 tissues from root and nodule to seed, coloured by tissue group. Click it, or the gene ID, for the gene card."
+      },
+      {
+        "n": 4,
+        "label": "Download",
+        "text": "The ranked list with every evidence column, as CSV."
+      }
+    ]
+  },
+  {
+    "id": "metaqtl",
+    "title": "Meta-QTL",
+    "intro": "A meta-QTL is one locus agreed on by several independent studies. Each is fitted from the QTL that overlap it, so its interval is narrower than any single study reported, and it carries the genes that fall inside it.",
+    "image": "11-metaqtl.png",
+    "width": 2800,
+    "height": 2160,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "One meta-QTL",
+        "text": "Its chromosome and interval on Wm82.a4, the number of QTL and of independent studies behind it, and the traits those studies measured."
+      },
+      {
+        "n": 2,
+        "label": "Columns",
+        "text": "Show or hide columns: the confidence interval, the component QTL, the genes inside, the trait categories."
+      },
+      {
+        "n": 3,
+        "label": "Genes inside",
+        "text": "The annotated genes in the interval. Click one for its expression profile and its collinear partners in PGDD 2.0."
+      },
+      {
+        "n": 4,
+        "label": "Export CSV",
+        "text": "The meta-QTL as a table, with their members, for use elsewhere."
+      }
+    ]
+  },
+  {
+    "id": "manhattan",
+    "title": "Manhattan plot",
+    "intro": "Every GWAS association in the database on one axis, chromosome by chromosome. It answers a question a table cannot: where the signal is concentrated across the genome, and how strong it is relative to everything else reported.",
+    "image": "12-manhattan.png",
+    "width": 2800,
+    "height": 2040,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Trait",
+        "text": "Draw one trait at a time, or all of them together to see which parts of the genome are busy whatever the trait."
+      },
+      {
+        "n": 2,
+        "label": "Source",
+        "text": "Associations from the curated spreadsheet, from SoyBase, or from the papers read automatically, separately or together."
+      },
+      {
+        "n": 3,
+        "label": "Threshold",
+        "text": "The significance line. The default, −log10 P = 7.3, is the conventional genome-wide 5×10⁻⁸; move it to see how many associations survive a stricter or looser bar."
+      }
+    ]
+  },
+  {
+    "id": "synteny",
+    "title": "Synteny: the same locus in other legumes",
+    "intro": "A soybean QTL often has a counterpart in common bean, cowpea or peanut. This asks PGDD 2.0, live, which genes sit in the collinear block around a soybean gene, so a locus mapped here can be looked for there.",
+    "image": "13-synteny.png",
+    "width": 2800,
+    "height": 2080,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Gene",
+        "text": "A Glyma gene id, as PGDD 2.0 knows it. The examples below run a search in one click."
+      },
+      {
+        "n": 2,
+        "label": "Genome",
+        "text": "Which genome to compare with: common bean, wild soybean, cowpea, peanut, Medicago and the rest of what PGDD holds for legumes."
+      },
+      {
+        "n": 3,
+        "label": "Window",
+        "text": "How far either side of the gene to look. A wider window finds more partners but less certainly collinear ones."
+      },
+      {
+        "n": 4,
+        "label": "Worked example",
+        "text": "Rhg1 in common bean: the gene, its block and the soybean genes around it, each linked into PGDD 2.0."
+      }
+    ]
+  },
+  {
+    "id": "cloned-genes",
+    "title": "Cloned genes",
+    "intro": "The soybean genes whose function has been established, with the trait they control and the paper that cloned them. These are the end point a QTL study aims at, and the check on a candidate: a gene already cloned for the trait is the first thing to look for inside an interval.",
+    "image": "14-cloned-genes.png",
+    "width": 2800,
+    "height": 2040,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "One gene",
+        "text": "Its symbol, its Glyma identifier on Wm82.a4, the trait, how it was cloned and the reference."
+      },
+      {
+        "n": 2,
+        "label": "Columns",
+        "text": "Add the position, the mutant phenotype or the method, and sort by any column."
+      },
+      {
+        "n": 3,
+        "label": "Export CSV",
+        "text": "The whole list, to check against your own candidates."
+      }
+    ]
+  },
+  {
+    "id": "convert",
+    "title": "Converting coordinates between assemblies",
+    "intro": "Soybean QTL have been published on Wm82.a1, a2, a4 and on ZH13. A position means nothing without its assembly, so this converts one to another using the alignments the database was built with, and says when it cannot.",
+    "image": "15-convert.png",
+    "width": 2800,
+    "height": 1960,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Convert",
+        "text": "Give a position or an interval and the assembly it is on; the answer is its place on the others."
+      }
+    ]
+  },
+  {
+    "id": "example-trait",
+    "title": "Worked example 1: find the QTL for a trait",
+    "intro": "Suppose you want the genes behind resistance to soybean cyst nematode (SCN), the pathogen that causes the largest yield losses of soybean in the United States. Type cyst in the search box and choose chromosome Gm18: the table lists every SCN QTL and GWAS association on that chromosome.",
+    "image": "16-example-trait.png",
+    "width": 2800,
+    "height": 2000,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Trait word",
+        "text": "Any word of the trait or parameter: cyst finds every soybean cyst nematode record, whatever the HG type or race tested."
+      },
+      {
+        "n": 2,
+        "label": "Chromosome",
+        "text": "Limit the list to Gm18."
+      },
+      {
+        "n": 3,
+        "label": "Matches",
+        "text": "Sort by position: many of the records sit near the top of the chromosome, around 1.6 Mb."
+      }
+    ]
+  },
+  {
+    "id": "example-region",
+    "title": "Worked example 2: what else maps to the region",
+    "intro": "Search the region itself, Gm18:1.5-1.8 Mb. The summary shows how many records overlap it and that it lies in the strongest hotspot of the genome, where more independent studies map QTL than anywhere else, most of them for SCN resistance.",
+    "image": "17-example-region.png",
+    "width": 2800,
+    "height": 1960,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Overlapping records",
+        "text": "QTL and GWAS associations whose Wm82.a4 intervals overlap the region."
+      },
+      {
+        "n": 2,
+        "label": "Hotspot",
+        "text": "The hotspot and the number of independent studies behind it."
+      },
+      {
+        "n": 3,
+        "label": "Ranked genes",
+        "text": "Opens the genes of the region ranked for a trait (next step)."
+      }
+    ]
+  },
+  {
+    "id": "example-genes",
+    "title": "Worked example 3: rank the genes at Rhg1",
+    "intro": "Narrow to Gm18:1.60-1.68 Mb, the Rhg1 locus. The interval holds 14 genes, all expressed. With the trait set to Nematode resistance, root is the trait tissue, and Glyma.18G022500, alpha-SNAP (alpha-soluble NSF attachment protein, one of the three Rhg1 genes), ranks first: well expressed in root (mean 112 TPM) and annotated with a function that matches.",
+    "image": "18-example-genes.png",
+    "width": 2800,
+    "height": 2160,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Trait",
+        "text": "Nematode resistance: root tissues count, and nematode-resistance annotation words (alpha-SNAP, SHMT, amino acid transporter) match."
+      },
+      {
+        "n": 2,
+        "label": "Evidence",
+        "text": "Expr and Func are lit for alpha-SNAP. Pref is not: the gene is expressed in most tissues, as expected for a housekeeping vesicle-trafficking protein."
+      },
+      {
+        "n": 3,
+        "label": "Profile",
+        "text": "Hover for the TPM in each tissue."
+      }
+    ]
+  },
+  {
+    "id": "example-card",
+    "title": "Worked example 4: check the candidate gene",
+    "intro": "The gene card shows the expression in every tissue and loads, live from PGDD 2.0, the collinear blocks that contain the gene in wild soybean, common bean, peanut and other legumes. From here, the markers of the source studies and the gene sequence (Phytozome) lead to marker design or validation.",
+    "image": "19-example-card.png",
+    "width": 2800,
+    "height": 2300,
+    "callouts": [
+      {
+        "n": 1,
+        "label": "Expression",
+        "text": "TPM in the 29 tissues grouped root, nodule, shoot, leaf, flower and seed, with the peak group and tissue specificity (τ)."
+      },
+      {
+        "n": 2,
+        "label": "Sequence",
+        "text": "Phytozome gene report and genome browser for the gene model and sequence."
+      }
+    ]
+  }
+]

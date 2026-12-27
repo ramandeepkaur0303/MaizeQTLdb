@@ -1,0 +1,344 @@
+{
+ "files": [
+  {
+   "group": "Other",
+   "title": "Candidate genes",
+   "path": "candidate_genes.csv",
+   "file": "candidate_genes.csv",
+   "description": "Genes the studies name as candidates.",
+   "rows": 7118,
+   "columns": 13,
+   "bytes": 1160680
+  },
+  {
+   "group": "Other",
+   "title": "Cloned genes",
+   "path": "cloned_genes.csv",
+   "file": "cloned_genes.csv",
+   "description": "Cloned genes",
+   "rows": 25,
+   "columns": 9,
+   "bytes": 3261
+  },
+  {
+   "group": "Other",
+   "title": "Epistatic",
+   "path": "epistatic.csv",
+   "file": "epistatic.csv",
+   "description": "Epistatic",
+   "rows": null,
+   "columns": 8,
+   "bytes": 70
+  },
+  {
+   "group": "Other",
+   "title": "Gwas",
+   "path": "gwas.csv",
+   "file": "gwas.csv",
+   "description": "Gwas",
+   "rows": 20000,
+   "columns": 18,
+   "bytes": 3743145
+  },
+  {
+   "group": "Analyses",
+   "title": "Hotspot windows",
+   "path": "hotspot_windows.csv",
+   "file": "hotspot_windows.csv",
+   "description": "Every 1-Mb window with its study count and q value.",
+   "rows": 2138,
+   "columns": 8,
+   "bytes": 87430
+  },
+  {
+   "group": "Analyses",
+   "title": "Hotspots",
+   "path": "hotspots.csv",
+   "file": "hotspots.csv",
+   "description": "Regions where more independent studies map loci than chance gives.",
+   "rows": 45,
+   "columns": 15,
+   "bytes": 28928
+  },
+  {
+   "group": "Other",
+   "title": "Literature",
+   "path": "literature.csv",
+   "file": "literature.csv",
+   "description": "Literature",
+   "rows": 1134,
+   "columns": 9,
+   "bytes": 215720
+  },
+  {
+   "group": "Other",
+   "title": "Map loci",
+   "path": "map_loci.csv",
+   "file": "map_loci.csv",
+   "description": "Map loci",
+   "rows": 4674,
+   "columns": 7,
+   "bytes": 345790
+  },
+  {
+   "group": "Other",
+   "title": "Maps",
+   "path": "maps.csv",
+   "file": "maps.csv",
+   "description": "Maps",
+   "rows": 4,
+   "columns": 6,
+   "bytes": 542
+  },
+  {
+   "group": "Records",
+   "title": "Metaqtl",
+   "path": "metaqtl.csv",
+   "file": "metaqtl.csv",
+   "description": "Meta-QTL, each fitted from the loci of several studies.",
+   "rows": 1918,
+   "columns": 16,
+   "bytes": 208903
+  },
+  {
+   "group": "Other",
+   "title": "Metaqtl computed",
+   "path": "metaqtl_computed.csv",
+   "file": "metaqtl_computed.csv",
+   "description": "Metaqtl computed",
+   "rows": 2178,
+   "columns": 21,
+   "bytes": 797049
+  },
+  {
+   "group": "Other",
+   "title": "Metaqtl computed coverage",
+   "path": "metaqtl_computed_coverage.csv",
+   "file": "metaqtl_computed_coverage.csv",
+   "description": "Metaqtl computed coverage",
+   "rows": 6414,
+   "columns": 7,
+   "bytes": 411309
+  },
+  {
+   "group": "Other",
+   "title": "Metaqtl computed members",
+   "path": "metaqtl_computed_members.csv",
+   "file": "metaqtl_computed_members.csv",
+   "description": "Metaqtl computed members",
+   "rows": 12365,
+   "columns": 10,
+   "bytes": 1386503
+  },
+  {
+   "group": "Other",
+   "title": "Mqtl",
+   "path": "mqtl.csv",
+   "file": "mqtl.csv",
+   "description": "Mqtl",
+   "rows": 1918,
+   "columns": 12,
+   "bytes": 195165
+  },
+  {
+   "group": "Other",
+   "title": "Multitrait within study",
+   "path": "multitrait_within_study.csv",
+   "file": "multitrait_within_study.csv",
+   "description": "Loci one study mapped for more than one trait.",
+   "rows": 5726,
+   "columns": 11,
+   "bytes": 952053
+  },
+  {
+   "group": "Other",
+   "title": "News",
+   "path": "news.csv",
+   "file": "news.csv",
+   "description": "What changed in the database, newest first.",
+   "rows": 1,
+   "columns": 3,
+   "bytes": 342
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree conflicts",
+   "path": "pedigree_conflicts.csv",
+   "file": "pedigree_conflicts.csv",
+   "description": "Pedigree conflicts",
+   "rows": 85,
+   "columns": 4,
+   "bytes": 7386
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree edges",
+   "path": "pedigree_edges.csv",
+   "file": "pedigree_edges.csv",
+   "description": "Pedigree edges",
+   "rows": 999,
+   "columns": 4,
+   "bytes": 64813
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree lines",
+   "path": "pedigree_lines.csv",
+   "file": "pedigree_lines.csv",
+   "description": "Pedigree lines",
+   "rows": 1080,
+   "columns": 9,
+   "bytes": 86430
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigrees",
+   "path": "pedigrees.csv",
+   "file": "pedigrees.csv",
+   "description": "Pedigrees",
+   "rows": 66,
+   "columns": 8,
+   "bytes": 8042
+  },
+  {
+   "group": "Records",
+   "title": "Publications",
+   "path": "publications.csv",
+   "file": "publications.csv",
+   "description": "The studies behind the records.",
+   "rows": 1125,
+   "columns": 14,
+   "bytes": 257224
+  },
+  {
+   "group": "Records",
+   "title": "Qtl",
+   "path": "qtl.csv",
+   "file": "qtl.csv",
+   "description": "Every QTL and GWAS association, as the study published it.",
+   "rows": 155860,
+   "columns": 29,
+   "bytes": 38547633
+  },
+  {
+   "group": "Other",
+   "title": "Record accounting",
+   "path": "record_accounting.csv",
+   "file": "record_accounting.csv",
+   "description": "Record accounting",
+   "rows": 4,
+   "columns": 4,
+   "bytes": 232
+  },
+  {
+   "group": "Other",
+   "title": "Windows",
+   "path": "windows.csv",
+   "file": "windows.csv",
+   "description": "Windows",
+   "rows": 432,
+   "columns": 8,
+   "bytes": 13924
+  },
+  {
+   "group": "Other",
+   "title": "Homoeolog blocks",
+   "path": "homoeolog_blocks.json",
+   "file": "homoeolog_blocks.json",
+   "description": "Homoeolog blocks",
+   "rows": null,
+   "columns": null,
+   "bytes": 2
+  },
+  {
+   "group": "Analyses",
+   "title": "Hotspots summary",
+   "path": "hotspots_summary.json",
+   "file": "hotspots_summary.json",
+   "description": "Hotspots summary",
+   "rows": null,
+   "columns": null,
+   "bytes": 663
+  },
+  {
+   "group": "Other",
+   "title": "Landscape",
+   "path": "landscape.json",
+   "file": "landscape.json",
+   "description": "Landscape",
+   "rows": null,
+   "columns": null,
+   "bytes": 133369
+  },
+  {
+   "group": "Other",
+   "title": "Metaqtl computed summary",
+   "path": "metaqtl_computed_summary.json",
+   "file": "metaqtl_computed_summary.json",
+   "description": "Metaqtl computed summary",
+   "rows": null,
+   "columns": null,
+   "bytes": 712
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree graph",
+   "path": "pedigree_graph.json",
+   "file": "pedigree_graph.json",
+   "description": "Pedigree graph",
+   "rows": null,
+   "columns": null,
+   "bytes": 77244
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree summary",
+   "path": "pedigree_summary.json",
+   "file": "pedigree_summary.json",
+   "description": "Pedigree summary",
+   "rows": null,
+   "columns": null,
+   "bytes": 3668
+  },
+  {
+   "group": "Other",
+   "title": "Pgdd zmay",
+   "path": "pgdd_zmay.json",
+   "file": "pgdd_zmay.json",
+   "description": "Pgdd zmay",
+   "rows": null,
+   "columns": null,
+   "bytes": 108
+  },
+  {
+   "group": "Other",
+   "title": "Pleiotropy chr",
+   "path": "pleiotropy_chr.json",
+   "file": "pleiotropy_chr.json",
+   "description": "Pleiotropy chr",
+   "rows": null,
+   "columns": null,
+   "bytes": 888
+  },
+  {
+   "group": "Other",
+   "title": "Summary",
+   "path": "summary.json",
+   "file": "summary.json",
+   "description": "Summary",
+   "rows": null,
+   "columns": null,
+   "bytes": 3248
+  },
+  {
+   "group": "Other",
+   "title": "Trait atlas",
+   "path": "trait_atlas.json",
+   "file": "trait_atlas.json",
+   "description": "Trait atlas",
+   "rows": null,
+   "columns": null,
+   "bytes": 68565
+  }
+ ]
+}
