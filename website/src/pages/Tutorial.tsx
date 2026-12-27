@@ -24,7 +24,7 @@ export default function Tutorial() {
       <PageHero
         eyebrow="Tutorial"
         title="User guide"
-        subtitle="A tour of MaizeQTLdb, page by page. Each screenshot is numbered, and the list beside it explains every numbered item."
+        subtitle="A tour of MaizeQTLdb, page by page: what each page is for, and what to do with it."
         variant="side"
       />
 
@@ -56,7 +56,7 @@ export default function Tutorial() {
               <a href={asset(`images/guide/${s.image}`)} target="_blank" rel="noreferrer" title="Open the full-size screenshot">
                 <img
                   src={asset(`images/guide/${s.image}`)}
-                  alt={`${s.title}: screenshot with numbered arrows`}
+                  alt={`${s.title}: screenshot`}
                   width={s.width}
                   height={s.height}
                   loading="lazy"
