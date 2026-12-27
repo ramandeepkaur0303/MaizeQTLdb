@@ -1,0 +1,1919 @@
+mqtl_id,trait,category,chromosome,position_mb,ci_start_mb,ci_end_mb,ci_width_mb,n_studies,n_records,cloned_genes,confidence
+ZmMQTL_Chr01_0001,100-grain weight,Kernel & Ear Yield,Chr01,41.42,39.92,42.92,3.00,2,2,,Low
+ZmMQTL_Chr02_0002,100-grain weight,Kernel & Ear Yield,Chr02,3.88,2.38,5.38,3.00,2,2,,Low
+ZmMQTL_Chr03_0003,100-grain weight,Kernel & Ear Yield,Chr03,13.97,12.47,15.47,3.00,2,2,,Low
+ZmMQTL_Chr03_0004,100-grain weight,Kernel & Ear Yield,Chr03,161.66,160.16,163.16,3.00,2,2,,Low
+ZmMQTL_Chr03_0005,100-grain weight,Kernel & Ear Yield,Chr03,217.22,215.72,218.72,3.00,2,3,,Low
+ZmMQTL_Chr04_0006,100-grain weight,Kernel & Ear Yield,Chr04,57.64,56.14,59.14,3.00,2,2,,Low
+ZmMQTL_Chr06_0007,100-grain weight,Kernel & Ear Yield,Chr06,61.07,59.57,62.57,3.00,2,2,,Low
+ZmMQTL_Chr06_0008,100-grain weight,Kernel & Ear Yield,Chr06,121.77,120.27,123.27,3.00,3,3,,Moderate
+ZmMQTL_Chr08_0009,100-grain weight,Kernel & Ear Yield,Chr08,172.43,170.93,173.93,3.00,2,2,,Low
+ZmMQTL_Chr09_0010,100-grain weight,Kernel & Ear Yield,Chr09,132.73,131.23,134.23,3.00,2,2,,Low
+ZmMQTL_Chr10_0011,100-grain weight,Kernel & Ear Yield,Chr10,23.08,21.58,24.58,3.00,2,2,,Low
+ZmMQTL_Chr05_0012,Above ear plant height,Kernel & Ear Yield,Chr05,77.14,75.64,78.64,3.00,2,2,,Low
+ZmMQTL_Chr01_0013,Anthesis silking interval,Kernel & Ear Yield,Chr01,4.78,3.28,6.28,3.00,2,2,,Low
+ZmMQTL_Chr01_0014,Anthesis silking interval,Kernel & Ear Yield,Chr01,5.80,4.30,7.30,3.00,2,2,,Low
+ZmMQTL_Chr01_0015,Anthesis silking interval,Kernel & Ear Yield,Chr01,17.88,16.38,19.38,3.00,2,2,,Low
+ZmMQTL_Chr01_0016,Anthesis silking interval,Kernel & Ear Yield,Chr01,23.96,22.46,25.46,3.00,2,3,,Low
+ZmMQTL_Chr01_0017,Anthesis silking interval,Kernel & Ear Yield,Chr01,66.16,64.66,67.66,3.00,2,2,,Low
+ZmMQTL_Chr01_0018,Anthesis silking interval,Kernel & Ear Yield,Chr01,93.21,91.71,94.71,3.00,2,5,,Low
+ZmMQTL_Chr01_0019,Anthesis silking interval,Kernel & Ear Yield,Chr01,103.77,102.27,105.27,3.00,2,3,,Low
+ZmMQTL_Chr01_0020,Anthesis silking interval,Kernel & Ear Yield,Chr01,166.56,165.06,168.06,3.00,2,2,,Low
+ZmMQTL_Chr01_0021,Anthesis silking interval,Kernel & Ear Yield,Chr01,197.54,196.04,199.04,3.00,2,11,ZmDREB2.7,Low
+ZmMQTL_Chr01_0022,Anthesis silking interval,Kernel & Ear Yield,Chr01,211.23,209.73,212.73,3.00,2,2,,Low
+ZmMQTL_Chr01_0023,Anthesis silking interval,Kernel & Ear Yield,Chr01,258.19,256.69,259.69,3.00,2,3,,Low
+ZmMQTL_Chr01_0024,Anthesis silking interval,Kernel & Ear Yield,Chr01,283.71,282.21,285.21,3.00,2,4,,Low
+ZmMQTL_Chr01_0025,Anthesis silking interval,Kernel & Ear Yield,Chr01,287.18,285.68,288.68,3.00,2,7,,Low
+ZmMQTL_Chr01_0026,Anthesis silking interval,Kernel & Ear Yield,Chr01,292.25,290.75,293.75,3.00,2,4,,Low
+ZmMQTL_Chr02_0027,Anthesis silking interval,Kernel & Ear Yield,Chr02,32.44,30.94,33.94,3.00,2,2,,Low
+ZmMQTL_Chr02_0028,Anthesis silking interval,Kernel & Ear Yield,Chr02,38.77,37.27,40.27,3.00,2,2,,Low
+ZmMQTL_Chr02_0029,Anthesis silking interval,Kernel & Ear Yield,Chr02,46.19,44.69,47.69,3.00,2,3,,Low
+ZmMQTL_Chr02_0030,Anthesis silking interval,Kernel & Ear Yield,Chr02,52.50,51.00,54.00,3.00,2,3,,Low
+ZmMQTL_Chr02_0031,Anthesis silking interval,Kernel & Ear Yield,Chr02,56.24,54.74,57.74,3.00,2,6,,Low
+ZmMQTL_Chr02_0032,Anthesis silking interval,Kernel & Ear Yield,Chr02,86.62,85.12,88.12,3.00,2,3,,Low
+ZmMQTL_Chr02_0033,Anthesis silking interval,Kernel & Ear Yield,Chr02,189.00,187.50,190.50,3.00,2,2,,Low
+ZmMQTL_Chr02_0034,Anthesis silking interval,Kernel & Ear Yield,Chr02,218.60,217.10,220.10,3.00,3,3,,Moderate
+ZmMQTL_Chr02_0035,Anthesis silking interval,Kernel & Ear Yield,Chr02,223.39,221.89,224.89,3.00,3,4,,Moderate
+ZmMQTL_Chr02_0036,Anthesis silking interval,Kernel & Ear Yield,Chr02,226.36,224.86,227.86,3.00,2,2,,Low
+ZmMQTL_Chr03_0037,Anthesis silking interval,Kernel & Ear Yield,Chr03,1.47,0.00,2.97,2.97,3,5,,Moderate
+ZmMQTL_Chr03_0038,Anthesis silking interval,Kernel & Ear Yield,Chr03,27.38,25.88,28.88,3.00,3,5,,Moderate
+ZmMQTL_Chr03_0039,Anthesis silking interval,Kernel & Ear Yield,Chr03,31.51,30.01,33.01,3.00,2,2,,Low
+ZmMQTL_Chr03_0040,Anthesis silking interval,Kernel & Ear Yield,Chr03,36.42,34.92,37.92,3.00,2,2,,Low
+ZmMQTL_Chr04_0041,Anthesis silking interval,Kernel & Ear Yield,Chr04,2.80,1.30,4.30,3.00,2,2,,Low
+ZmMQTL_Chr04_0042,Anthesis silking interval,Kernel & Ear Yield,Chr04,37.94,36.44,39.44,3.00,2,2,,Low
+ZmMQTL_Chr04_0043,Anthesis silking interval,Kernel & Ear Yield,Chr04,182.46,180.96,183.96,3.00,3,3,,Moderate
+ZmMQTL_Chr04_0044,Anthesis silking interval,Kernel & Ear Yield,Chr04,235.05,233.55,236.55,3.00,2,2,,Low
+ZmMQTL_Chr05_0045,Anthesis silking interval,Kernel & Ear Yield,Chr05,16.59,15.09,18.09,3.00,2,2,D9,Low
+ZmMQTL_Chr05_0046,Anthesis silking interval,Kernel & Ear Yield,Chr05,192.17,190.67,193.67,3.00,2,3,,Low
+ZmMQTL_Chr05_0047,Anthesis silking interval,Kernel & Ear Yield,Chr05,213.65,212.15,215.15,3.00,3,12,,Moderate
+ZmMQTL_Chr06_0048,Anthesis silking interval,Kernel & Ear Yield,Chr06,37.53,36.03,39.03,3.00,2,2,,Low
+ZmMQTL_Chr06_0049,Anthesis silking interval,Kernel & Ear Yield,Chr06,106.49,104.99,107.99,3.00,2,2,,Low
+ZmMQTL_Chr06_0050,Anthesis silking interval,Kernel & Ear Yield,Chr06,123.78,122.28,125.28,3.00,2,2,,Low
+ZmMQTL_Chr06_0051,Anthesis silking interval,Kernel & Ear Yield,Chr06,137.84,136.34,139.34,3.00,2,3,,Low
+ZmMQTL_Chr06_0052,Anthesis silking interval,Kernel & Ear Yield,Chr06,162.91,161.41,164.41,3.00,3,6,,Moderate
+ZmMQTL_Chr06_0053,Anthesis silking interval,Kernel & Ear Yield,Chr06,168.94,167.44,170.44,3.00,2,7,,Low
+ZmMQTL_Chr07_0054,Anthesis silking interval,Kernel & Ear Yield,Chr07,131.70,130.20,133.20,3.00,2,4,,Low
+ZmMQTL_Chr07_0055,Anthesis silking interval,Kernel & Ear Yield,Chr07,144.19,142.69,145.69,3.00,2,2,,Low
+ZmMQTL_Chr07_0056,Anthesis silking interval,Kernel & Ear Yield,Chr07,151.93,150.43,153.43,3.00,2,2,,Low
+ZmMQTL_Chr07_0057,Anthesis silking interval,Kernel & Ear Yield,Chr07,156.92,155.42,158.42,3.00,3,6,,Moderate
+ZmMQTL_Chr07_0058,Anthesis silking interval,Kernel & Ear Yield,Chr07,160.69,159.19,162.19,3.00,2,2,,Low
+ZmMQTL_Chr08_0059,Anthesis silking interval,Kernel & Ear Yield,Chr08,7.23,5.73,8.73,3.00,3,3,,Moderate
+ZmMQTL_Chr08_0060,Anthesis silking interval,Kernel & Ear Yield,Chr08,122.57,121.07,124.07,3.00,2,6,,Low
+ZmMQTL_Chr08_0061,Anthesis silking interval,Kernel & Ear Yield,Chr08,128.12,126.62,129.62,3.00,2,8,ZCN8,Low
+ZmMQTL_Chr08_0062,Anthesis silking interval,Kernel & Ear Yield,Chr08,133.42,131.92,134.92,3.00,2,2,,Low
+ZmMQTL_Chr08_0063,Anthesis silking interval,Kernel & Ear Yield,Chr08,135.69,134.19,137.19,3.00,2,2,ZmRap2.7,Low
+ZmMQTL_Chr08_0064,Anthesis silking interval,Kernel & Ear Yield,Chr08,157.59,156.09,159.09,3.00,2,2,,Low
+ZmMQTL_Chr08_0065,Anthesis silking interval,Kernel & Ear Yield,Chr08,164.75,163.25,166.25,3.00,2,4,,Low
+ZmMQTL_Chr08_0066,Anthesis silking interval,Kernel & Ear Yield,Chr08,172.92,171.42,174.42,3.00,2,11,,Low
+ZmMQTL_Chr09_0067,Anthesis silking interval,Kernel & Ear Yield,Chr09,117.32,115.82,118.82,3.00,2,2,,Low
+ZmMQTL_Chr09_0068,Anthesis silking interval,Kernel & Ear Yield,Chr09,126.70,125.20,128.20,3.00,2,8,,Low
+ZmMQTL_Chr09_0069,Anthesis silking interval,Kernel & Ear Yield,Chr09,136.40,134.90,137.90,3.00,3,9,,Moderate
+ZmMQTL_Chr09_0070,Anthesis silking interval,Kernel & Ear Yield,Chr09,141.70,140.20,143.20,3.00,3,4,ZmVPP1,Moderate
+ZmMQTL_Chr09_0071,Anthesis silking interval,Kernel & Ear Yield,Chr09,156.61,155.11,158.11,3.00,3,3,,Moderate
+ZmMQTL_Chr10_0072,Anthesis silking interval,Kernel & Ear Yield,Chr10,1.60,0.10,3.10,3.00,2,3,ZmNAC111,Low
+ZmMQTL_Chr10_0073,Anthesis silking interval,Kernel & Ear Yield,Chr10,86.46,84.96,87.96,3.00,2,3,,Low
+ZmMQTL_Chr10_0074,Anthesis silking interval,Kernel & Ear Yield,Chr10,113.25,111.75,114.75,3.00,3,6,,Moderate
+ZmMQTL_Chr10_0075,Anthesis silking interval,Kernel & Ear Yield,Chr10,133.74,132.24,135.24,3.00,3,6,,Moderate
+ZmMQTL_Chr10_0076,Anthesis silking interval,Kernel & Ear Yield,Chr10,147.23,145.73,148.73,3.00,2,2,,Low
+ZmMQTL_Chr10_0077,Beta-carotene content,Biotic Stress Resistance,Chr10,72.29,70.79,73.79,3.00,2,2,,Low
+ZmMQTL_Chr10_0078,Beta-carotene content,Biotic Stress Resistance,Chr10,137.20,135.70,138.70,3.00,3,13,,Moderate
+ZmMQTL_Chr10_0079,Beta-carotene content,Biotic Stress Resistance,Chr10,140.37,138.87,141.87,3.00,2,2,crtRB1,Low
+ZmMQTL_Chr10_0080,Beta-carotene to beta-cryptoxanthin ratio,Biotic Stress Resistance,Chr10,137.24,135.74,138.74,3.00,2,10,,Low
+ZmMQTL_Chr10_0081,Beta-cryptoxanthin content,Agronomic & Physiological,Chr10,136.98,135.48,138.48,3.00,2,4,,Low
+ZmMQTL_Chr01_0082,Cob diameter,Kernel & Ear Yield,Chr01,3.88,2.38,5.38,3.00,2,6,,Low
+ZmMQTL_Chr01_0083,Cob diameter,Kernel & Ear Yield,Chr01,253.93,252.43,255.43,3.00,2,2,,Low
+ZmMQTL_Chr01_0084,Cob diameter,Kernel & Ear Yield,Chr01,304.31,302.81,305.81,3.00,3,4,,Moderate
+ZmMQTL_Chr02_0085,Cob diameter,Kernel & Ear Yield,Chr02,14.21,12.71,15.71,3.00,2,2,,Low
+ZmMQTL_Chr02_0086,Cob diameter,Kernel & Ear Yield,Chr02,31.11,29.61,32.61,3.00,2,3,,Low
+ZmMQTL_Chr02_0087,Cob diameter,Kernel & Ear Yield,Chr02,228.36,226.86,229.86,3.00,2,4,,Low
+ZmMQTL_Chr02_0088,Cob diameter,Kernel & Ear Yield,Chr02,232.33,230.83,233.83,3.00,2,4,,Low
+ZmMQTL_Chr03_0089,Cob diameter,Kernel & Ear Yield,Chr03,163.80,162.30,165.30,3.00,2,4,,Low
+ZmMQTL_Chr04_0090,Cob diameter,Kernel & Ear Yield,Chr04,10.67,9.17,12.17,3.00,2,3,,Low
+ZmMQTL_Chr04_0091,Cob diameter,Kernel & Ear Yield,Chr04,238.72,237.22,240.22,3.00,2,6,,Low
+ZmMQTL_Chr05_0092,Cob diameter,Kernel & Ear Yield,Chr05,62.91,61.41,64.41,3.00,2,3,,Low
+ZmMQTL_Chr05_0093,Cob diameter,Kernel & Ear Yield,Chr05,102.27,100.77,103.77,3.00,2,2,,Low
+ZmMQTL_Chr06_0094,Cob diameter,Kernel & Ear Yield,Chr06,16.58,15.08,18.08,3.00,2,3,,Low
+ZmMQTL_Chr06_0095,Cob diameter,Kernel & Ear Yield,Chr06,149.63,148.13,151.13,3.00,2,3,,Low
+ZmMQTL_Chr06_0096,Cob diameter,Kernel & Ear Yield,Chr06,166.28,164.78,167.78,3.00,2,2,,Low
+ZmMQTL_Chr07_0097,Cob diameter,Kernel & Ear Yield,Chr07,180.74,179.24,182.24,3.00,2,3,,Low
+ZmMQTL_Chr08_0098,Cob diameter,Kernel & Ear Yield,Chr08,22.87,21.37,24.37,3.00,2,4,,Low
+ZmMQTL_Chr08_0099,Cob diameter,Kernel & Ear Yield,Chr08,178.47,176.97,179.97,3.00,2,4,,Low
+ZmMQTL_Chr09_0100,Cob diameter,Kernel & Ear Yield,Chr09,136.06,134.56,137.56,3.00,2,2,,Low
+ZmMQTL_Chr09_0101,Cob diameter,Kernel & Ear Yield,Chr09,153.90,152.40,155.40,3.00,2,5,,Low
+ZmMQTL_Chr10_0102,Cob diameter,Kernel & Ear Yield,Chr10,78.45,76.95,79.95,3.00,2,2,,Low
+ZmMQTL_Chr10_0103,Cob diameter,Kernel & Ear Yield,Chr10,87.78,86.28,89.28,3.00,2,4,,Low
+ZmMQTL_Chr01_0104,Cob length,Kernel & Ear Yield,Chr01,6.53,5.03,8.03,3.00,2,7,,Low
+ZmMQTL_Chr01_0105,Cob length,Kernel & Ear Yield,Chr01,27.09,25.59,28.59,3.00,2,11,,Low
+ZmMQTL_Chr01_0106,Cob length,Kernel & Ear Yield,Chr01,38.33,36.83,39.83,3.00,2,4,,Low
+ZmMQTL_Chr01_0107,Cob length,Kernel & Ear Yield,Chr01,193.77,192.27,195.27,3.00,2,5,,Low
+ZmMQTL_Chr01_0108,Cob length,Kernel & Ear Yield,Chr01,253.36,251.86,254.86,3.00,2,2,,Low
+ZmMQTL_Chr01_0109,Cob length,Kernel & Ear Yield,Chr01,255.29,253.79,256.79,3.00,2,2,,Low
+ZmMQTL_Chr01_0110,Cob length,Kernel & Ear Yield,Chr01,262.22,260.72,263.72,3.00,2,4,,Low
+ZmMQTL_Chr02_0111,Cob length,Kernel & Ear Yield,Chr02,3.12,1.62,4.62,3.00,2,5,,Low
+ZmMQTL_Chr02_0112,Cob length,Kernel & Ear Yield,Chr02,16.79,15.29,18.29,3.00,2,4,,Low
+ZmMQTL_Chr02_0113,Cob length,Kernel & Ear Yield,Chr02,104.84,103.34,106.34,3.00,2,3,,Low
+ZmMQTL_Chr02_0114,Cob length,Kernel & Ear Yield,Chr02,189.19,187.69,190.69,3.00,2,2,,Low
+ZmMQTL_Chr02_0115,Cob length,Kernel & Ear Yield,Chr02,191.93,190.43,193.43,3.00,2,5,,Low
+ZmMQTL_Chr02_0116,Cob length,Kernel & Ear Yield,Chr02,229.03,227.53,230.53,3.00,2,5,,Low
+ZmMQTL_Chr02_0117,Cob length,Kernel & Ear Yield,Chr02,232.86,231.36,234.36,3.00,2,3,,Low
+ZmMQTL_Chr03_0118,Cob length,Kernel & Ear Yield,Chr03,3.31,1.81,4.81,3.00,2,8,,Low
+ZmMQTL_Chr04_0119,Cob length,Kernel & Ear Yield,Chr04,128.93,127.43,130.43,3.00,2,2,,Low
+ZmMQTL_Chr05_0120,Cob length,Kernel & Ear Yield,Chr05,4.42,2.92,5.92,3.00,2,7,,Low
+ZmMQTL_Chr05_0121,Cob length,Kernel & Ear Yield,Chr05,5.05,3.55,6.55,3.00,2,2,,Low
+ZmMQTL_Chr05_0122,Cob length,Kernel & Ear Yield,Chr05,50.79,49.29,52.29,3.00,2,3,,Low
+ZmMQTL_Chr05_0123,Cob length,Kernel & Ear Yield,Chr05,58.52,57.02,60.02,3.00,2,4,,Low
+ZmMQTL_Chr05_0124,Cob length,Kernel & Ear Yield,Chr05,67.92,66.42,69.42,3.00,2,2,,Low
+ZmMQTL_Chr05_0125,Cob length,Kernel & Ear Yield,Chr05,78.55,77.05,80.05,3.00,2,4,,Low
+ZmMQTL_Chr05_0126,Cob length,Kernel & Ear Yield,Chr05,172.82,171.32,174.32,3.00,2,3,,Low
+ZmMQTL_Chr05_0127,Cob length,Kernel & Ear Yield,Chr05,191.57,190.07,193.07,3.00,2,2,,Low
+ZmMQTL_Chr05_0128,Cob length,Kernel & Ear Yield,Chr05,213.29,211.79,214.79,3.00,2,8,,Low
+ZmMQTL_Chr06_0129,Cob length,Kernel & Ear Yield,Chr06,99.18,97.68,100.68,3.00,2,2,,Low
+ZmMQTL_Chr06_0130,Cob length,Kernel & Ear Yield,Chr06,136.43,134.93,137.93,3.00,2,7,,Low
+ZmMQTL_Chr06_0131,Cob length,Kernel & Ear Yield,Chr06,143.46,141.96,144.96,3.00,2,4,,Low
+ZmMQTL_Chr06_0132,Cob length,Kernel & Ear Yield,Chr06,157.04,155.54,158.54,3.00,2,4,,Low
+ZmMQTL_Chr07_0133,Cob length,Kernel & Ear Yield,Chr07,162.71,161.21,164.21,3.00,2,8,,Low
+ZmMQTL_Chr08_0134,Cob length,Kernel & Ear Yield,Chr08,118.06,116.56,119.56,3.00,2,3,,Low
+ZmMQTL_Chr08_0135,Cob length,Kernel & Ear Yield,Chr08,132.45,130.95,133.95,3.00,2,2,,Low
+ZmMQTL_Chr08_0136,Cob length,Kernel & Ear Yield,Chr08,164.42,162.92,165.92,3.00,2,9,,Low
+ZmMQTL_Chr09_0137,Cob length,Kernel & Ear Yield,Chr09,124.40,122.90,125.90,3.00,2,5,,Low
+ZmMQTL_Chr09_0138,Cob length,Kernel & Ear Yield,Chr09,126.60,125.10,128.10,3.00,2,3,,Low
+ZmMQTL_Chr09_0139,Cob length,Kernel & Ear Yield,Chr09,132.11,130.61,133.61,3.00,2,2,,Low
+ZmMQTL_Chr09_0140,Cob length,Kernel & Ear Yield,Chr09,141.48,139.98,142.98,3.00,2,2,ZmVPP1,Low
+ZmMQTL_Chr10_0141,Cob length,Kernel & Ear Yield,Chr10,61.36,59.86,62.86,3.00,2,2,,Low
+ZmMQTL_Chr10_0142,Cob length,Kernel & Ear Yield,Chr10,136.80,135.30,138.30,3.00,2,5,,Low
+ZmMQTL_Chr01_0143,Cob weight,Kernel & Ear Yield,Chr01,163.89,162.39,165.39,3.00,2,2,,Low
+ZmMQTL_Chr05_0144,Cob weight,Kernel & Ear Yield,Chr05,10.87,9.37,12.37,3.00,3,3,,Moderate
+ZmMQTL_Chr05_0145,Cob weight,Kernel & Ear Yield,Chr05,213.99,212.49,215.49,3.00,2,2,,Low
+ZmMQTL_Chr03_0146,Common rust severity,Biotic Stress Resistance,Chr03,21.01,19.51,22.51,3.00,2,2,,Low
+ZmMQTL_Chr01_0147,Days to flowering trait,Flowering & Maturity,Chr01,4.90,3.40,6.40,3.00,3,3,,Moderate
+ZmMQTL_Chr01_0148,Days to flowering trait,Flowering & Maturity,Chr01,8.29,6.79,9.79,3.00,3,23,,Moderate
+ZmMQTL_Chr01_0149,Days to flowering trait,Flowering & Maturity,Chr01,13.16,11.66,14.66,3.00,3,14,,Moderate
+ZmMQTL_Chr01_0150,Days to flowering trait,Flowering & Maturity,Chr01,16.35,14.85,17.85,3.00,3,31,,Moderate
+ZmMQTL_Chr01_0151,Days to flowering trait,Flowering & Maturity,Chr01,21.95,20.45,23.45,3.00,4,16,,High
+ZmMQTL_Chr01_0152,Days to flowering trait,Flowering & Maturity,Chr01,29.50,28.00,31.00,3.00,3,7,,Moderate
+ZmMQTL_Chr01_0153,Days to flowering trait,Flowering & Maturity,Chr01,31.36,29.86,32.86,3.00,3,9,,Moderate
+ZmMQTL_Chr01_0154,Days to flowering trait,Flowering & Maturity,Chr01,43.33,41.83,44.83,3.00,3,18,,Moderate
+ZmMQTL_Chr01_0155,Days to flowering trait,Flowering & Maturity,Chr01,45.56,44.06,47.06,3.00,4,6,,High
+ZmMQTL_Chr01_0156,Days to flowering trait,Flowering & Maturity,Chr01,59.30,57.80,60.80,3.00,2,8,,Low
+ZmMQTL_Chr01_0157,Days to flowering trait,Flowering & Maturity,Chr01,61.60,60.10,63.10,3.00,2,8,,Low
+ZmMQTL_Chr01_0158,Days to flowering trait,Flowering & Maturity,Chr01,68.22,66.72,69.72,3.00,3,3,,Moderate
+ZmMQTL_Chr01_0159,Days to flowering trait,Flowering & Maturity,Chr01,72.08,70.58,73.58,3.00,5,7,,High
+ZmMQTL_Chr01_0160,Days to flowering trait,Flowering & Maturity,Chr01,86.46,84.96,87.96,3.00,5,13,,High
+ZmMQTL_Chr01_0161,Days to flowering trait,Flowering & Maturity,Chr01,91.46,89.96,92.96,3.00,3,12,,Moderate
+ZmMQTL_Chr01_0162,Days to flowering trait,Flowering & Maturity,Chr01,95.97,94.47,97.47,3.00,3,14,,Moderate
+ZmMQTL_Chr01_0163,Days to flowering trait,Flowering & Maturity,Chr01,101.17,99.67,102.67,3.00,3,7,,Moderate
+ZmMQTL_Chr01_0164,Days to flowering trait,Flowering & Maturity,Chr01,108.29,106.79,109.79,3.00,3,11,,Moderate
+ZmMQTL_Chr01_0165,Days to flowering trait,Flowering & Maturity,Chr01,113.57,112.07,115.07,3.00,3,4,,Moderate
+ZmMQTL_Chr01_0166,Days to flowering trait,Flowering & Maturity,Chr01,132.54,131.04,134.04,3.00,2,2,,Low
+ZmMQTL_Chr01_0167,Days to flowering trait,Flowering & Maturity,Chr01,148.04,146.54,149.54,3.00,2,2,,Low
+ZmMQTL_Chr01_0168,Days to flowering trait,Flowering & Maturity,Chr01,157.35,155.85,158.85,3.00,2,2,,Low
+ZmMQTL_Chr01_0169,Days to flowering trait,Flowering & Maturity,Chr01,163.15,161.65,164.65,3.00,2,2,,Low
+ZmMQTL_Chr01_0170,Days to flowering trait,Flowering & Maturity,Chr01,186.73,185.23,188.23,3.00,3,5,,Moderate
+ZmMQTL_Chr01_0171,Days to flowering trait,Flowering & Maturity,Chr01,191.40,189.90,192.90,3.00,4,20,,High
+ZmMQTL_Chr01_0172,Days to flowering trait,Flowering & Maturity,Chr01,197.39,195.89,198.89,3.00,4,19,ZmDREB2.7,High
+ZmMQTL_Chr01_0173,Days to flowering trait,Flowering & Maturity,Chr01,202.11,200.61,203.61,3.00,4,22,,High
+ZmMQTL_Chr01_0174,Days to flowering trait,Flowering & Maturity,Chr01,213.05,211.55,214.55,3.00,4,8,,High
+ZmMQTL_Chr01_0175,Days to flowering trait,Flowering & Maturity,Chr01,216.66,215.16,218.16,3.00,2,2,,Low
+ZmMQTL_Chr01_0176,Days to flowering trait,Flowering & Maturity,Chr01,222.70,221.20,224.20,3.00,3,11,,Moderate
+ZmMQTL_Chr01_0177,Days to flowering trait,Flowering & Maturity,Chr01,227.22,225.72,228.72,3.00,4,27,,High
+ZmMQTL_Chr01_0178,Days to flowering trait,Flowering & Maturity,Chr01,232.66,231.16,234.16,3.00,4,22,,High
+ZmMQTL_Chr01_0179,Days to flowering trait,Flowering & Maturity,Chr01,239.41,237.91,240.91,3.00,3,28,,Moderate
+ZmMQTL_Chr01_0180,Days to flowering trait,Flowering & Maturity,Chr01,243.56,242.06,245.06,3.00,4,15,,High
+ZmMQTL_Chr01_0181,Days to flowering trait,Flowering & Maturity,Chr01,247.93,246.43,249.43,3.00,3,15,,Moderate
+ZmMQTL_Chr01_0182,Days to flowering trait,Flowering & Maturity,Chr01,250.35,248.85,251.85,3.00,3,5,,Moderate
+ZmMQTL_Chr01_0183,Days to flowering trait,Flowering & Maturity,Chr01,258.66,257.16,260.16,3.00,2,3,,Low
+ZmMQTL_Chr01_0184,Days to flowering trait,Flowering & Maturity,Chr01,262.25,260.75,263.75,3.00,3,11,,Moderate
+ZmMQTL_Chr01_0185,Days to flowering trait,Flowering & Maturity,Chr01,266.32,264.82,267.82,3.00,2,8,,Low
+ZmMQTL_Chr01_0186,Days to flowering trait,Flowering & Maturity,Chr01,272.59,271.09,274.09,3.00,2,2,tb1,Low
+ZmMQTL_Chr01_0187,Days to flowering trait,Flowering & Maturity,Chr01,278.74,277.24,280.24,3.00,3,5,D8,Moderate
+ZmMQTL_Chr01_0188,Days to flowering trait,Flowering & Maturity,Chr01,283.48,281.98,284.98,3.00,4,6,,High
+ZmMQTL_Chr01_0189,Days to flowering trait,Flowering & Maturity,Chr01,287.66,286.16,289.16,3.00,3,13,,Moderate
+ZmMQTL_Chr01_0190,Days to flowering trait,Flowering & Maturity,Chr01,293.02,291.52,294.52,3.00,4,42,,High
+ZmMQTL_Chr01_0191,Days to flowering trait,Flowering & Maturity,Chr01,295.82,294.32,297.32,3.00,4,35,,High
+ZmMQTL_Chr01_0192,Days to flowering trait,Flowering & Maturity,Chr01,300.96,299.46,302.46,3.00,7,8,,High
+ZmMQTL_Chr02_0193,Days to flowering trait,Flowering & Maturity,Chr02,3.43,1.93,4.93,3.00,2,5,,Low
+ZmMQTL_Chr02_0194,Days to flowering trait,Flowering & Maturity,Chr02,5.67,4.17,7.17,3.00,4,7,,High
+ZmMQTL_Chr02_0195,Days to flowering trait,Flowering & Maturity,Chr02,13.76,12.26,15.26,3.00,5,22,lg1,High
+ZmMQTL_Chr02_0196,Days to flowering trait,Flowering & Maturity,Chr02,16.77,15.27,18.27,3.00,5,11,,High
+ZmMQTL_Chr02_0197,Days to flowering trait,Flowering & Maturity,Chr02,24.43,22.93,25.93,3.00,2,5,,Low
+ZmMQTL_Chr02_0198,Days to flowering trait,Flowering & Maturity,Chr02,29.15,27.65,30.65,3.00,4,13,,High
+ZmMQTL_Chr02_0199,Days to flowering trait,Flowering & Maturity,Chr02,32.53,31.03,34.03,3.00,4,7,,High
+ZmMQTL_Chr02_0200,Days to flowering trait,Flowering & Maturity,Chr02,43.58,42.08,45.08,3.00,4,11,,High
+ZmMQTL_Chr02_0201,Days to flowering trait,Flowering & Maturity,Chr02,48.00,46.50,49.50,3.00,3,10,,Moderate
+ZmMQTL_Chr02_0202,Days to flowering trait,Flowering & Maturity,Chr02,54.85,53.35,56.35,3.00,2,4,,Low
+ZmMQTL_Chr02_0203,Days to flowering trait,Flowering & Maturity,Chr02,57.68,56.18,59.18,3.00,3,11,,Moderate
+ZmMQTL_Chr02_0204,Days to flowering trait,Flowering & Maturity,Chr02,61.41,59.91,62.91,3.00,3,12,,Moderate
+ZmMQTL_Chr02_0205,Days to flowering trait,Flowering & Maturity,Chr02,69.78,68.28,71.28,3.00,3,8,,Moderate
+ZmMQTL_Chr02_0206,Days to flowering trait,Flowering & Maturity,Chr02,71.78,70.28,73.28,3.00,3,14,,Moderate
+ZmMQTL_Chr02_0207,Days to flowering trait,Flowering & Maturity,Chr02,85.51,84.01,87.01,3.00,3,8,,Moderate
+ZmMQTL_Chr02_0208,Days to flowering trait,Flowering & Maturity,Chr02,124.12,122.62,125.62,3.00,3,4,,Moderate
+ZmMQTL_Chr02_0209,Days to flowering trait,Flowering & Maturity,Chr02,128.55,127.05,130.05,3.00,2,2,,Low
+ZmMQTL_Chr02_0210,Days to flowering trait,Flowering & Maturity,Chr02,146.83,145.33,148.33,3.00,2,2,,Low
+ZmMQTL_Chr02_0211,Days to flowering trait,Flowering & Maturity,Chr02,163.63,162.13,165.13,3.00,2,3,,Low
+ZmMQTL_Chr02_0212,Days to flowering trait,Flowering & Maturity,Chr02,169.72,168.22,171.22,3.00,3,3,,Moderate
+ZmMQTL_Chr02_0213,Days to flowering trait,Flowering & Maturity,Chr02,173.91,172.41,175.41,3.00,3,9,,Moderate
+ZmMQTL_Chr02_0214,Days to flowering trait,Flowering & Maturity,Chr02,176.95,175.45,178.45,3.00,4,13,,High
+ZmMQTL_Chr02_0215,Days to flowering trait,Flowering & Maturity,Chr02,181.79,180.29,183.29,3.00,2,2,,Low
+ZmMQTL_Chr02_0216,Days to flowering trait,Flowering & Maturity,Chr02,185.95,184.45,187.45,3.00,2,2,,Low
+ZmMQTL_Chr02_0217,Days to flowering trait,Flowering & Maturity,Chr02,193.74,192.24,195.24,3.00,2,30,,Low
+ZmMQTL_Chr02_0218,Days to flowering trait,Flowering & Maturity,Chr02,195.52,194.02,197.02,3.00,3,19,,Moderate
+ZmMQTL_Chr02_0219,Days to flowering trait,Flowering & Maturity,Chr02,202.32,200.82,203.82,3.00,3,4,,Moderate
+ZmMQTL_Chr02_0220,Days to flowering trait,Flowering & Maturity,Chr02,207.62,206.12,209.12,3.00,3,25,,Moderate
+ZmMQTL_Chr02_0221,Days to flowering trait,Flowering & Maturity,Chr02,212.96,211.46,214.46,3.00,4,22,,High
+ZmMQTL_Chr02_0222,Days to flowering trait,Flowering & Maturity,Chr02,217.21,215.71,218.71,3.00,3,9,,Moderate
+ZmMQTL_Chr02_0223,Days to flowering trait,Flowering & Maturity,Chr02,223.38,221.88,224.88,3.00,4,20,,High
+ZmMQTL_Chr02_0224,Days to flowering trait,Flowering & Maturity,Chr02,225.90,224.40,227.40,3.00,4,26,,High
+ZmMQTL_Chr02_0225,Days to flowering trait,Flowering & Maturity,Chr02,232.89,231.39,234.39,3.00,3,17,,Moderate
+ZmMQTL_Chr02_0226,Days to flowering trait,Flowering & Maturity,Chr02,238.99,237.49,240.49,3.00,3,14,,Moderate
+ZmMQTL_Chr02_0227,Days to flowering trait,Flowering & Maturity,Chr02,240.41,238.91,241.91,3.00,2,8,,Low
+ZmMQTL_Chr03_0228,Days to flowering trait,Flowering & Maturity,Chr03,4.92,3.42,6.42,3.00,3,3,,Moderate
+ZmMQTL_Chr03_0229,Days to flowering trait,Flowering & Maturity,Chr03,8.54,7.04,10.04,3.00,3,31,,Moderate
+ZmMQTL_Chr03_0230,Days to flowering trait,Flowering & Maturity,Chr03,11.03,9.53,12.53,3.00,3,16,,Moderate
+ZmMQTL_Chr03_0231,Days to flowering trait,Flowering & Maturity,Chr03,16.64,15.14,18.14,3.00,4,7,,High
+ZmMQTL_Chr03_0232,Days to flowering trait,Flowering & Maturity,Chr03,22.04,20.54,23.54,3.00,2,7,,Low
+ZmMQTL_Chr03_0233,Days to flowering trait,Flowering & Maturity,Chr03,26.91,25.41,28.41,3.00,3,18,,Moderate
+ZmMQTL_Chr03_0234,Days to flowering trait,Flowering & Maturity,Chr03,33.21,31.71,34.71,3.00,3,24,,Moderate
+ZmMQTL_Chr03_0235,Days to flowering trait,Flowering & Maturity,Chr03,36.08,34.58,37.58,3.00,2,8,,Low
+ZmMQTL_Chr03_0236,Days to flowering trait,Flowering & Maturity,Chr03,53.84,52.34,55.34,3.00,2,6,,Low
+ZmMQTL_Chr03_0237,Days to flowering trait,Flowering & Maturity,Chr03,65.85,64.35,67.35,3.00,2,2,,Low
+ZmMQTL_Chr03_0238,Days to flowering trait,Flowering & Maturity,Chr03,87.15,85.65,88.65,3.00,2,2,,Low
+ZmMQTL_Chr03_0239,Days to flowering trait,Flowering & Maturity,Chr03,97.97,96.47,99.47,3.00,3,3,,Moderate
+ZmMQTL_Chr03_0240,Days to flowering trait,Flowering & Maturity,Chr03,114.62,113.12,116.12,3.00,2,2,,Low
+ZmMQTL_Chr03_0241,Days to flowering trait,Flowering & Maturity,Chr03,118.59,117.09,120.09,3.00,3,13,,Moderate
+ZmMQTL_Chr03_0242,Days to flowering trait,Flowering & Maturity,Chr03,126.13,124.63,127.63,3.00,2,10,,Low
+ZmMQTL_Chr03_0243,Days to flowering trait,Flowering & Maturity,Chr03,134.00,132.50,135.50,3.00,4,6,,High
+ZmMQTL_Chr03_0244,Days to flowering trait,Flowering & Maturity,Chr03,144.15,142.65,145.65,3.00,3,5,,Moderate
+ZmMQTL_Chr03_0245,Days to flowering trait,Flowering & Maturity,Chr03,148.78,147.28,150.28,3.00,2,4,,Low
+ZmMQTL_Chr03_0246,Days to flowering trait,Flowering & Maturity,Chr03,153.22,151.72,154.72,3.00,4,6,,High
+ZmMQTL_Chr03_0247,Days to flowering trait,Flowering & Maturity,Chr03,157.88,156.38,159.38,3.00,4,12,,High
+ZmMQTL_Chr03_0248,Days to flowering trait,Flowering & Maturity,Chr03,161.36,159.86,162.86,3.00,6,60,,High
+ZmMQTL_Chr03_0249,Days to flowering trait,Flowering & Maturity,Chr03,168.26,166.76,169.76,3.00,3,7,,Moderate
+ZmMQTL_Chr03_0250,Days to flowering trait,Flowering & Maturity,Chr03,172.15,170.65,173.65,3.00,3,3,,Moderate
+ZmMQTL_Chr03_0251,Days to flowering trait,Flowering & Maturity,Chr03,178.14,176.64,179.64,3.00,2,4,,Low
+ZmMQTL_Chr03_0252,Days to flowering trait,Flowering & Maturity,Chr03,187.22,185.72,188.72,3.00,2,3,,Low
+ZmMQTL_Chr03_0253,Days to flowering trait,Flowering & Maturity,Chr03,199.22,197.72,200.72,3.00,4,4,,High
+ZmMQTL_Chr03_0254,Days to flowering trait,Flowering & Maturity,Chr03,202.21,200.71,203.71,3.00,4,43,,High
+ZmMQTL_Chr03_0255,Days to flowering trait,Flowering & Maturity,Chr03,209.26,207.76,210.76,3.00,3,11,,Moderate
+ZmMQTL_Chr03_0256,Days to flowering trait,Flowering & Maturity,Chr03,211.61,210.11,213.11,3.00,3,23,,Moderate
+ZmMQTL_Chr03_0257,Days to flowering trait,Flowering & Maturity,Chr03,217.48,215.98,218.98,3.00,4,60,,High
+ZmMQTL_Chr03_0258,Days to flowering trait,Flowering & Maturity,Chr03,222.54,221.04,224.04,3.00,4,41,sh2,High
+ZmMQTL_Chr03_0259,Days to flowering trait,Flowering & Maturity,Chr03,226.56,225.06,228.06,3.00,4,33,,High
+ZmMQTL_Chr03_0260,Days to flowering trait,Flowering & Maturity,Chr03,234.68,233.18,236.18,3.00,2,2,,Low
+ZmMQTL_Chr04_0261,Days to flowering trait,Flowering & Maturity,Chr04,3.20,1.70,4.70,3.00,3,20,,Moderate
+ZmMQTL_Chr04_0262,Days to flowering trait,Flowering & Maturity,Chr04,6.87,5.37,8.37,3.00,5,9,,High
+ZmMQTL_Chr04_0263,Days to flowering trait,Flowering & Maturity,Chr04,23.48,21.98,24.98,3.00,2,14,,Low
+ZmMQTL_Chr04_0264,Days to flowering trait,Flowering & Maturity,Chr04,25.65,24.15,27.15,3.00,3,5,,Moderate
+ZmMQTL_Chr04_0265,Days to flowering trait,Flowering & Maturity,Chr04,33.44,31.94,34.94,3.00,3,3,,Moderate
+ZmMQTL_Chr04_0266,Days to flowering trait,Flowering & Maturity,Chr04,38.26,36.76,39.76,3.00,4,8,,High
+ZmMQTL_Chr04_0267,Days to flowering trait,Flowering & Maturity,Chr04,41.41,39.91,42.91,3.00,3,6,,Moderate
+ZmMQTL_Chr04_0268,Days to flowering trait,Flowering & Maturity,Chr04,46.35,44.85,47.85,3.00,3,3,,Moderate
+ZmMQTL_Chr04_0269,Days to flowering trait,Flowering & Maturity,Chr04,54.83,53.33,56.33,3.00,2,3,,Low
+ZmMQTL_Chr04_0270,Days to flowering trait,Flowering & Maturity,Chr04,58.50,57.00,60.00,3.00,2,7,fea2,Low
+ZmMQTL_Chr04_0271,Days to flowering trait,Flowering & Maturity,Chr04,63.51,62.01,65.01,3.00,2,2,,Low
+ZmMQTL_Chr04_0272,Days to flowering trait,Flowering & Maturity,Chr04,66.76,65.26,68.26,3.00,3,3,,Moderate
+ZmMQTL_Chr04_0273,Days to flowering trait,Flowering & Maturity,Chr04,70.34,68.84,71.84,3.00,3,3,ub3,Moderate
+ZmMQTL_Chr04_0274,Days to flowering trait,Flowering & Maturity,Chr04,92.27,90.77,93.77,3.00,3,3,,Moderate
+ZmMQTL_Chr04_0275,Days to flowering trait,Flowering & Maturity,Chr04,102.23,100.73,103.73,3.00,2,2,,Low
+ZmMQTL_Chr04_0276,Days to flowering trait,Flowering & Maturity,Chr04,118.60,117.10,120.10,3.00,2,2,,Low
+ZmMQTL_Chr04_0277,Days to flowering trait,Flowering & Maturity,Chr04,135.00,133.50,136.50,3.00,2,2,,Low
+ZmMQTL_Chr04_0278,Days to flowering trait,Flowering & Maturity,Chr04,136.85,135.35,138.35,3.00,3,9,,Moderate
+ZmMQTL_Chr04_0279,Days to flowering trait,Flowering & Maturity,Chr04,147.11,145.61,148.61,3.00,3,3,,Moderate
+ZmMQTL_Chr04_0280,Days to flowering trait,Flowering & Maturity,Chr04,153.59,152.09,155.09,3.00,2,4,,Low
+ZmMQTL_Chr04_0281,Days to flowering trait,Flowering & Maturity,Chr04,156.33,154.83,157.83,3.00,2,5,,Low
+ZmMQTL_Chr04_0282,Days to flowering trait,Flowering & Maturity,Chr04,169.31,167.81,170.81,3.00,3,8,,Moderate
+ZmMQTL_Chr04_0283,Days to flowering trait,Flowering & Maturity,Chr04,177.65,176.15,179.15,3.00,2,5,,Low
+ZmMQTL_Chr04_0284,Days to flowering trait,Flowering & Maturity,Chr04,181.13,179.63,182.63,3.00,4,8,,High
+ZmMQTL_Chr04_0285,Days to flowering trait,Flowering & Maturity,Chr04,188.92,187.42,190.42,3.00,2,2,,Low
+ZmMQTL_Chr04_0286,Days to flowering trait,Flowering & Maturity,Chr04,193.97,192.47,195.47,3.00,3,7,,Moderate
+ZmMQTL_Chr04_0287,Days to flowering trait,Flowering & Maturity,Chr04,198.72,197.22,200.22,3.00,2,4,,Low
+ZmMQTL_Chr04_0288,Days to flowering trait,Flowering & Maturity,Chr04,200.35,198.85,201.85,3.00,2,6,,Low
+ZmMQTL_Chr04_0289,Days to flowering trait,Flowering & Maturity,Chr04,218.31,216.81,219.81,3.00,4,8,,High
+ZmMQTL_Chr04_0290,Days to flowering trait,Flowering & Maturity,Chr04,221.77,220.27,223.27,3.00,2,4,,Low
+ZmMQTL_Chr04_0291,Days to flowering trait,Flowering & Maturity,Chr04,227.70,226.20,229.20,3.00,2,4,,Low
+ZmMQTL_Chr04_0292,Days to flowering trait,Flowering & Maturity,Chr04,234.44,232.94,235.94,3.00,2,6,,Low
+ZmMQTL_Chr04_0293,Days to flowering trait,Flowering & Maturity,Chr04,236.48,234.98,237.98,3.00,4,28,,High
+ZmMQTL_Chr04_0294,Days to flowering trait,Flowering & Maturity,Chr04,244.88,243.38,246.38,3.00,3,9,,Moderate
+ZmMQTL_Chr04_0295,Days to flowering trait,Flowering & Maturity,Chr04,245.17,243.67,246.67,3.00,3,5,,Moderate
+ZmMQTL_Chr05_0296,Days to flowering trait,Flowering & Maturity,Chr05,2.85,1.35,4.35,3.00,3,37,,Moderate
+ZmMQTL_Chr05_0297,Days to flowering trait,Flowering & Maturity,Chr05,7.58,6.08,9.08,3.00,2,2,,Low
+ZmMQTL_Chr05_0298,Days to flowering trait,Flowering & Maturity,Chr05,15.63,14.13,17.13,3.00,2,2,D9,Low
+ZmMQTL_Chr05_0299,Days to flowering trait,Flowering & Maturity,Chr05,23.46,21.96,24.96,3.00,4,19,,High
+ZmMQTL_Chr05_0300,Days to flowering trait,Flowering & Maturity,Chr05,27.91,26.41,29.41,3.00,2,14,,Low
+ZmMQTL_Chr05_0301,Days to flowering trait,Flowering & Maturity,Chr05,32.30,30.80,33.80,3.00,5,16,,High
+ZmMQTL_Chr05_0302,Days to flowering trait,Flowering & Maturity,Chr05,58.67,57.17,60.17,3.00,3,9,,Moderate
+ZmMQTL_Chr05_0303,Days to flowering trait,Flowering & Maturity,Chr05,67.96,66.46,69.46,3.00,2,2,,Low
+ZmMQTL_Chr05_0304,Days to flowering trait,Flowering & Maturity,Chr05,72.87,71.37,74.37,3.00,3,20,,Moderate
+ZmMQTL_Chr05_0305,Days to flowering trait,Flowering & Maturity,Chr05,77.00,75.50,78.50,3.00,2,12,,Low
+ZmMQTL_Chr05_0306,Days to flowering trait,Flowering & Maturity,Chr05,80.69,79.19,82.19,3.00,4,4,,High
+ZmMQTL_Chr05_0307,Days to flowering trait,Flowering & Maturity,Chr05,88.85,87.35,90.35,3.00,4,6,,High
+ZmMQTL_Chr05_0308,Days to flowering trait,Flowering & Maturity,Chr05,117.73,116.23,119.23,3.00,2,2,,Low
+ZmMQTL_Chr05_0309,Days to flowering trait,Flowering & Maturity,Chr05,123.87,122.37,125.37,3.00,2,2,,Low
+ZmMQTL_Chr05_0310,Days to flowering trait,Flowering & Maturity,Chr05,133.01,131.51,134.51,3.00,2,20,,Low
+ZmMQTL_Chr05_0311,Days to flowering trait,Flowering & Maturity,Chr05,144.13,142.63,145.63,3.00,2,2,,Low
+ZmMQTL_Chr05_0312,Days to flowering trait,Flowering & Maturity,Chr05,153.01,151.51,154.51,3.00,4,6,,High
+ZmMQTL_Chr05_0313,Days to flowering trait,Flowering & Maturity,Chr05,158.55,157.05,160.05,3.00,3,11,,Moderate
+ZmMQTL_Chr05_0314,Days to flowering trait,Flowering & Maturity,Chr05,163.82,162.32,165.32,3.00,2,2,,Low
+ZmMQTL_Chr05_0315,Days to flowering trait,Flowering & Maturity,Chr05,168.85,167.35,170.35,3.00,2,4,,Low
+ZmMQTL_Chr05_0316,Days to flowering trait,Flowering & Maturity,Chr05,171.43,169.93,172.93,3.00,2,18,,Low
+ZmMQTL_Chr05_0317,Days to flowering trait,Flowering & Maturity,Chr05,175.98,174.48,177.48,3.00,3,3,,Moderate
+ZmMQTL_Chr05_0318,Days to flowering trait,Flowering & Maturity,Chr05,193.35,191.85,194.85,3.00,4,4,,High
+ZmMQTL_Chr05_0319,Days to flowering trait,Flowering & Maturity,Chr05,196.67,195.17,198.17,3.00,3,3,,Moderate
+ZmMQTL_Chr05_0320,Days to flowering trait,Flowering & Maturity,Chr05,202.85,201.35,204.35,3.00,3,7,,Moderate
+ZmMQTL_Chr05_0321,Days to flowering trait,Flowering & Maturity,Chr05,207.82,206.32,209.32,3.00,2,20,,Low
+ZmMQTL_Chr05_0322,Days to flowering trait,Flowering & Maturity,Chr05,214.14,212.64,215.64,3.00,3,8,,Moderate
+ZmMQTL_Chr05_0323,Days to flowering trait,Flowering & Maturity,Chr05,218.80,217.30,220.30,3.00,3,16,,Moderate
+ZmMQTL_Chr05_0324,Days to flowering trait,Flowering & Maturity,Chr05,221.34,219.84,222.84,3.00,4,29,,High
+ZmMQTL_Chr06_0325,Days to flowering trait,Flowering & Maturity,Chr06,2.86,1.36,4.36,3.00,3,4,,Moderate
+ZmMQTL_Chr06_0326,Days to flowering trait,Flowering & Maturity,Chr06,8.20,6.70,9.70,3.00,2,3,,Low
+ZmMQTL_Chr06_0327,Days to flowering trait,Flowering & Maturity,Chr06,19.60,18.10,21.10,3.00,2,2,,Low
+ZmMQTL_Chr06_0328,Days to flowering trait,Flowering & Maturity,Chr06,22.49,20.99,23.99,3.00,2,2,,Low
+ZmMQTL_Chr06_0329,Days to flowering trait,Flowering & Maturity,Chr06,25.96,24.46,27.46,3.00,2,2,,Low
+ZmMQTL_Chr06_0330,Days to flowering trait,Flowering & Maturity,Chr06,39.56,38.06,41.06,3.00,2,4,,Low
+ZmMQTL_Chr06_0331,Days to flowering trait,Flowering & Maturity,Chr06,41.30,39.80,42.80,3.00,3,7,,Moderate
+ZmMQTL_Chr06_0332,Days to flowering trait,Flowering & Maturity,Chr06,45.39,43.89,46.89,3.00,2,2,,Low
+ZmMQTL_Chr06_0333,Days to flowering trait,Flowering & Maturity,Chr06,51.15,49.65,52.65,3.00,2,2,,Low
+ZmMQTL_Chr06_0334,Days to flowering trait,Flowering & Maturity,Chr06,60.21,58.71,61.71,3.00,2,4,,Low
+ZmMQTL_Chr06_0335,Days to flowering trait,Flowering & Maturity,Chr06,66.46,64.96,67.96,3.00,2,2,y1,Low
+ZmMQTL_Chr06_0336,Days to flowering trait,Flowering & Maturity,Chr06,72.89,71.39,74.39,3.00,2,6,,Low
+ZmMQTL_Chr06_0337,Days to flowering trait,Flowering & Maturity,Chr06,78.58,77.08,80.08,3.00,2,2,,Low
+ZmMQTL_Chr06_0338,Days to flowering trait,Flowering & Maturity,Chr06,83.57,82.07,85.07,3.00,4,8,,High
+ZmMQTL_Chr06_0339,Days to flowering trait,Flowering & Maturity,Chr06,88.48,86.98,89.98,3.00,2,10,,Low
+ZmMQTL_Chr06_0340,Days to flowering trait,Flowering & Maturity,Chr06,92.21,90.71,93.71,3.00,2,4,,Low
+ZmMQTL_Chr06_0341,Days to flowering trait,Flowering & Maturity,Chr06,99.27,97.77,100.77,3.00,2,4,,Low
+ZmMQTL_Chr06_0342,Days to flowering trait,Flowering & Maturity,Chr06,101.52,100.02,103.02,3.00,2,2,,Low
+ZmMQTL_Chr06_0343,Days to flowering trait,Flowering & Maturity,Chr06,109.55,108.05,111.05,3.00,3,3,,Moderate
+ZmMQTL_Chr06_0344,Days to flowering trait,Flowering & Maturity,Chr06,111.78,110.28,113.28,3.00,2,2,,Low
+ZmMQTL_Chr06_0345,Days to flowering trait,Flowering & Maturity,Chr06,121.60,120.10,123.10,3.00,3,9,,Moderate
+ZmMQTL_Chr06_0346,Days to flowering trait,Flowering & Maturity,Chr06,128.19,126.69,129.69,3.00,3,7,,Moderate
+ZmMQTL_Chr06_0347,Days to flowering trait,Flowering & Maturity,Chr06,137.89,136.39,139.39,3.00,5,14,,High
+ZmMQTL_Chr06_0348,Days to flowering trait,Flowering & Maturity,Chr06,141.68,140.18,143.18,3.00,3,11,,Moderate
+ZmMQTL_Chr06_0349,Days to flowering trait,Flowering & Maturity,Chr06,153.21,151.71,154.71,3.00,5,11,,High
+ZmMQTL_Chr06_0350,Days to flowering trait,Flowering & Maturity,Chr06,157.68,156.18,159.18,3.00,3,30,,Moderate
+ZmMQTL_Chr06_0351,Days to flowering trait,Flowering & Maturity,Chr06,163.23,161.73,164.73,3.00,4,15,,High
+ZmMQTL_Chr06_0352,Days to flowering trait,Flowering & Maturity,Chr06,168.95,167.45,170.45,3.00,3,33,,Moderate
+ZmMQTL_Chr06_0353,Days to flowering trait,Flowering & Maturity,Chr06,171.38,169.88,172.88,3.00,3,33,,Moderate
+ZmMQTL_Chr07_0354,Days to flowering trait,Flowering & Maturity,Chr07,3.61,2.11,5.11,3.00,2,17,,Low
+ZmMQTL_Chr07_0355,Days to flowering trait,Flowering & Maturity,Chr07,6.25,4.75,7.75,3.00,4,35,,High
+ZmMQTL_Chr07_0356,Days to flowering trait,Flowering & Maturity,Chr07,15.92,14.42,17.42,3.00,4,5,,High
+ZmMQTL_Chr07_0357,Days to flowering trait,Flowering & Maturity,Chr07,22.13,20.63,23.63,3.00,2,3,,Low
+ZmMQTL_Chr07_0358,Days to flowering trait,Flowering & Maturity,Chr07,27.66,26.16,29.16,3.00,2,3,,Low
+ZmMQTL_Chr07_0359,Days to flowering trait,Flowering & Maturity,Chr07,33.18,31.68,34.68,3.00,3,3,,Moderate
+ZmMQTL_Chr07_0360,Days to flowering trait,Flowering & Maturity,Chr07,37.92,36.42,39.42,3.00,2,5,,Low
+ZmMQTL_Chr07_0361,Days to flowering trait,Flowering & Maturity,Chr07,43.00,41.50,44.50,3.00,2,6,,Low
+ZmMQTL_Chr07_0362,Days to flowering trait,Flowering & Maturity,Chr07,49.56,48.06,51.06,3.00,3,4,,Moderate
+ZmMQTL_Chr07_0363,Days to flowering trait,Flowering & Maturity,Chr07,54.13,52.63,55.63,3.00,2,2,,Low
+ZmMQTL_Chr07_0364,Days to flowering trait,Flowering & Maturity,Chr07,88.39,86.89,89.89,3.00,3,8,,Moderate
+ZmMQTL_Chr07_0365,Days to flowering trait,Flowering & Maturity,Chr07,103.15,101.65,104.65,3.00,2,2,,Low
+ZmMQTL_Chr07_0366,Days to flowering trait,Flowering & Maturity,Chr07,107.22,105.72,108.72,3.00,3,11,,Moderate
+ZmMQTL_Chr07_0367,Days to flowering trait,Flowering & Maturity,Chr07,111.79,110.29,113.29,3.00,3,3,,Moderate
+ZmMQTL_Chr07_0368,Days to flowering trait,Flowering & Maturity,Chr07,118.85,117.35,120.35,3.00,4,8,,High
+ZmMQTL_Chr07_0369,Days to flowering trait,Flowering & Maturity,Chr07,121.90,120.40,123.40,3.00,3,8,,Moderate
+ZmMQTL_Chr07_0370,Days to flowering trait,Flowering & Maturity,Chr07,128.22,126.72,129.72,3.00,4,12,,High
+ZmMQTL_Chr07_0371,Days to flowering trait,Flowering & Maturity,Chr07,134.15,132.65,135.65,3.00,2,7,,Low
+ZmMQTL_Chr07_0372,Days to flowering trait,Flowering & Maturity,Chr07,137.61,136.11,139.11,3.00,4,24,,High
+ZmMQTL_Chr07_0373,Days to flowering trait,Flowering & Maturity,Chr07,142.53,141.03,144.03,3.00,3,9,,Moderate
+ZmMQTL_Chr07_0374,Days to flowering trait,Flowering & Maturity,Chr07,147.25,145.75,148.75,3.00,3,12,,Moderate
+ZmMQTL_Chr07_0375,Days to flowering trait,Flowering & Maturity,Chr07,150.99,149.49,152.49,3.00,4,7,,High
+ZmMQTL_Chr07_0376,Days to flowering trait,Flowering & Maturity,Chr07,156.58,155.08,158.08,3.00,4,24,,High
+ZmMQTL_Chr07_0377,Days to flowering trait,Flowering & Maturity,Chr07,161.42,159.92,162.92,3.00,3,13,,Moderate
+ZmMQTL_Chr07_0378,Days to flowering trait,Flowering & Maturity,Chr07,171.49,169.99,172.99,3.00,2,3,,Low
+ZmMQTL_Chr07_0379,Days to flowering trait,Flowering & Maturity,Chr07,178.74,177.24,180.24,3.00,5,30,,High
+ZmMQTL_Chr07_0380,Days to flowering trait,Flowering & Maturity,Chr07,180.35,178.85,181.85,3.00,4,20,,High
+ZmMQTL_Chr08_0381,Days to flowering trait,Flowering & Maturity,Chr08,2.21,0.71,3.71,3.00,2,2,,Low
+ZmMQTL_Chr08_0382,Days to flowering trait,Flowering & Maturity,Chr08,6.62,5.12,8.12,3.00,4,23,,High
+ZmMQTL_Chr08_0383,Days to flowering trait,Flowering & Maturity,Chr08,11.93,10.43,13.43,3.00,3,8,,Moderate
+ZmMQTL_Chr08_0384,Days to flowering trait,Flowering & Maturity,Chr08,22.13,20.63,23.63,3.00,2,7,,Low
+ZmMQTL_Chr08_0385,Days to flowering trait,Flowering & Maturity,Chr08,27.46,25.96,28.96,3.00,3,6,,Moderate
+ZmMQTL_Chr08_0386,Days to flowering trait,Flowering & Maturity,Chr08,34.30,32.80,35.80,3.00,2,12,,Low
+ZmMQTL_Chr08_0387,Days to flowering trait,Flowering & Maturity,Chr08,35.48,33.98,36.98,3.00,2,6,,Low
+ZmMQTL_Chr08_0388,Days to flowering trait,Flowering & Maturity,Chr08,42.20,40.70,43.70,3.00,2,2,,Low
+ZmMQTL_Chr08_0389,Days to flowering trait,Flowering & Maturity,Chr08,56.67,55.17,58.17,3.00,2,2,,Low
+ZmMQTL_Chr08_0390,Days to flowering trait,Flowering & Maturity,Chr08,63.10,61.60,64.60,3.00,2,4,,Low
+ZmMQTL_Chr08_0391,Days to flowering trait,Flowering & Maturity,Chr08,67.71,66.21,69.21,3.00,4,10,,High
+ZmMQTL_Chr08_0392,Days to flowering trait,Flowering & Maturity,Chr08,73.14,71.64,74.64,3.00,3,6,,Moderate
+ZmMQTL_Chr08_0393,Days to flowering trait,Flowering & Maturity,Chr08,76.40,74.90,77.90,3.00,2,2,,Low
+ZmMQTL_Chr08_0394,Days to flowering trait,Flowering & Maturity,Chr08,88.82,87.32,90.32,3.00,2,2,,Low
+ZmMQTL_Chr08_0395,Days to flowering trait,Flowering & Maturity,Chr08,92.27,90.77,93.77,3.00,3,4,,Moderate
+ZmMQTL_Chr08_0396,Days to flowering trait,Flowering & Maturity,Chr08,98.55,97.05,100.05,3.00,3,11,,Moderate
+ZmMQTL_Chr08_0397,Days to flowering trait,Flowering & Maturity,Chr08,103.46,101.96,104.96,3.00,3,7,,Moderate
+ZmMQTL_Chr08_0398,Days to flowering trait,Flowering & Maturity,Chr08,109.67,108.17,111.17,3.00,3,5,,Moderate
+ZmMQTL_Chr08_0399,Days to flowering trait,Flowering & Maturity,Chr08,112.36,110.86,113.86,3.00,3,9,,Moderate
+ZmMQTL_Chr08_0400,Days to flowering trait,Flowering & Maturity,Chr08,117.47,115.97,118.97,3.00,2,4,,Low
+ZmMQTL_Chr08_0401,Days to flowering trait,Flowering & Maturity,Chr08,124.48,122.98,125.98,3.00,3,37,,Moderate
+ZmMQTL_Chr08_0402,Days to flowering trait,Flowering & Maturity,Chr08,126.89,125.39,128.39,3.00,7,46,ZCN8,High
+ZmMQTL_Chr08_0403,Days to flowering trait,Flowering & Maturity,Chr08,133.20,131.70,134.70,3.00,7,30,,High
+ZmMQTL_Chr08_0404,Days to flowering trait,Flowering & Maturity,Chr08,136.65,135.15,138.15,3.00,7,39,ZmRap2.7,High
+ZmMQTL_Chr08_0405,Days to flowering trait,Flowering & Maturity,Chr08,142.82,141.32,144.32,3.00,6,20,,High
+ZmMQTL_Chr08_0406,Days to flowering trait,Flowering & Maturity,Chr08,145.14,143.64,146.64,3.00,3,11,,Moderate
+ZmMQTL_Chr08_0407,Days to flowering trait,Flowering & Maturity,Chr08,153.76,152.26,155.26,3.00,5,8,,High
+ZmMQTL_Chr08_0408,Days to flowering trait,Flowering & Maturity,Chr08,157.40,155.90,158.90,3.00,3,8,,Moderate
+ZmMQTL_Chr08_0409,Days to flowering trait,Flowering & Maturity,Chr08,163.12,161.62,164.62,3.00,4,20,,High
+ZmMQTL_Chr08_0410,Days to flowering trait,Flowering & Maturity,Chr08,167.68,166.18,169.18,3.00,4,36,,High
+ZmMQTL_Chr08_0411,Days to flowering trait,Flowering & Maturity,Chr08,171.50,170.00,173.00,3.00,4,14,,High
+ZmMQTL_Chr08_0412,Days to flowering trait,Flowering & Maturity,Chr08,177.13,175.63,178.63,3.00,4,5,,High
+ZmMQTL_Chr09_0413,Days to flowering trait,Flowering & Maturity,Chr09,7.25,5.75,8.75,3.00,3,9,,Moderate
+ZmMQTL_Chr09_0414,Days to flowering trait,Flowering & Maturity,Chr09,10.68,9.18,12.18,3.00,3,3,,Moderate
+ZmMQTL_Chr09_0415,Days to flowering trait,Flowering & Maturity,Chr09,18.17,16.67,19.67,3.00,3,5,,Moderate
+ZmMQTL_Chr09_0416,Days to flowering trait,Flowering & Maturity,Chr09,21.98,20.48,23.48,3.00,3,23,ZmCCT9,Moderate
+ZmMQTL_Chr09_0417,Days to flowering trait,Flowering & Maturity,Chr09,26.83,25.33,28.33,3.00,2,5,,Low
+ZmMQTL_Chr09_0418,Days to flowering trait,Flowering & Maturity,Chr09,33.05,31.55,34.55,3.00,3,5,,Moderate
+ZmMQTL_Chr09_0419,Days to flowering trait,Flowering & Maturity,Chr09,35.52,34.02,37.02,3.00,3,16,,Moderate
+ZmMQTL_Chr09_0420,Days to flowering trait,Flowering & Maturity,Chr09,43.17,41.67,44.67,3.00,4,4,,High
+ZmMQTL_Chr09_0421,Days to flowering trait,Flowering & Maturity,Chr09,49.10,47.60,50.60,3.00,4,13,,High
+ZmMQTL_Chr09_0422,Days to flowering trait,Flowering & Maturity,Chr09,52.42,50.92,53.92,3.00,4,5,,High
+ZmMQTL_Chr09_0423,Days to flowering trait,Flowering & Maturity,Chr09,72.61,71.11,74.11,3.00,3,7,,Moderate
+ZmMQTL_Chr09_0424,Days to flowering trait,Flowering & Maturity,Chr09,81.19,79.69,82.69,3.00,2,2,,Low
+ZmMQTL_Chr09_0425,Days to flowering trait,Flowering & Maturity,Chr09,86.75,85.25,88.25,3.00,3,19,,Moderate
+ZmMQTL_Chr09_0426,Days to flowering trait,Flowering & Maturity,Chr09,92.29,90.79,93.79,3.00,2,2,,Low
+ZmMQTL_Chr09_0427,Days to flowering trait,Flowering & Maturity,Chr09,98.65,97.15,100.15,3.00,3,8,,Moderate
+ZmMQTL_Chr09_0428,Days to flowering trait,Flowering & Maturity,Chr09,101.35,99.85,102.85,3.00,2,4,,Low
+ZmMQTL_Chr09_0429,Days to flowering trait,Flowering & Maturity,Chr09,117.54,116.04,119.04,3.00,3,13,,Moderate
+ZmMQTL_Chr09_0430,Days to flowering trait,Flowering & Maturity,Chr09,123.17,121.67,124.67,3.00,4,6,,High
+ZmMQTL_Chr09_0431,Days to flowering trait,Flowering & Maturity,Chr09,125.44,123.94,126.94,3.00,3,14,,Moderate
+ZmMQTL_Chr09_0432,Days to flowering trait,Flowering & Maturity,Chr09,131.90,130.40,133.40,3.00,5,28,,High
+ZmMQTL_Chr09_0433,Days to flowering trait,Flowering & Maturity,Chr09,137.66,136.16,139.16,3.00,4,21,,High
+ZmMQTL_Chr09_0434,Days to flowering trait,Flowering & Maturity,Chr09,143.09,141.59,144.59,3.00,6,9,,High
+ZmMQTL_Chr09_0435,Days to flowering trait,Flowering & Maturity,Chr09,147.94,146.44,149.44,3.00,4,18,,High
+ZmMQTL_Chr09_0436,Days to flowering trait,Flowering & Maturity,Chr09,151.29,149.79,152.79,3.00,6,33,,High
+ZmMQTL_Chr09_0437,Days to flowering trait,Flowering & Maturity,Chr09,156.91,155.41,158.41,3.00,4,10,,High
+ZmMQTL_Chr10_0438,Days to flowering trait,Flowering & Maturity,Chr10,2.51,1.01,4.01,3.00,2,2,ZmNAC111,Low
+ZmMQTL_Chr10_0439,Days to flowering trait,Flowering & Maturity,Chr10,9.16,7.66,10.66,3.00,4,11,,High
+ZmMQTL_Chr10_0440,Days to flowering trait,Flowering & Maturity,Chr10,12.65,11.15,14.15,3.00,3,16,,Moderate
+ZmMQTL_Chr10_0441,Days to flowering trait,Flowering & Maturity,Chr10,22.94,21.44,24.44,3.00,2,4,,Low
+ZmMQTL_Chr10_0442,Days to flowering trait,Flowering & Maturity,Chr10,29.15,27.65,30.65,3.00,2,3,,Low
+ZmMQTL_Chr10_0443,Days to flowering trait,Flowering & Maturity,Chr10,33.98,32.48,35.48,3.00,3,5,,Moderate
+ZmMQTL_Chr10_0444,Days to flowering trait,Flowering & Maturity,Chr10,52.31,50.81,53.81,3.00,2,2,,Low
+ZmMQTL_Chr10_0445,Days to flowering trait,Flowering & Maturity,Chr10,59.75,58.25,61.25,3.00,2,2,,Low
+ZmMQTL_Chr10_0446,Days to flowering trait,Flowering & Maturity,Chr10,61.63,60.13,63.13,3.00,3,21,,Moderate
+ZmMQTL_Chr10_0447,Days to flowering trait,Flowering & Maturity,Chr10,65.68,64.18,67.18,3.00,3,6,,Moderate
+ZmMQTL_Chr10_0448,Days to flowering trait,Flowering & Maturity,Chr10,76.04,74.54,77.54,3.00,2,12,,Low
+ZmMQTL_Chr10_0449,Days to flowering trait,Flowering & Maturity,Chr10,82.10,80.60,83.60,3.00,2,10,,Low
+ZmMQTL_Chr10_0450,Days to flowering trait,Flowering & Maturity,Chr10,88.75,87.25,90.25,3.00,5,15,,High
+ZmMQTL_Chr10_0451,Days to flowering trait,Flowering & Maturity,Chr10,94.12,92.62,95.62,3.00,4,32,,High
+ZmMQTL_Chr10_0452,Days to flowering trait,Flowering & Maturity,Chr10,98.77,97.27,100.27,3.00,3,13,,Moderate
+ZmMQTL_Chr10_0453,Days to flowering trait,Flowering & Maturity,Chr10,101.12,99.62,102.62,3.00,3,10,,Moderate
+ZmMQTL_Chr10_0454,Days to flowering trait,Flowering & Maturity,Chr10,113.87,112.37,115.37,3.00,3,6,,Moderate
+ZmMQTL_Chr10_0455,Days to flowering trait,Flowering & Maturity,Chr10,118.82,117.32,120.32,3.00,2,3,,Low
+ZmMQTL_Chr10_0456,Days to flowering trait,Flowering & Maturity,Chr10,122.51,121.01,124.01,3.00,3,5,,Moderate
+ZmMQTL_Chr10_0457,Days to flowering trait,Flowering & Maturity,Chr10,127.79,126.29,129.29,3.00,2,2,,Low
+ZmMQTL_Chr10_0458,Days to flowering trait,Flowering & Maturity,Chr10,133.14,131.64,134.64,3.00,2,8,,Low
+ZmMQTL_Chr10_0459,Days to flowering trait,Flowering & Maturity,Chr10,137.91,136.41,139.41,3.00,3,12,,Moderate
+ZmMQTL_Chr10_0460,Days to flowering trait,Flowering & Maturity,Chr10,143.64,142.14,145.14,3.00,5,7,,High
+ZmMQTL_Chr10_0461,Days to flowering trait,Flowering & Maturity,Chr10,146.66,145.16,148.16,3.00,5,35,,High
+ZmMQTL_Chr02_0462,Days to germinate,Flowering & Maturity,Chr02,33.54,32.04,35.04,3.00,2,2,,Low
+ZmMQTL_Chr02_0463,Days to germinate,Flowering & Maturity,Chr02,207.89,206.39,209.39,3.00,2,2,,Low
+ZmMQTL_Chr02_0464,Days to germinate,Flowering & Maturity,Chr02,226.37,224.87,227.87,3.00,2,2,,Low
+ZmMQTL_Chr06_0465,Days to germinate,Flowering & Maturity,Chr06,167.12,165.62,168.62,3.00,2,2,,Low
+ZmMQTL_Chr10_0466,Days to germinate,Flowering & Maturity,Chr10,142.73,141.23,144.23,3.00,2,2,crtRB1,Low
+ZmMQTL_Chr10_0467,Days to germinate,Flowering & Maturity,Chr10,148.52,147.02,150.02,3.00,3,3,,Moderate
+ZmMQTL_Chr01_0468,Days to silk,Flowering & Maturity,Chr01,12.68,11.18,14.18,3.00,2,3,,Low
+ZmMQTL_Chr01_0469,Days to silk,Flowering & Maturity,Chr01,16.84,15.34,18.34,3.00,3,5,,Moderate
+ZmMQTL_Chr01_0470,Days to silk,Flowering & Maturity,Chr01,22.87,21.37,24.37,3.00,2,8,,Low
+ZmMQTL_Chr01_0471,Days to silk,Flowering & Maturity,Chr01,37.74,36.24,39.24,3.00,2,2,,Low
+ZmMQTL_Chr01_0472,Days to silk,Flowering & Maturity,Chr01,45.59,44.09,47.09,3.00,2,6,,Low
+ZmMQTL_Chr01_0473,Days to silk,Flowering & Maturity,Chr01,66.49,64.99,67.99,3.00,2,4,,Low
+ZmMQTL_Chr01_0474,Days to silk,Flowering & Maturity,Chr01,86.41,84.91,87.91,3.00,3,8,,Moderate
+ZmMQTL_Chr01_0475,Days to silk,Flowering & Maturity,Chr01,90.45,88.95,91.95,3.00,2,3,,Low
+ZmMQTL_Chr01_0476,Days to silk,Flowering & Maturity,Chr01,105.55,104.05,107.05,3.00,2,4,,Low
+ZmMQTL_Chr01_0477,Days to silk,Flowering & Maturity,Chr01,190.73,189.23,192.23,3.00,2,2,,Low
+ZmMQTL_Chr01_0478,Days to silk,Flowering & Maturity,Chr01,203.69,202.19,205.19,3.00,2,2,,Low
+ZmMQTL_Chr01_0479,Days to silk,Flowering & Maturity,Chr01,206.06,204.56,207.56,3.00,3,3,,Moderate
+ZmMQTL_Chr01_0480,Days to silk,Flowering & Maturity,Chr01,233.43,231.93,234.93,3.00,2,4,,Low
+ZmMQTL_Chr01_0481,Days to silk,Flowering & Maturity,Chr01,239.02,237.52,240.52,3.00,3,5,,Moderate
+ZmMQTL_Chr01_0482,Days to silk,Flowering & Maturity,Chr01,244.49,242.99,245.99,3.00,2,3,,Low
+ZmMQTL_Chr01_0483,Days to silk,Flowering & Maturity,Chr01,252.17,250.67,253.67,3.00,3,4,,Moderate
+ZmMQTL_Chr01_0484,Days to silk,Flowering & Maturity,Chr01,277.06,275.56,278.56,3.00,2,3,,Low
+ZmMQTL_Chr01_0485,Days to silk,Flowering & Maturity,Chr01,298.26,296.76,299.76,3.00,2,2,,Low
+ZmMQTL_Chr01_0486,Days to silk,Flowering & Maturity,Chr01,303.13,301.63,304.63,3.00,2,2,,Low
+ZmMQTL_Chr02_0487,Days to silk,Flowering & Maturity,Chr02,13.18,11.68,14.68,3.00,2,5,lg1,Low
+ZmMQTL_Chr02_0488,Days to silk,Flowering & Maturity,Chr02,16.63,15.13,18.13,3.00,2,6,,Low
+ZmMQTL_Chr02_0489,Days to silk,Flowering & Maturity,Chr02,25.27,23.77,26.77,3.00,2,3,,Low
+ZmMQTL_Chr02_0490,Days to silk,Flowering & Maturity,Chr02,31.71,30.21,33.21,3.00,2,6,,Low
+ZmMQTL_Chr02_0491,Days to silk,Flowering & Maturity,Chr02,62.63,61.13,64.13,3.00,2,4,,Low
+ZmMQTL_Chr02_0492,Days to silk,Flowering & Maturity,Chr02,132.93,131.43,134.43,3.00,2,3,,Low
+ZmMQTL_Chr02_0493,Days to silk,Flowering & Maturity,Chr02,223.01,221.51,224.51,3.00,2,10,,Low
+ZmMQTL_Chr02_0494,Days to silk,Flowering & Maturity,Chr02,240.92,239.42,242.42,3.00,2,2,,Low
+ZmMQTL_Chr03_0495,Days to silk,Flowering & Maturity,Chr03,8.44,6.94,9.94,3.00,2,10,,Low
+ZmMQTL_Chr03_0496,Days to silk,Flowering & Maturity,Chr03,17.11,15.61,18.61,3.00,2,2,,Low
+ZmMQTL_Chr03_0497,Days to silk,Flowering & Maturity,Chr03,33.17,31.67,34.67,3.00,2,2,,Low
+ZmMQTL_Chr03_0498,Days to silk,Flowering & Maturity,Chr03,69.02,67.52,70.52,3.00,2,3,,Low
+ZmMQTL_Chr03_0499,Days to silk,Flowering & Maturity,Chr03,122.63,121.13,124.13,3.00,2,2,,Low
+ZmMQTL_Chr03_0500,Days to silk,Flowering & Maturity,Chr03,144.33,142.83,145.83,3.00,2,2,,Low
+ZmMQTL_Chr03_0501,Days to silk,Flowering & Maturity,Chr03,161.17,159.67,162.67,3.00,3,11,,Moderate
+ZmMQTL_Chr03_0502,Days to silk,Flowering & Maturity,Chr03,202.54,201.04,204.04,3.00,3,10,,Moderate
+ZmMQTL_Chr03_0503,Days to silk,Flowering & Maturity,Chr03,218.74,217.24,220.24,3.00,2,10,,Low
+ZmMQTL_Chr03_0504,Days to silk,Flowering & Maturity,Chr03,221.45,219.95,222.95,3.00,3,7,,Moderate
+ZmMQTL_Chr04_0505,Days to silk,Flowering & Maturity,Chr04,3.84,2.34,5.34,3.00,2,5,,Low
+ZmMQTL_Chr04_0506,Days to silk,Flowering & Maturity,Chr04,6.23,4.73,7.73,3.00,3,3,,Moderate
+ZmMQTL_Chr04_0507,Days to silk,Flowering & Maturity,Chr04,21.44,19.94,22.94,3.00,2,3,,Low
+ZmMQTL_Chr04_0508,Days to silk,Flowering & Maturity,Chr04,38.60,37.10,40.10,3.00,3,4,,Moderate
+ZmMQTL_Chr04_0509,Days to silk,Flowering & Maturity,Chr04,140.43,138.93,141.93,3.00,2,2,,Low
+ZmMQTL_Chr04_0510,Days to silk,Flowering & Maturity,Chr04,148.42,146.92,149.92,3.00,2,6,,Low
+ZmMQTL_Chr04_0511,Days to silk,Flowering & Maturity,Chr04,158.13,156.63,159.63,3.00,2,2,,Low
+ZmMQTL_Chr04_0512,Days to silk,Flowering & Maturity,Chr04,162.80,161.30,164.30,3.00,2,2,,Low
+ZmMQTL_Chr04_0513,Days to silk,Flowering & Maturity,Chr04,176.86,175.36,178.36,3.00,2,3,,Low
+ZmMQTL_Chr04_0514,Days to silk,Flowering & Maturity,Chr04,212.35,210.85,213.85,3.00,2,2,,Low
+ZmMQTL_Chr04_0515,Days to silk,Flowering & Maturity,Chr04,220.25,218.75,221.75,3.00,2,5,,Low
+ZmMQTL_Chr04_0516,Days to silk,Flowering & Maturity,Chr04,235.23,233.73,236.73,3.00,3,3,,Moderate
+ZmMQTL_Chr05_0517,Days to silk,Flowering & Maturity,Chr05,2.61,1.11,4.11,3.00,2,11,,Low
+ZmMQTL_Chr05_0518,Days to silk,Flowering & Maturity,Chr05,8.40,6.90,9.90,3.00,2,2,,Low
+ZmMQTL_Chr05_0519,Days to silk,Flowering & Maturity,Chr05,52.38,50.88,53.88,3.00,2,2,,Low
+ZmMQTL_Chr05_0520,Days to silk,Flowering & Maturity,Chr05,159.08,157.58,160.58,3.00,2,2,,Low
+ZmMQTL_Chr05_0521,Days to silk,Flowering & Maturity,Chr05,167.25,165.75,168.75,3.00,3,3,,Moderate
+ZmMQTL_Chr05_0522,Days to silk,Flowering & Maturity,Chr05,189.21,187.71,190.71,3.00,2,2,,Low
+ZmMQTL_Chr05_0523,Days to silk,Flowering & Maturity,Chr05,198.80,197.30,200.30,3.00,3,6,,Moderate
+ZmMQTL_Chr05_0524,Days to silk,Flowering & Maturity,Chr05,202.61,201.11,204.11,3.00,2,4,,Low
+ZmMQTL_Chr05_0525,Days to silk,Flowering & Maturity,Chr05,220.30,218.80,221.80,3.00,2,5,,Low
+ZmMQTL_Chr06_0526,Days to silk,Flowering & Maturity,Chr06,7.35,5.85,8.85,3.00,2,2,,Low
+ZmMQTL_Chr06_0527,Days to silk,Flowering & Maturity,Chr06,21.02,19.52,22.52,3.00,2,2,,Low
+ZmMQTL_Chr06_0528,Days to silk,Flowering & Maturity,Chr06,37.86,36.36,39.36,3.00,3,7,,Moderate
+ZmMQTL_Chr06_0529,Days to silk,Flowering & Maturity,Chr06,100.99,99.49,102.49,3.00,2,2,,Low
+ZmMQTL_Chr06_0530,Days to silk,Flowering & Maturity,Chr06,107.68,106.18,109.18,3.00,3,4,,Moderate
+ZmMQTL_Chr06_0531,Days to silk,Flowering & Maturity,Chr06,113.00,111.50,114.50,3.00,3,3,,Moderate
+ZmMQTL_Chr06_0532,Days to silk,Flowering & Maturity,Chr06,157.90,156.40,159.40,3.00,3,8,,Moderate
+ZmMQTL_Chr06_0533,Days to silk,Flowering & Maturity,Chr06,163.01,161.51,164.51,3.00,2,8,,Low
+ZmMQTL_Chr06_0534,Days to silk,Flowering & Maturity,Chr06,169.14,167.64,170.64,3.00,2,9,,Low
+ZmMQTL_Chr07_0535,Days to silk,Flowering & Maturity,Chr07,18.34,16.84,19.84,3.00,2,7,,Low
+ZmMQTL_Chr07_0536,Days to silk,Flowering & Maturity,Chr07,20.60,19.10,22.10,3.00,2,2,,Low
+ZmMQTL_Chr07_0537,Days to silk,Flowering & Maturity,Chr07,127.03,125.53,128.53,3.00,2,8,,Low
+ZmMQTL_Chr07_0538,Days to silk,Flowering & Maturity,Chr07,141.73,140.23,143.23,3.00,2,2,,Low
+ZmMQTL_Chr07_0539,Days to silk,Flowering & Maturity,Chr07,147.85,146.35,149.35,3.00,3,3,,Moderate
+ZmMQTL_Chr07_0540,Days to silk,Flowering & Maturity,Chr07,158.09,156.59,159.59,3.00,4,9,,High
+ZmMQTL_Chr07_0541,Days to silk,Flowering & Maturity,Chr07,171.50,170.00,173.00,3.00,2,2,,Low
+ZmMQTL_Chr07_0542,Days to silk,Flowering & Maturity,Chr07,178.32,176.82,179.82,3.00,2,7,,Low
+ZmMQTL_Chr08_0543,Days to silk,Flowering & Maturity,Chr08,10.45,8.95,11.95,3.00,2,3,,Low
+ZmMQTL_Chr08_0544,Days to silk,Flowering & Maturity,Chr08,71.71,70.21,73.21,3.00,2,5,,Low
+ZmMQTL_Chr08_0545,Days to silk,Flowering & Maturity,Chr08,103.15,101.65,104.65,3.00,2,2,,Low
+ZmMQTL_Chr08_0546,Days to silk,Flowering & Maturity,Chr08,124.83,123.33,126.33,3.00,2,3,,Low
+ZmMQTL_Chr08_0547,Days to silk,Flowering & Maturity,Chr08,126.89,125.39,128.39,3.00,4,7,ZCN8,High
+ZmMQTL_Chr08_0548,Days to silk,Flowering & Maturity,Chr08,131.61,130.11,133.11,3.00,3,3,,Moderate
+ZmMQTL_Chr08_0549,Days to silk,Flowering & Maturity,Chr08,135.97,134.47,137.47,3.00,6,15,ZmRap2.7,High
+ZmMQTL_Chr08_0550,Days to silk,Flowering & Maturity,Chr08,148.49,146.99,149.99,3.00,2,3,lcyE,Low
+ZmMQTL_Chr08_0551,Days to silk,Flowering & Maturity,Chr08,150.43,148.93,151.93,3.00,3,5,,Moderate
+ZmMQTL_Chr08_0552,Days to silk,Flowering & Maturity,Chr08,160.83,159.33,162.33,3.00,2,3,,Low
+ZmMQTL_Chr08_0553,Days to silk,Flowering & Maturity,Chr08,167.98,166.48,169.48,3.00,3,11,,Moderate
+ZmMQTL_Chr08_0554,Days to silk,Flowering & Maturity,Chr08,175.76,174.26,177.26,3.00,2,2,,Low
+ZmMQTL_Chr09_0555,Days to silk,Flowering & Maturity,Chr09,32.94,31.44,34.44,3.00,3,3,,Moderate
+ZmMQTL_Chr09_0556,Days to silk,Flowering & Maturity,Chr09,41.80,40.30,43.30,3.00,2,2,,Low
+ZmMQTL_Chr09_0557,Days to silk,Flowering & Maturity,Chr09,62.90,61.40,64.40,3.00,2,2,,Low
+ZmMQTL_Chr09_0558,Days to silk,Flowering & Maturity,Chr09,74.22,72.72,75.72,3.00,2,2,,Low
+ZmMQTL_Chr09_0559,Days to silk,Flowering & Maturity,Chr09,93.42,91.92,94.92,3.00,2,2,,Low
+ZmMQTL_Chr09_0560,Days to silk,Flowering & Maturity,Chr09,121.85,120.35,123.35,3.00,3,7,,Moderate
+ZmMQTL_Chr09_0561,Days to silk,Flowering & Maturity,Chr09,126.60,125.10,128.10,3.00,2,9,,Low
+ZmMQTL_Chr09_0562,Days to silk,Flowering & Maturity,Chr09,130.96,129.46,132.46,3.00,2,3,,Low
+ZmMQTL_Chr09_0563,Days to silk,Flowering & Maturity,Chr09,143.03,141.53,144.53,3.00,3,3,,Moderate
+ZmMQTL_Chr09_0564,Days to silk,Flowering & Maturity,Chr09,146.33,144.83,147.83,3.00,2,4,,Low
+ZmMQTL_Chr09_0565,Days to silk,Flowering & Maturity,Chr09,156.34,154.84,157.84,3.00,2,2,,Low
+ZmMQTL_Chr10_0566,Days to silk,Flowering & Maturity,Chr10,4.29,2.79,5.79,3.00,2,2,,Low
+ZmMQTL_Chr10_0567,Days to silk,Flowering & Maturity,Chr10,91.99,90.49,93.49,3.00,3,5,ZmCCT10,Moderate
+ZmMQTL_Chr10_0568,Days to silk,Flowering & Maturity,Chr10,96.67,95.17,98.17,3.00,2,2,,Low
+ZmMQTL_Chr10_0569,Days to silk,Flowering & Maturity,Chr10,102.77,101.27,104.27,3.00,2,2,,Low
+ZmMQTL_Chr10_0570,Days to silk,Flowering & Maturity,Chr10,134.19,132.69,135.69,3.00,3,4,,Moderate
+ZmMQTL_Chr10_0571,Days to silk,Flowering & Maturity,Chr10,135.75,134.25,137.25,3.00,2,2,,Low
+ZmMQTL_Chr10_0572,Days to silk,Flowering & Maturity,Chr10,144.30,142.80,145.80,3.00,2,4,,Low
+ZmMQTL_Chr10_0573,Days to silk,Flowering & Maturity,Chr10,148.12,146.62,149.62,3.00,3,12,,Moderate
+ZmMQTL_Chr01_0574,Days to tassel,Kernel & Ear Yield,Chr01,85.11,83.61,86.61,3.00,2,2,,Low
+ZmMQTL_Chr01_0575,Days to tassel,Kernel & Ear Yield,Chr01,290.92,289.42,292.42,3.00,2,2,,Low
+ZmMQTL_Chr02_0576,Days to tassel,Kernel & Ear Yield,Chr02,17.61,16.11,19.11,3.00,2,2,,Low
+ZmMQTL_Chr02_0577,Days to tassel,Kernel & Ear Yield,Chr02,33.52,32.02,35.02,3.00,2,2,,Low
+ZmMQTL_Chr02_0578,Days to tassel,Kernel & Ear Yield,Chr02,190.51,189.01,192.01,3.00,2,2,,Low
+ZmMQTL_Chr02_0579,Days to tassel,Kernel & Ear Yield,Chr02,222.59,221.09,224.09,3.00,2,2,,Low
+ZmMQTL_Chr03_0580,Days to tassel,Kernel & Ear Yield,Chr03,16.16,14.66,17.66,3.00,2,2,,Low
+ZmMQTL_Chr03_0581,Days to tassel,Kernel & Ear Yield,Chr03,160.48,158.98,161.98,3.00,2,3,,Low
+ZmMQTL_Chr04_0582,Days to tassel,Kernel & Ear Yield,Chr04,235.72,234.22,237.22,3.00,2,2,,Low
+ZmMQTL_Chr05_0583,Days to tassel,Kernel & Ear Yield,Chr05,220.62,219.12,222.12,3.00,2,2,,Low
+ZmMQTL_Chr06_0584,Days to tassel,Kernel & Ear Yield,Chr06,60.91,59.41,62.41,3.00,2,2,,Low
+ZmMQTL_Chr07_0585,Days to tassel,Kernel & Ear Yield,Chr07,162.53,161.03,164.03,3.00,2,3,,Low
+ZmMQTL_Chr08_0586,Days to tassel,Kernel & Ear Yield,Chr08,124.83,123.33,126.33,3.00,2,3,,Low
+ZmMQTL_Chr08_0587,Days to tassel,Kernel & Ear Yield,Chr08,125.99,124.49,127.49,3.00,2,2,ZCN8,Low
+ZmMQTL_Chr08_0588,Days to tassel,Kernel & Ear Yield,Chr08,133.13,131.63,134.63,3.00,2,2,,Low
+ZmMQTL_Chr08_0589,Days to tassel,Kernel & Ear Yield,Chr08,135.45,133.95,136.95,3.00,2,2,ZmRap2.7,Low
+ZmMQTL_Chr10_0590,Days to tassel,Kernel & Ear Yield,Chr10,113.15,111.65,114.65,3.00,2,2,,Low
+ZmMQTL_Chr01_0591,Ear infructescence position,Kernel & Ear Yield,Chr01,7.73,6.23,9.23,3.00,4,60,,High
+ZmMQTL_Chr01_0592,Ear infructescence position,Kernel & Ear Yield,Chr01,12.00,10.50,13.50,3.00,2,60,,Low
+ZmMQTL_Chr01_0593,Ear infructescence position,Kernel & Ear Yield,Chr01,18.47,16.97,19.97,3.00,3,18,,Moderate
+ZmMQTL_Chr01_0594,Ear infructescence position,Kernel & Ear Yield,Chr01,23.49,21.99,24.99,3.00,5,34,,High
+ZmMQTL_Chr01_0595,Ear infructescence position,Kernel & Ear Yield,Chr01,26.04,24.54,27.54,3.00,2,32,,Low
+ZmMQTL_Chr01_0596,Ear infructescence position,Kernel & Ear Yield,Chr01,32.46,30.96,33.96,3.00,2,6,,Low
+ZmMQTL_Chr01_0597,Ear infructescence position,Kernel & Ear Yield,Chr01,53.75,52.25,55.25,3.00,2,11,,Low
+ZmMQTL_Chr01_0598,Ear infructescence position,Kernel & Ear Yield,Chr01,56.15,54.65,57.65,3.00,2,7,,Low
+ZmMQTL_Chr01_0599,Ear infructescence position,Kernel & Ear Yield,Chr01,63.22,61.72,64.72,3.00,2,47,,Low
+ZmMQTL_Chr01_0600,Ear infructescence position,Kernel & Ear Yield,Chr01,68.57,67.07,70.07,3.00,2,26,,Low
+ZmMQTL_Chr01_0601,Ear infructescence position,Kernel & Ear Yield,Chr01,72.41,70.91,73.91,3.00,3,27,,Moderate
+ZmMQTL_Chr01_0602,Ear infructescence position,Kernel & Ear Yield,Chr01,77.78,76.28,79.28,3.00,2,29,,Low
+ZmMQTL_Chr01_0603,Ear infructescence position,Kernel & Ear Yield,Chr01,83.23,81.73,84.73,3.00,3,22,,Moderate
+ZmMQTL_Chr01_0604,Ear infructescence position,Kernel & Ear Yield,Chr01,88.03,86.53,89.53,3.00,2,24,,Low
+ZmMQTL_Chr01_0605,Ear infructescence position,Kernel & Ear Yield,Chr01,92.22,90.72,93.72,3.00,3,29,,Moderate
+ZmMQTL_Chr01_0606,Ear infructescence position,Kernel & Ear Yield,Chr01,96.44,94.94,97.94,3.00,2,22,,Low
+ZmMQTL_Chr01_0607,Ear infructescence position,Kernel & Ear Yield,Chr01,102.35,100.85,103.85,3.00,2,23,,Low
+ZmMQTL_Chr01_0608,Ear infructescence position,Kernel & Ear Yield,Chr01,108.00,106.50,109.50,3.00,3,33,,Moderate
+ZmMQTL_Chr01_0609,Ear infructescence position,Kernel & Ear Yield,Chr01,113.14,111.64,114.64,3.00,2,18,,Low
+ZmMQTL_Chr01_0610,Ear infructescence position,Kernel & Ear Yield,Chr01,115.85,114.35,117.35,3.00,2,3,,Low
+ZmMQTL_Chr01_0611,Ear infructescence position,Kernel & Ear Yield,Chr01,123.33,121.83,124.83,3.00,2,11,,Low
+ZmMQTL_Chr01_0612,Ear infructescence position,Kernel & Ear Yield,Chr01,147.53,146.03,149.03,3.00,2,13,,Low
+ZmMQTL_Chr01_0613,Ear infructescence position,Kernel & Ear Yield,Chr01,151.03,149.53,152.53,3.00,2,9,,Low
+ZmMQTL_Chr01_0614,Ear infructescence position,Kernel & Ear Yield,Chr01,158.05,156.55,159.55,3.00,3,11,,Moderate
+ZmMQTL_Chr01_0615,Ear infructescence position,Kernel & Ear Yield,Chr01,162.18,160.68,163.68,3.00,2,21,,Low
+ZmMQTL_Chr01_0616,Ear infructescence position,Kernel & Ear Yield,Chr01,168.43,166.93,169.93,3.00,3,8,,Moderate
+ZmMQTL_Chr01_0617,Ear infructescence position,Kernel & Ear Yield,Chr01,177.99,176.49,179.49,3.00,2,11,,Low
+ZmMQTL_Chr01_0618,Ear infructescence position,Kernel & Ear Yield,Chr01,183.24,181.74,184.74,3.00,2,29,,Low
+ZmMQTL_Chr01_0619,Ear infructescence position,Kernel & Ear Yield,Chr01,186.77,185.27,188.27,3.00,2,28,,Low
+ZmMQTL_Chr01_0620,Ear infructescence position,Kernel & Ear Yield,Chr01,191.83,190.33,193.33,3.00,2,25,,Low
+ZmMQTL_Chr01_0621,Ear infructescence position,Kernel & Ear Yield,Chr01,198.45,196.95,199.95,3.00,4,17,ZmDREB2.7,High
+ZmMQTL_Chr01_0622,Ear infructescence position,Kernel & Ear Yield,Chr01,203.35,201.85,204.85,3.00,3,31,,Moderate
+ZmMQTL_Chr01_0623,Ear infructescence position,Kernel & Ear Yield,Chr01,208.28,206.78,209.78,3.00,4,34,,High
+ZmMQTL_Chr01_0624,Ear infructescence position,Kernel & Ear Yield,Chr01,211.75,210.25,213.25,3.00,2,12,,Low
+ZmMQTL_Chr01_0625,Ear infructescence position,Kernel & Ear Yield,Chr01,217.94,216.44,219.44,3.00,2,8,,Low
+ZmMQTL_Chr01_0626,Ear infructescence position,Kernel & Ear Yield,Chr01,223.13,221.63,224.63,3.00,3,8,,Moderate
+ZmMQTL_Chr01_0627,Ear infructescence position,Kernel & Ear Yield,Chr01,248.11,246.61,249.61,3.00,2,19,,Low
+ZmMQTL_Chr01_0628,Ear infructescence position,Kernel & Ear Yield,Chr01,254.62,253.12,256.12,3.00,3,13,,Moderate
+ZmMQTL_Chr01_0629,Ear infructescence position,Kernel & Ear Yield,Chr01,255.77,254.27,257.27,3.00,2,17,,Low
+ZmMQTL_Chr01_0630,Ear infructescence position,Kernel & Ear Yield,Chr01,263.14,261.64,264.64,3.00,2,19,,Low
+ZmMQTL_Chr01_0631,Ear infructescence position,Kernel & Ear Yield,Chr01,267.55,266.05,269.05,3.00,2,21,,Low
+ZmMQTL_Chr01_0632,Ear infructescence position,Kernel & Ear Yield,Chr01,273.57,272.07,275.07,3.00,3,15,tb1,Moderate
+ZmMQTL_Chr01_0633,Ear infructescence position,Kernel & Ear Yield,Chr01,278.26,276.76,279.76,3.00,2,8,D8,Low
+ZmMQTL_Chr01_0634,Ear infructescence position,Kernel & Ear Yield,Chr01,282.40,280.90,283.90,3.00,3,9,,Moderate
+ZmMQTL_Chr01_0635,Ear infructescence position,Kernel & Ear Yield,Chr01,287.59,286.09,289.09,3.00,3,23,,Moderate
+ZmMQTL_Chr01_0636,Ear infructescence position,Kernel & Ear Yield,Chr01,291.47,289.97,292.97,3.00,3,24,,Moderate
+ZmMQTL_Chr01_0637,Ear infructescence position,Kernel & Ear Yield,Chr01,302.13,300.63,303.63,3.00,2,14,,Low
+ZmMQTL_Chr02_0638,Ear infructescence position,Kernel & Ear Yield,Chr02,1.96,0.46,3.46,3.00,2,22,,Low
+ZmMQTL_Chr02_0639,Ear infructescence position,Kernel & Ear Yield,Chr02,7.18,5.68,8.68,3.00,4,12,,High
+ZmMQTL_Chr02_0640,Ear infructescence position,Kernel & Ear Yield,Chr02,18.12,16.62,19.62,3.00,4,24,,High
+ZmMQTL_Chr02_0641,Ear infructescence position,Kernel & Ear Yield,Chr02,23.09,21.59,24.59,3.00,3,19,,Moderate
+ZmMQTL_Chr02_0642,Ear infructescence position,Kernel & Ear Yield,Chr02,27.68,26.18,29.18,3.00,3,24,,Moderate
+ZmMQTL_Chr02_0643,Ear infructescence position,Kernel & Ear Yield,Chr02,32.46,30.96,33.96,3.00,3,8,,Moderate
+ZmMQTL_Chr02_0644,Ear infructescence position,Kernel & Ear Yield,Chr02,36.07,34.57,37.57,3.00,2,4,,Low
+ZmMQTL_Chr02_0645,Ear infructescence position,Kernel & Ear Yield,Chr02,41.74,40.24,43.24,3.00,2,8,,Low
+ZmMQTL_Chr02_0646,Ear infructescence position,Kernel & Ear Yield,Chr02,47.24,45.74,48.74,3.00,2,10,,Low
+ZmMQTL_Chr02_0647,Ear infructescence position,Kernel & Ear Yield,Chr02,53.10,51.60,54.60,3.00,2,3,,Low
+ZmMQTL_Chr02_0648,Ear infructescence position,Kernel & Ear Yield,Chr02,57.00,55.50,58.50,3.00,3,3,,Moderate
+ZmMQTL_Chr02_0649,Ear infructescence position,Kernel & Ear Yield,Chr02,61.71,60.21,63.21,3.00,3,4,,Moderate
+ZmMQTL_Chr02_0650,Ear infructescence position,Kernel & Ear Yield,Chr02,72.35,70.85,73.85,3.00,2,6,,Low
+ZmMQTL_Chr02_0651,Ear infructescence position,Kernel & Ear Yield,Chr02,81.62,80.12,83.12,3.00,2,5,,Low
+ZmMQTL_Chr02_0652,Ear infructescence position,Kernel & Ear Yield,Chr02,85.51,84.01,87.01,3.00,2,7,,Low
+ZmMQTL_Chr02_0653,Ear infructescence position,Kernel & Ear Yield,Chr02,95.52,94.02,97.02,3.00,2,2,,Low
+ZmMQTL_Chr02_0654,Ear infructescence position,Kernel & Ear Yield,Chr02,102.85,101.35,104.35,3.00,2,6,,Low
+ZmMQTL_Chr02_0655,Ear infructescence position,Kernel & Ear Yield,Chr02,106.49,104.99,107.99,3.00,2,10,,Low
+ZmMQTL_Chr02_0656,Ear infructescence position,Kernel & Ear Yield,Chr02,112.66,111.16,114.16,3.00,2,9,,Low
+ZmMQTL_Chr02_0657,Ear infructescence position,Kernel & Ear Yield,Chr02,115.41,113.91,116.91,3.00,3,5,,Moderate
+ZmMQTL_Chr02_0658,Ear infructescence position,Kernel & Ear Yield,Chr02,131.62,130.12,133.12,3.00,3,4,,Moderate
+ZmMQTL_Chr02_0659,Ear infructescence position,Kernel & Ear Yield,Chr02,142.27,140.77,143.77,3.00,2,4,,Low
+ZmMQTL_Chr02_0660,Ear infructescence position,Kernel & Ear Yield,Chr02,150.98,149.48,152.48,3.00,2,10,,Low
+ZmMQTL_Chr02_0661,Ear infructescence position,Kernel & Ear Yield,Chr02,159.22,157.72,160.72,3.00,2,6,,Low
+ZmMQTL_Chr02_0662,Ear infructescence position,Kernel & Ear Yield,Chr02,163.97,162.47,165.47,3.00,3,3,,Moderate
+ZmMQTL_Chr02_0663,Ear infructescence position,Kernel & Ear Yield,Chr02,184.80,183.30,186.30,3.00,2,2,,Low
+ZmMQTL_Chr02_0664,Ear infructescence position,Kernel & Ear Yield,Chr02,188.66,187.16,190.16,3.00,3,8,,Moderate
+ZmMQTL_Chr02_0665,Ear infructescence position,Kernel & Ear Yield,Chr02,194.07,192.57,195.57,3.00,2,11,,Low
+ZmMQTL_Chr02_0666,Ear infructescence position,Kernel & Ear Yield,Chr02,197.42,195.92,198.92,3.00,4,24,,High
+ZmMQTL_Chr02_0667,Ear infructescence position,Kernel & Ear Yield,Chr02,201.26,199.76,202.76,3.00,5,18,,High
+ZmMQTL_Chr02_0668,Ear infructescence position,Kernel & Ear Yield,Chr02,212.59,211.09,214.09,3.00,2,10,,Low
+ZmMQTL_Chr02_0669,Ear infructescence position,Kernel & Ear Yield,Chr02,218.30,216.80,219.80,3.00,2,17,,Low
+ZmMQTL_Chr02_0670,Ear infructescence position,Kernel & Ear Yield,Chr02,223.38,221.88,224.88,3.00,2,25,,Low
+ZmMQTL_Chr02_0671,Ear infructescence position,Kernel & Ear Yield,Chr02,226.92,225.42,228.42,3.00,3,33,,Moderate
+ZmMQTL_Chr02_0672,Ear infructescence position,Kernel & Ear Yield,Chr02,232.79,231.29,234.29,3.00,4,23,,High
+ZmMQTL_Chr02_0673,Ear infructescence position,Kernel & Ear Yield,Chr02,239.10,237.60,240.60,3.00,5,38,,High
+ZmMQTL_Chr02_0674,Ear infructescence position,Kernel & Ear Yield,Chr02,241.43,239.93,242.93,3.00,4,28,,High
+ZmMQTL_Chr03_0675,Ear infructescence position,Kernel & Ear Yield,Chr03,3.81,2.31,5.31,3.00,4,35,,High
+ZmMQTL_Chr03_0676,Ear infructescence position,Kernel & Ear Yield,Chr03,6.89,5.39,8.39,3.00,2,52,,Low
+ZmMQTL_Chr03_0677,Ear infructescence position,Kernel & Ear Yield,Chr03,13.65,12.15,15.15,3.00,3,28,,Moderate
+ZmMQTL_Chr03_0678,Ear infructescence position,Kernel & Ear Yield,Chr03,17.60,16.10,19.10,3.00,2,84,,Low
+ZmMQTL_Chr03_0679,Ear infructescence position,Kernel & Ear Yield,Chr03,23.06,21.56,24.56,3.00,3,27,,Moderate
+ZmMQTL_Chr03_0680,Ear infructescence position,Kernel & Ear Yield,Chr03,27.12,25.62,28.62,3.00,2,20,,Low
+ZmMQTL_Chr03_0681,Ear infructescence position,Kernel & Ear Yield,Chr03,32.01,30.51,33.51,3.00,2,8,,Low
+ZmMQTL_Chr03_0682,Ear infructescence position,Kernel & Ear Yield,Chr03,36.67,35.17,38.17,3.00,2,7,,Low
+ZmMQTL_Chr03_0683,Ear infructescence position,Kernel & Ear Yield,Chr03,43.70,42.20,45.20,3.00,2,4,,Low
+ZmMQTL_Chr03_0684,Ear infructescence position,Kernel & Ear Yield,Chr03,47.53,46.03,49.03,3.00,2,11,,Low
+ZmMQTL_Chr03_0685,Ear infructescence position,Kernel & Ear Yield,Chr03,50.62,49.12,52.12,3.00,2,3,,Low
+ZmMQTL_Chr03_0686,Ear infructescence position,Kernel & Ear Yield,Chr03,57.74,56.24,59.24,3.00,3,12,,Moderate
+ZmMQTL_Chr03_0687,Ear infructescence position,Kernel & Ear Yield,Chr03,63.61,62.11,65.11,3.00,2,4,,Low
+ZmMQTL_Chr03_0688,Ear infructescence position,Kernel & Ear Yield,Chr03,68.31,66.81,69.81,3.00,2,5,,Low
+ZmMQTL_Chr03_0689,Ear infructescence position,Kernel & Ear Yield,Chr03,71.32,69.82,72.82,3.00,3,7,,Moderate
+ZmMQTL_Chr03_0690,Ear infructescence position,Kernel & Ear Yield,Chr03,82.87,81.37,84.37,3.00,2,10,,Low
+ZmMQTL_Chr03_0691,Ear infructescence position,Kernel & Ear Yield,Chr03,87.99,86.49,89.49,3.00,2,16,,Low
+ZmMQTL_Chr03_0692,Ear infructescence position,Kernel & Ear Yield,Chr03,102.38,100.88,103.88,3.00,2,8,,Low
+ZmMQTL_Chr03_0693,Ear infructescence position,Kernel & Ear Yield,Chr03,107.72,106.22,109.22,3.00,4,9,,High
+ZmMQTL_Chr03_0694,Ear infructescence position,Kernel & Ear Yield,Chr03,123.53,122.03,125.03,3.00,3,5,,Moderate
+ZmMQTL_Chr03_0695,Ear infructescence position,Kernel & Ear Yield,Chr03,136.60,135.10,138.10,3.00,2,17,,Low
+ZmMQTL_Chr03_0696,Ear infructescence position,Kernel & Ear Yield,Chr03,143.13,141.63,144.63,3.00,3,15,,Moderate
+ZmMQTL_Chr03_0697,Ear infructescence position,Kernel & Ear Yield,Chr03,147.00,145.50,148.50,3.00,2,8,,Low
+ZmMQTL_Chr03_0698,Ear infructescence position,Kernel & Ear Yield,Chr03,153.10,151.60,154.60,3.00,2,17,,Low
+ZmMQTL_Chr03_0699,Ear infructescence position,Kernel & Ear Yield,Chr03,157.66,156.16,159.16,3.00,2,33,,Low
+ZmMQTL_Chr03_0700,Ear infructescence position,Kernel & Ear Yield,Chr03,161.17,159.67,162.67,3.00,5,63,,High
+ZmMQTL_Chr03_0701,Ear infructescence position,Kernel & Ear Yield,Chr03,168.48,166.98,169.98,3.00,2,25,,Low
+ZmMQTL_Chr03_0702,Ear infructescence position,Kernel & Ear Yield,Chr03,173.47,171.97,174.97,3.00,2,16,,Low
+ZmMQTL_Chr03_0703,Ear infructescence position,Kernel & Ear Yield,Chr03,184.54,183.04,186.04,3.00,2,24,,Low
+ZmMQTL_Chr03_0704,Ear infructescence position,Kernel & Ear Yield,Chr03,187.34,185.84,188.84,3.00,3,39,,Moderate
+ZmMQTL_Chr03_0705,Ear infructescence position,Kernel & Ear Yield,Chr03,192.90,191.40,194.40,3.00,3,22,,Moderate
+ZmMQTL_Chr03_0706,Ear infructescence position,Kernel & Ear Yield,Chr03,197.43,195.93,198.93,3.00,2,6,,Low
+ZmMQTL_Chr03_0707,Ear infructescence position,Kernel & Ear Yield,Chr03,213.53,212.03,215.03,3.00,4,18,,High
+ZmMQTL_Chr03_0708,Ear infructescence position,Kernel & Ear Yield,Chr03,216.83,215.33,218.33,3.00,4,33,,High
+ZmMQTL_Chr03_0709,Ear infructescence position,Kernel & Ear Yield,Chr03,222.51,221.01,224.01,3.00,2,26,sh2,Low
+ZmMQTL_Chr03_0710,Ear infructescence position,Kernel & Ear Yield,Chr03,227.58,226.08,229.08,3.00,2,10,,Low
+ZmMQTL_Chr03_0711,Ear infructescence position,Kernel & Ear Yield,Chr03,231.27,229.77,232.77,3.00,2,27,,Low
+ZmMQTL_Chr04_0712,Ear infructescence position,Kernel & Ear Yield,Chr04,2.55,1.05,4.05,3.00,2,9,,Low
+ZmMQTL_Chr04_0713,Ear infructescence position,Kernel & Ear Yield,Chr04,7.04,5.54,8.54,3.00,3,38,,Moderate
+ZmMQTL_Chr04_0714,Ear infructescence position,Kernel & Ear Yield,Chr04,12.48,10.98,13.98,3.00,3,8,,Moderate
+ZmMQTL_Chr04_0715,Ear infructescence position,Kernel & Ear Yield,Chr04,17.94,16.44,19.44,3.00,2,10,,Low
+ZmMQTL_Chr04_0716,Ear infructescence position,Kernel & Ear Yield,Chr04,23.24,21.74,24.74,3.00,3,8,,Moderate
+ZmMQTL_Chr04_0717,Ear infructescence position,Kernel & Ear Yield,Chr04,27.81,26.31,29.31,3.00,2,13,,Low
+ZmMQTL_Chr04_0718,Ear infructescence position,Kernel & Ear Yield,Chr04,37.20,35.70,38.70,3.00,4,11,,High
+ZmMQTL_Chr04_0719,Ear infructescence position,Kernel & Ear Yield,Chr04,53.03,51.53,54.53,3.00,2,4,,Low
+ZmMQTL_Chr04_0720,Ear infructescence position,Kernel & Ear Yield,Chr04,66.83,65.33,68.33,3.00,3,8,,Moderate
+ZmMQTL_Chr04_0721,Ear infructescence position,Kernel & Ear Yield,Chr04,72.16,70.66,73.66,3.00,2,3,,Low
+ZmMQTL_Chr04_0722,Ear infructescence position,Kernel & Ear Yield,Chr04,77.19,75.69,78.69,3.00,2,3,,Low
+ZmMQTL_Chr04_0723,Ear infructescence position,Kernel & Ear Yield,Chr04,82.31,80.81,83.81,3.00,2,11,,Low
+ZmMQTL_Chr04_0724,Ear infructescence position,Kernel & Ear Yield,Chr04,88.27,86.77,89.77,3.00,2,4,,Low
+ZmMQTL_Chr04_0725,Ear infructescence position,Kernel & Ear Yield,Chr04,96.59,95.09,98.09,3.00,2,13,,Low
+ZmMQTL_Chr04_0726,Ear infructescence position,Kernel & Ear Yield,Chr04,101.16,99.66,102.66,3.00,2,2,,Low
+ZmMQTL_Chr04_0727,Ear infructescence position,Kernel & Ear Yield,Chr04,106.12,104.62,107.62,3.00,2,4,,Low
+ZmMQTL_Chr04_0728,Ear infructescence position,Kernel & Ear Yield,Chr04,114.70,113.20,116.20,3.00,2,5,,Low
+ZmMQTL_Chr04_0729,Ear infructescence position,Kernel & Ear Yield,Chr04,117.09,115.59,118.59,3.00,2,4,,Low
+ZmMQTL_Chr04_0730,Ear infructescence position,Kernel & Ear Yield,Chr04,127.60,126.10,129.10,3.00,2,21,,Low
+ZmMQTL_Chr04_0731,Ear infructescence position,Kernel & Ear Yield,Chr04,136.67,135.17,138.17,3.00,3,13,,Moderate
+ZmMQTL_Chr04_0732,Ear infructescence position,Kernel & Ear Yield,Chr04,143.71,142.21,145.21,3.00,2,2,,Low
+ZmMQTL_Chr04_0733,Ear infructescence position,Kernel & Ear Yield,Chr04,147.76,146.26,149.26,3.00,2,14,,Low
+ZmMQTL_Chr04_0734,Ear infructescence position,Kernel & Ear Yield,Chr04,153.32,151.82,154.82,3.00,2,8,,Low
+ZmMQTL_Chr04_0735,Ear infructescence position,Kernel & Ear Yield,Chr04,156.80,155.30,158.30,3.00,2,28,,Low
+ZmMQTL_Chr04_0736,Ear infructescence position,Kernel & Ear Yield,Chr04,162.09,160.59,163.59,3.00,2,8,,Low
+ZmMQTL_Chr04_0737,Ear infructescence position,Kernel & Ear Yield,Chr04,168.92,167.42,170.42,3.00,3,16,,Moderate
+ZmMQTL_Chr04_0738,Ear infructescence position,Kernel & Ear Yield,Chr04,172.94,171.44,174.44,3.00,3,29,,Moderate
+ZmMQTL_Chr04_0739,Ear infructescence position,Kernel & Ear Yield,Chr04,176.97,175.47,178.47,3.00,3,19,,Moderate
+ZmMQTL_Chr04_0740,Ear infructescence position,Kernel & Ear Yield,Chr04,182.74,181.24,184.24,3.00,3,26,,Moderate
+ZmMQTL_Chr04_0741,Ear infructescence position,Kernel & Ear Yield,Chr04,188.06,186.56,189.56,3.00,3,38,,Moderate
+ZmMQTL_Chr04_0742,Ear infructescence position,Kernel & Ear Yield,Chr04,192.34,190.84,193.84,3.00,2,16,,Low
+ZmMQTL_Chr04_0743,Ear infructescence position,Kernel & Ear Yield,Chr04,198.52,197.02,200.02,3.00,2,17,,Low
+ZmMQTL_Chr04_0744,Ear infructescence position,Kernel & Ear Yield,Chr04,201.50,200.00,203.00,3.00,3,10,,Moderate
+ZmMQTL_Chr04_0745,Ear infructescence position,Kernel & Ear Yield,Chr04,213.93,212.43,215.43,3.00,2,6,,Low
+ZmMQTL_Chr04_0746,Ear infructescence position,Kernel & Ear Yield,Chr04,217.81,216.31,219.31,3.00,3,8,,Moderate
+ZmMQTL_Chr04_0747,Ear infructescence position,Kernel & Ear Yield,Chr04,221.55,220.05,223.05,3.00,3,9,,Moderate
+ZmMQTL_Chr04_0748,Ear infructescence position,Kernel & Ear Yield,Chr04,228.37,226.87,229.87,3.00,2,24,,Low
+ZmMQTL_Chr04_0749,Ear infructescence position,Kernel & Ear Yield,Chr04,231.03,229.53,232.53,3.00,3,15,,Moderate
+ZmMQTL_Chr04_0750,Ear infructescence position,Kernel & Ear Yield,Chr04,235.59,234.09,237.09,3.00,3,13,,Moderate
+ZmMQTL_Chr04_0751,Ear infructescence position,Kernel & Ear Yield,Chr04,242.14,240.64,243.64,3.00,2,13,,Low
+ZmMQTL_Chr04_0752,Ear infructescence position,Kernel & Ear Yield,Chr04,245.66,244.16,247.16,3.00,2,6,,Low
+ZmMQTL_Chr05_0753,Ear infructescence position,Kernel & Ear Yield,Chr05,2.44,0.94,3.94,3.00,4,22,,High
+ZmMQTL_Chr05_0754,Ear infructescence position,Kernel & Ear Yield,Chr05,6.70,5.20,8.20,3.00,2,10,,Low
+ZmMQTL_Chr05_0755,Ear infructescence position,Kernel & Ear Yield,Chr05,10.87,9.37,12.37,3.00,2,7,,Low
+ZmMQTL_Chr05_0756,Ear infructescence position,Kernel & Ear Yield,Chr05,19.25,17.75,20.75,3.00,2,8,,Low
+ZmMQTL_Chr05_0757,Ear infructescence position,Kernel & Ear Yield,Chr05,21.43,19.93,22.93,3.00,3,20,,Moderate
+ZmMQTL_Chr05_0758,Ear infructescence position,Kernel & Ear Yield,Chr05,39.03,37.53,40.53,3.00,3,4,,Moderate
+ZmMQTL_Chr05_0759,Ear infructescence position,Kernel & Ear Yield,Chr05,51.53,50.03,53.03,3.00,3,8,,Moderate
+ZmMQTL_Chr05_0760,Ear infructescence position,Kernel & Ear Yield,Chr05,58.72,57.22,60.22,3.00,2,10,,Low
+ZmMQTL_Chr05_0761,Ear infructescence position,Kernel & Ear Yield,Chr05,64.48,62.98,65.98,3.00,2,2,,Low
+ZmMQTL_Chr05_0762,Ear infructescence position,Kernel & Ear Yield,Chr05,67.51,66.01,69.01,3.00,2,2,,Low
+ZmMQTL_Chr05_0763,Ear infructescence position,Kernel & Ear Yield,Chr05,72.07,70.57,73.57,3.00,3,4,,Moderate
+ZmMQTL_Chr05_0764,Ear infructescence position,Kernel & Ear Yield,Chr05,79.04,77.54,80.54,3.00,2,10,,Low
+ZmMQTL_Chr05_0765,Ear infructescence position,Kernel & Ear Yield,Chr05,86.46,84.96,87.96,3.00,2,5,,Low
+ZmMQTL_Chr05_0766,Ear infructescence position,Kernel & Ear Yield,Chr05,103.09,101.59,104.59,3.00,2,2,,Low
+ZmMQTL_Chr05_0767,Ear infructescence position,Kernel & Ear Yield,Chr05,121.37,119.87,122.87,3.00,2,3,,Low
+ZmMQTL_Chr05_0768,Ear infructescence position,Kernel & Ear Yield,Chr05,125.72,124.22,127.22,3.00,2,3,,Low
+ZmMQTL_Chr05_0769,Ear infructescence position,Kernel & Ear Yield,Chr05,131.06,129.56,132.56,3.00,2,12,,Low
+ZmMQTL_Chr05_0770,Ear infructescence position,Kernel & Ear Yield,Chr05,136.25,134.75,137.75,3.00,2,4,,Low
+ZmMQTL_Chr05_0771,Ear infructescence position,Kernel & Ear Yield,Chr05,143.25,141.75,144.75,3.00,3,3,,Moderate
+ZmMQTL_Chr05_0772,Ear infructescence position,Kernel & Ear Yield,Chr05,147.72,146.22,149.22,3.00,2,7,,Low
+ZmMQTL_Chr05_0773,Ear infructescence position,Kernel & Ear Yield,Chr05,151.29,149.79,152.79,3.00,2,8,,Low
+ZmMQTL_Chr05_0774,Ear infructescence position,Kernel & Ear Yield,Chr05,158.82,157.32,160.32,3.00,2,2,,Low
+ZmMQTL_Chr05_0775,Ear infructescence position,Kernel & Ear Yield,Chr05,163.82,162.32,165.32,3.00,2,8,,Low
+ZmMQTL_Chr05_0776,Ear infructescence position,Kernel & Ear Yield,Chr05,168.26,166.76,169.76,3.00,2,18,,Low
+ZmMQTL_Chr05_0777,Ear infructescence position,Kernel & Ear Yield,Chr05,170.80,169.30,172.30,3.00,3,8,,Moderate
+ZmMQTL_Chr05_0778,Ear infructescence position,Kernel & Ear Yield,Chr05,177.61,176.11,179.11,3.00,2,4,,Low
+ZmMQTL_Chr05_0779,Ear infructescence position,Kernel & Ear Yield,Chr05,182.25,180.75,183.75,3.00,2,4,,Low
+ZmMQTL_Chr05_0780,Ear infructescence position,Kernel & Ear Yield,Chr05,193.67,192.17,195.17,3.00,3,19,,Moderate
+ZmMQTL_Chr05_0781,Ear infructescence position,Kernel & Ear Yield,Chr05,196.51,195.01,198.01,3.00,3,7,,Moderate
+ZmMQTL_Chr05_0782,Ear infructescence position,Kernel & Ear Yield,Chr05,203.37,201.87,204.87,3.00,2,8,,Low
+ZmMQTL_Chr05_0783,Ear infructescence position,Kernel & Ear Yield,Chr05,208.64,207.14,210.14,3.00,4,38,,High
+ZmMQTL_Chr05_0784,Ear infructescence position,Kernel & Ear Yield,Chr05,211.34,209.84,212.84,3.00,4,12,,High
+ZmMQTL_Chr05_0785,Ear infructescence position,Kernel & Ear Yield,Chr05,218.61,217.11,220.11,3.00,4,20,,High
+ZmMQTL_Chr05_0786,Ear infructescence position,Kernel & Ear Yield,Chr05,221.09,219.59,222.59,3.00,3,14,,Moderate
+ZmMQTL_Chr06_0787,Ear infructescence position,Kernel & Ear Yield,Chr06,29.65,28.15,31.15,3.00,2,4,,Low
+ZmMQTL_Chr06_0788,Ear infructescence position,Kernel & Ear Yield,Chr06,32.70,31.20,34.20,3.00,2,2,,Low
+ZmMQTL_Chr06_0789,Ear infructescence position,Kernel & Ear Yield,Chr06,39.36,37.86,40.86,3.00,2,6,,Low
+ZmMQTL_Chr06_0790,Ear infructescence position,Kernel & Ear Yield,Chr06,41.14,39.64,42.64,3.00,2,3,,Low
+ZmMQTL_Chr06_0791,Ear infructescence position,Kernel & Ear Yield,Chr06,45.70,44.20,47.20,3.00,2,2,,Low
+ZmMQTL_Chr06_0792,Ear infructescence position,Kernel & Ear Yield,Chr06,59.19,57.69,60.69,3.00,2,2,,Low
+ZmMQTL_Chr06_0793,Ear infructescence position,Kernel & Ear Yield,Chr06,63.57,62.07,65.07,3.00,3,17,,Moderate
+ZmMQTL_Chr06_0794,Ear infructescence position,Kernel & Ear Yield,Chr06,67.77,66.27,69.27,3.00,2,8,y1,Low
+ZmMQTL_Chr06_0795,Ear infructescence position,Kernel & Ear Yield,Chr06,70.87,69.37,72.37,3.00,3,17,,Moderate
+ZmMQTL_Chr06_0796,Ear infructescence position,Kernel & Ear Yield,Chr06,75.71,74.21,77.21,3.00,2,2,,Low
+ZmMQTL_Chr06_0797,Ear infructescence position,Kernel & Ear Yield,Chr06,87.38,85.88,88.88,3.00,2,6,,Low
+ZmMQTL_Chr06_0798,Ear infructescence position,Kernel & Ear Yield,Chr06,90.06,88.56,91.56,3.00,2,2,,Low
+ZmMQTL_Chr06_0799,Ear infructescence position,Kernel & Ear Yield,Chr06,98.08,96.58,99.58,3.00,4,24,,High
+ZmMQTL_Chr06_0800,Ear infructescence position,Kernel & Ear Yield,Chr06,101.42,99.92,102.92,3.00,2,4,,Low
+ZmMQTL_Chr06_0801,Ear infructescence position,Kernel & Ear Yield,Chr06,108.82,107.32,110.32,3.00,2,15,,Low
+ZmMQTL_Chr06_0802,Ear infructescence position,Kernel & Ear Yield,Chr06,112.15,110.65,113.65,3.00,2,30,,Low
+ZmMQTL_Chr06_0803,Ear infructescence position,Kernel & Ear Yield,Chr06,117.01,115.51,118.51,3.00,4,14,,High
+ZmMQTL_Chr06_0804,Ear infructescence position,Kernel & Ear Yield,Chr06,123.79,122.29,125.29,3.00,3,9,,Moderate
+ZmMQTL_Chr06_0805,Ear infructescence position,Kernel & Ear Yield,Chr06,127.19,125.69,128.69,3.00,2,7,,Low
+ZmMQTL_Chr06_0806,Ear infructescence position,Kernel & Ear Yield,Chr06,132.28,130.78,133.78,3.00,3,5,,Moderate
+ZmMQTL_Chr06_0807,Ear infructescence position,Kernel & Ear Yield,Chr06,138.75,137.25,140.25,3.00,3,11,,Moderate
+ZmMQTL_Chr06_0808,Ear infructescence position,Kernel & Ear Yield,Chr06,143.24,141.74,144.74,3.00,4,17,,High
+ZmMQTL_Chr06_0809,Ear infructescence position,Kernel & Ear Yield,Chr06,145.35,143.85,146.85,3.00,2,8,,Low
+ZmMQTL_Chr06_0810,Ear infructescence position,Kernel & Ear Yield,Chr06,154.87,153.37,156.37,3.00,3,5,,Moderate
+ZmMQTL_Chr06_0811,Ear infructescence position,Kernel & Ear Yield,Chr06,157.42,155.92,158.92,3.00,5,47,,High
+ZmMQTL_Chr06_0812,Ear infructescence position,Kernel & Ear Yield,Chr06,161.32,159.82,162.82,3.00,3,8,,Moderate
+ZmMQTL_Chr06_0813,Ear infructescence position,Kernel & Ear Yield,Chr06,168.95,167.45,170.45,3.00,3,15,,Moderate
+ZmMQTL_Chr06_0814,Ear infructescence position,Kernel & Ear Yield,Chr06,171.59,170.09,173.09,3.00,3,9,,Moderate
+ZmMQTL_Chr07_0815,Ear infructescence position,Kernel & Ear Yield,Chr07,1.37,0.00,2.87,2.87,2,35,,Low
+ZmMQTL_Chr07_0816,Ear infructescence position,Kernel & Ear Yield,Chr07,10.74,9.24,12.24,3.00,2,2,o2,Low
+ZmMQTL_Chr07_0817,Ear infructescence position,Kernel & Ear Yield,Chr07,23.60,22.10,25.10,3.00,2,10,,Low
+ZmMQTL_Chr07_0818,Ear infructescence position,Kernel & Ear Yield,Chr07,27.21,25.71,28.71,3.00,3,18,,Moderate
+ZmMQTL_Chr07_0819,Ear infructescence position,Kernel & Ear Yield,Chr07,33.31,31.81,34.81,3.00,2,10,,Low
+ZmMQTL_Chr07_0820,Ear infructescence position,Kernel & Ear Yield,Chr07,37.09,35.59,38.59,3.00,2,8,,Low
+ZmMQTL_Chr07_0821,Ear infructescence position,Kernel & Ear Yield,Chr07,118.53,117.03,120.03,3.00,2,2,,Low
+ZmMQTL_Chr07_0822,Ear infructescence position,Kernel & Ear Yield,Chr07,121.84,120.34,123.34,3.00,3,5,,Moderate
+ZmMQTL_Chr07_0823,Ear infructescence position,Kernel & Ear Yield,Chr07,125.59,124.09,127.09,3.00,3,3,,Moderate
+ZmMQTL_Chr07_0824,Ear infructescence position,Kernel & Ear Yield,Chr07,132.64,131.14,134.14,3.00,3,13,,Moderate
+ZmMQTL_Chr07_0825,Ear infructescence position,Kernel & Ear Yield,Chr07,136.44,134.94,137.94,3.00,2,22,,Low
+ZmMQTL_Chr07_0826,Ear infructescence position,Kernel & Ear Yield,Chr07,142.70,141.20,144.20,3.00,2,22,,Low
+ZmMQTL_Chr07_0827,Ear infructescence position,Kernel & Ear Yield,Chr07,147.04,145.54,148.54,3.00,4,39,,High
+ZmMQTL_Chr07_0828,Ear infructescence position,Kernel & Ear Yield,Chr07,151.20,149.70,152.70,3.00,2,14,,Low
+ZmMQTL_Chr07_0829,Ear infructescence position,Kernel & Ear Yield,Chr07,157.80,156.30,159.30,3.00,2,12,,Low
+ZmMQTL_Chr07_0830,Ear infructescence position,Kernel & Ear Yield,Chr07,163.65,162.15,165.15,3.00,2,21,,Low
+ZmMQTL_Chr07_0831,Ear infructescence position,Kernel & Ear Yield,Chr07,167.22,165.72,168.72,3.00,3,39,,Moderate
+ZmMQTL_Chr07_0832,Ear infructescence position,Kernel & Ear Yield,Chr07,173.38,171.88,174.88,3.00,2,20,,Low
+ZmMQTL_Chr07_0833,Ear infructescence position,Kernel & Ear Yield,Chr07,177.67,176.17,179.17,3.00,2,17,,Low
+ZmMQTL_Chr07_0834,Ear infructescence position,Kernel & Ear Yield,Chr07,180.73,179.23,182.23,3.00,2,7,,Low
+ZmMQTL_Chr08_0835,Ear infructescence position,Kernel & Ear Yield,Chr08,2.66,1.16,4.16,3.00,2,8,,Low
+ZmMQTL_Chr08_0836,Ear infructescence position,Kernel & Ear Yield,Chr08,8.45,6.95,9.95,3.00,2,2,,Low
+ZmMQTL_Chr08_0837,Ear infructescence position,Kernel & Ear Yield,Chr08,17.93,16.43,19.43,3.00,2,5,,Low
+ZmMQTL_Chr08_0838,Ear infructescence position,Kernel & Ear Yield,Chr08,22.09,20.59,23.59,3.00,2,36,,Low
+ZmMQTL_Chr08_0839,Ear infructescence position,Kernel & Ear Yield,Chr08,28.25,26.75,29.75,3.00,2,21,,Low
+ZmMQTL_Chr08_0840,Ear infructescence position,Kernel & Ear Yield,Chr08,35.12,33.62,36.62,3.00,2,2,,Low
+ZmMQTL_Chr08_0841,Ear infructescence position,Kernel & Ear Yield,Chr08,40.03,38.53,41.53,3.00,2,3,,Low
+ZmMQTL_Chr08_0842,Ear infructescence position,Kernel & Ear Yield,Chr08,66.84,65.34,68.34,3.00,3,3,,Moderate
+ZmMQTL_Chr08_0843,Ear infructescence position,Kernel & Ear Yield,Chr08,76.28,74.78,77.78,3.00,2,2,,Low
+ZmMQTL_Chr08_0844,Ear infructescence position,Kernel & Ear Yield,Chr08,82.65,81.15,84.15,3.00,3,9,,Moderate
+ZmMQTL_Chr08_0845,Ear infructescence position,Kernel & Ear Yield,Chr08,88.14,86.64,89.64,3.00,2,7,,Low
+ZmMQTL_Chr08_0846,Ear infructescence position,Kernel & Ear Yield,Chr08,92.65,91.15,94.15,3.00,3,7,,Moderate
+ZmMQTL_Chr08_0847,Ear infructescence position,Kernel & Ear Yield,Chr08,97.78,96.28,99.28,3.00,2,6,,Low
+ZmMQTL_Chr08_0848,Ear infructescence position,Kernel & Ear Yield,Chr08,101.64,100.14,103.14,3.00,3,9,,Moderate
+ZmMQTL_Chr08_0849,Ear infructescence position,Kernel & Ear Yield,Chr08,106.06,104.56,107.56,3.00,2,6,,Low
+ZmMQTL_Chr08_0850,Ear infructescence position,Kernel & Ear Yield,Chr08,113.34,111.84,114.84,3.00,2,4,,Low
+ZmMQTL_Chr08_0851,Ear infructescence position,Kernel & Ear Yield,Chr08,118.19,116.69,119.69,3.00,2,8,,Low
+ZmMQTL_Chr08_0852,Ear infructescence position,Kernel & Ear Yield,Chr08,122.99,121.49,124.49,3.00,3,69,,Moderate
+ZmMQTL_Chr08_0853,Ear infructescence position,Kernel & Ear Yield,Chr08,126.41,124.91,127.91,3.00,4,32,ZCN8,High
+ZmMQTL_Chr08_0854,Ear infructescence position,Kernel & Ear Yield,Chr08,137.54,136.04,139.04,3.00,3,33,,Moderate
+ZmMQTL_Chr08_0855,Ear infructescence position,Kernel & Ear Yield,Chr08,141.04,139.54,142.54,3.00,2,18,,Low
+ZmMQTL_Chr08_0856,Ear infructescence position,Kernel & Ear Yield,Chr08,146.52,145.02,148.02,3.00,4,20,lcyE,High
+ZmMQTL_Chr08_0857,Ear infructescence position,Kernel & Ear Yield,Chr08,154.42,152.92,155.92,3.00,3,3,,Moderate
+ZmMQTL_Chr08_0858,Ear infructescence position,Kernel & Ear Yield,Chr08,158.21,156.71,159.71,3.00,3,7,,Moderate
+ZmMQTL_Chr08_0859,Ear infructescence position,Kernel & Ear Yield,Chr08,163.26,161.76,164.76,3.00,2,14,,Low
+ZmMQTL_Chr08_0860,Ear infructescence position,Kernel & Ear Yield,Chr08,166.54,165.04,168.04,3.00,3,7,,Moderate
+ZmMQTL_Chr08_0861,Ear infructescence position,Kernel & Ear Yield,Chr08,174.14,172.64,175.64,3.00,4,33,,High
+ZmMQTL_Chr08_0862,Ear infructescence position,Kernel & Ear Yield,Chr08,176.31,174.81,177.81,3.00,3,20,,Moderate
+ZmMQTL_Chr09_0863,Ear infructescence position,Kernel & Ear Yield,Chr09,9.10,7.60,10.60,3.00,2,9,,Low
+ZmMQTL_Chr09_0864,Ear infructescence position,Kernel & Ear Yield,Chr09,11.23,9.73,12.73,3.00,2,14,,Low
+ZmMQTL_Chr09_0865,Ear infructescence position,Kernel & Ear Yield,Chr09,15.10,13.60,16.60,3.00,3,3,,Moderate
+ZmMQTL_Chr09_0866,Ear infructescence position,Kernel & Ear Yield,Chr09,23.15,21.65,24.65,3.00,2,8,,Low
+ZmMQTL_Chr09_0867,Ear infructescence position,Kernel & Ear Yield,Chr09,27.34,25.84,28.84,3.00,3,7,,Moderate
+ZmMQTL_Chr09_0868,Ear infructescence position,Kernel & Ear Yield,Chr09,32.69,31.19,34.19,3.00,2,6,,Low
+ZmMQTL_Chr09_0869,Ear infructescence position,Kernel & Ear Yield,Chr09,35.69,34.19,37.19,3.00,2,3,,Low
+ZmMQTL_Chr09_0870,Ear infructescence position,Kernel & Ear Yield,Chr09,40.43,38.93,41.93,3.00,3,3,,Moderate
+ZmMQTL_Chr09_0871,Ear infructescence position,Kernel & Ear Yield,Chr09,49.41,47.91,50.91,3.00,2,10,,Low
+ZmMQTL_Chr09_0872,Ear infructescence position,Kernel & Ear Yield,Chr09,50.95,49.45,52.45,3.00,2,2,,Low
+ZmMQTL_Chr09_0873,Ear infructescence position,Kernel & Ear Yield,Chr09,64.21,62.71,65.71,3.00,2,6,,Low
+ZmMQTL_Chr09_0874,Ear infructescence position,Kernel & Ear Yield,Chr09,69.31,67.81,70.81,3.00,2,4,,Low
+ZmMQTL_Chr09_0875,Ear infructescence position,Kernel & Ear Yield,Chr09,74.70,73.20,76.20,3.00,2,6,,Low
+ZmMQTL_Chr09_0876,Ear infructescence position,Kernel & Ear Yield,Chr09,76.46,74.96,77.96,3.00,2,2,,Low
+ZmMQTL_Chr09_0877,Ear infructescence position,Kernel & Ear Yield,Chr09,83.35,81.85,84.85,3.00,3,3,,Moderate
+ZmMQTL_Chr09_0878,Ear infructescence position,Kernel & Ear Yield,Chr09,86.65,85.15,88.15,3.00,3,9,,Moderate
+ZmMQTL_Chr09_0879,Ear infructescence position,Kernel & Ear Yield,Chr09,91.48,89.98,92.98,3.00,2,18,,Low
+ZmMQTL_Chr09_0880,Ear infructescence position,Kernel & Ear Yield,Chr09,97.32,95.82,98.82,3.00,4,6,,High
+ZmMQTL_Chr09_0881,Ear infructescence position,Kernel & Ear Yield,Chr09,101.91,100.41,103.41,3.00,2,17,,Low
+ZmMQTL_Chr09_0882,Ear infructescence position,Kernel & Ear Yield,Chr09,106.51,105.01,108.01,3.00,2,14,,Low
+ZmMQTL_Chr09_0883,Ear infructescence position,Kernel & Ear Yield,Chr09,111.35,109.85,112.85,3.00,2,6,,Low
+ZmMQTL_Chr09_0884,Ear infructescence position,Kernel & Ear Yield,Chr09,117.79,116.29,119.29,3.00,3,12,,Moderate
+ZmMQTL_Chr09_0885,Ear infructescence position,Kernel & Ear Yield,Chr09,121.85,120.35,123.35,3.00,3,17,,Moderate
+ZmMQTL_Chr09_0886,Ear infructescence position,Kernel & Ear Yield,Chr09,127.47,125.97,128.97,3.00,2,4,,Low
+ZmMQTL_Chr09_0887,Ear infructescence position,Kernel & Ear Yield,Chr09,138.39,136.89,139.89,3.00,2,13,,Low
+ZmMQTL_Chr09_0888,Ear infructescence position,Kernel & Ear Yield,Chr09,143.98,142.48,145.48,3.00,2,13,,Low
+ZmMQTL_Chr09_0889,Ear infructescence position,Kernel & Ear Yield,Chr09,147.70,146.20,149.20,3.00,2,13,,Low
+ZmMQTL_Chr09_0890,Ear infructescence position,Kernel & Ear Yield,Chr09,152.30,150.80,153.80,3.00,3,9,,Moderate
+ZmMQTL_Chr10_0891,Ear infructescence position,Kernel & Ear Yield,Chr10,1.52,0.02,3.02,3.00,3,6,ZmNAC111,Moderate
+ZmMQTL_Chr10_0892,Ear infructescence position,Kernel & Ear Yield,Chr10,8.77,7.27,10.27,3.00,3,27,,Moderate
+ZmMQTL_Chr10_0893,Ear infructescence position,Kernel & Ear Yield,Chr10,11.24,9.74,12.74,3.00,2,9,,Low
+ZmMQTL_Chr10_0894,Ear infructescence position,Kernel & Ear Yield,Chr10,22.95,21.45,24.45,3.00,2,2,,Low
+ZmMQTL_Chr10_0895,Ear infructescence position,Kernel & Ear Yield,Chr10,26.25,24.75,27.75,3.00,4,9,,High
+ZmMQTL_Chr10_0896,Ear infructescence position,Kernel & Ear Yield,Chr10,38.93,37.43,40.43,3.00,2,10,,Low
+ZmMQTL_Chr10_0897,Ear infructescence position,Kernel & Ear Yield,Chr10,58.82,57.32,60.32,3.00,2,6,,Low
+ZmMQTL_Chr10_0898,Ear infructescence position,Kernel & Ear Yield,Chr10,61.32,59.82,62.82,3.00,2,12,,Low
+ZmMQTL_Chr10_0899,Ear infructescence position,Kernel & Ear Yield,Chr10,67.15,65.65,68.65,3.00,2,4,,Low
+ZmMQTL_Chr10_0900,Ear infructescence position,Kernel & Ear Yield,Chr10,74.11,72.61,75.61,3.00,2,6,,Low
+ZmMQTL_Chr10_0901,Ear infructescence position,Kernel & Ear Yield,Chr10,76.13,74.63,77.63,3.00,2,6,,Low
+ZmMQTL_Chr10_0902,Ear infructescence position,Kernel & Ear Yield,Chr10,81.49,79.99,82.99,3.00,2,17,,Low
+ZmMQTL_Chr10_0903,Ear infructescence position,Kernel & Ear Yield,Chr10,88.00,86.50,89.50,3.00,2,24,,Low
+ZmMQTL_Chr10_0904,Ear infructescence position,Kernel & Ear Yield,Chr10,93.28,91.78,94.78,3.00,2,16,ZmCCT10,Low
+ZmMQTL_Chr10_0905,Ear infructescence position,Kernel & Ear Yield,Chr10,100.04,98.54,101.54,3.00,2,3,,Low
+ZmMQTL_Chr10_0906,Ear infructescence position,Kernel & Ear Yield,Chr10,114.03,112.53,115.53,3.00,2,4,,Low
+ZmMQTL_Chr10_0907,Ear infructescence position,Kernel & Ear Yield,Chr10,117.02,115.52,118.52,3.00,2,6,,Low
+ZmMQTL_Chr10_0908,Ear infructescence position,Kernel & Ear Yield,Chr10,123.96,122.46,125.46,3.00,3,5,,Moderate
+ZmMQTL_Chr10_0909,Ear infructescence position,Kernel & Ear Yield,Chr10,127.93,126.43,129.43,3.00,3,15,,Moderate
+ZmMQTL_Chr10_0910,Ear infructescence position,Kernel & Ear Yield,Chr10,133.45,131.95,134.95,3.00,3,31,,Moderate
+ZmMQTL_Chr10_0911,Ear infructescence position,Kernel & Ear Yield,Chr10,138.70,137.20,140.20,3.00,4,56,,High
+ZmMQTL_Chr10_0912,Ear infructescence position,Kernel & Ear Yield,Chr10,142.35,140.85,143.85,3.00,5,27,crtRB1,High
+ZmMQTL_Chr10_0913,Ear infructescence position,Kernel & Ear Yield,Chr10,147.47,145.97,148.97,3.00,5,48,,High
+ZmMQTL_Chr10_0914,Ear infructescence position,Kernel & Ear Yield,Chr10,150.20,148.70,151.70,3.00,2,2,,Low
+ZmMQTL_Chr01_0915,Ear length,Kernel & Ear Yield,Chr01,23.23,21.73,24.73,3.00,2,2,,Low
+ZmMQTL_Chr01_0916,Ear length,Kernel & Ear Yield,Chr01,27.41,25.91,28.91,3.00,3,7,,Moderate
+ZmMQTL_Chr01_0917,Ear length,Kernel & Ear Yield,Chr01,38.05,36.55,39.55,3.00,2,2,,Low
+ZmMQTL_Chr02_0918,Ear length,Kernel & Ear Yield,Chr02,1.95,0.45,3.45,3.00,3,3,,Moderate
+ZmMQTL_Chr02_0919,Ear length,Kernel & Ear Yield,Chr02,7.43,5.93,8.93,3.00,2,2,,Low
+ZmMQTL_Chr02_0920,Ear length,Kernel & Ear Yield,Chr02,137.14,135.64,138.64,3.00,2,2,,Low
+ZmMQTL_Chr02_0921,Ear length,Kernel & Ear Yield,Chr02,192.03,190.53,193.53,3.00,2,2,,Low
+ZmMQTL_Chr02_0922,Ear length,Kernel & Ear Yield,Chr02,217.24,215.74,218.74,3.00,2,2,,Low
+ZmMQTL_Chr03_0923,Ear length,Kernel & Ear Yield,Chr03,22.15,20.65,23.65,3.00,2,2,,Low
+ZmMQTL_Chr03_0924,Ear length,Kernel & Ear Yield,Chr03,233.22,231.72,234.72,3.00,2,3,,Low
+ZmMQTL_Chr04_0925,Ear length,Kernel & Ear Yield,Chr04,173.98,172.48,175.48,3.00,3,3,,Moderate
+ZmMQTL_Chr04_0926,Ear length,Kernel & Ear Yield,Chr04,175.74,174.24,177.24,3.00,2,2,,Low
+ZmMQTL_Chr05_0927,Ear length,Kernel & Ear Yield,Chr05,4.35,2.85,5.85,3.00,2,2,,Low
+ZmMQTL_Chr05_0928,Ear length,Kernel & Ear Yield,Chr05,6.65,5.15,8.15,3.00,2,3,,Low
+ZmMQTL_Chr05_0929,Ear length,Kernel & Ear Yield,Chr05,14.09,12.59,15.59,3.00,2,2,,Low
+ZmMQTL_Chr06_0930,Ear length,Kernel & Ear Yield,Chr06,136.20,134.70,137.70,3.00,2,3,,Low
+ZmMQTL_Chr07_0931,Ear length,Kernel & Ear Yield,Chr07,8.18,6.68,9.68,3.00,2,2,,Low
+ZmMQTL_Chr07_0932,Ear length,Kernel & Ear Yield,Chr07,35.56,34.06,37.06,3.00,2,2,,Low
+ZmMQTL_Chr08_0933,Ear length,Kernel & Ear Yield,Chr08,106.44,104.94,107.94,3.00,2,2,,Low
+ZmMQTL_Chr08_0934,Ear length,Kernel & Ear Yield,Chr08,122.01,120.51,123.51,3.00,2,2,,Low
+ZmMQTL_Chr09_0935,Ear length,Kernel & Ear Yield,Chr09,154.64,153.14,156.14,3.00,2,2,,Low
+ZmMQTL_Chr01_0936,Ear weight,Kernel & Ear Yield,Chr01,92.61,91.11,94.11,3.00,2,2,,Low
+ZmMQTL_Chr01_0937,Ear weight,Kernel & Ear Yield,Chr01,246.02,244.52,247.52,3.00,2,2,,Low
+ZmMQTL_Chr02_0938,Ear weight,Kernel & Ear Yield,Chr02,1.85,0.35,3.35,3.00,2,2,,Low
+ZmMQTL_Chr02_0939,Ear weight,Kernel & Ear Yield,Chr02,32.67,31.17,34.17,3.00,2,2,,Low
+ZmMQTL_Chr03_0940,Ear weight,Kernel & Ear Yield,Chr03,126.53,125.03,128.03,3.00,2,2,,Low
+ZmMQTL_Chr03_0941,Ear weight,Kernel & Ear Yield,Chr03,167.55,166.05,169.05,3.00,2,2,,Low
+ZmMQTL_Chr03_0942,Ear weight,Kernel & Ear Yield,Chr03,201.24,199.74,202.74,3.00,3,3,,Moderate
+ZmMQTL_Chr05_0943,Ear weight,Kernel & Ear Yield,Chr05,13.71,12.21,15.21,3.00,2,2,,Low
+ZmMQTL_Chr05_0944,Ear weight,Kernel & Ear Yield,Chr05,217.39,215.89,218.89,3.00,2,2,,Low
+ZmMQTL_Chr06_0945,Ear weight,Kernel & Ear Yield,Chr06,137.05,135.55,138.55,3.00,2,2,,Low
+ZmMQTL_Chr07_0946,Ear weight,Kernel & Ear Yield,Chr07,176.76,175.26,178.26,3.00,2,2,,Low
+ZmMQTL_Chr08_0947,Ear weight,Kernel & Ear Yield,Chr08,106.19,104.69,107.69,3.00,2,2,,Low
+ZmMQTL_Chr09_0948,Ear weight,Kernel & Ear Yield,Chr09,1.40,0.00,2.90,2.90,2,2,,Low
+ZmMQTL_Chr01_0949,Fusarium ear rot severity trait,Kernel & Ear Yield,Chr01,11.15,9.65,12.65,3.00,2,2,,Low
+ZmMQTL_Chr05_0950,Fusarium ear rot severity trait,Kernel & Ear Yield,Chr05,16.38,14.88,17.88,3.00,2,2,D9,Low
+ZmMQTL_Chr01_0951,Fusarium verticillioides seed rot resistance,Biotic Stress Resistance,Chr01,41.25,39.75,42.75,3.00,2,12,,Low
+ZmMQTL_Chr07_0952,Fusarium verticillioides seed rot resistance,Biotic Stress Resistance,Chr07,136.13,134.63,137.63,3.00,2,2,,Low
+ZmMQTL_Chr05_0953,Germination rate,Agronomic & Physiological,Chr05,222.27,220.77,223.77,3.00,2,2,,Low
+ZmMQTL_Chr01_0954,Grain length,Kernel & Ear Yield,Chr01,232.35,230.85,233.85,3.00,2,3,,Low
+ZmMQTL_Chr06_0955,Grain length,Kernel & Ear Yield,Chr06,157.06,155.56,158.56,3.00,2,2,,Low
+ZmMQTL_Chr01_0956,Grain oil content,Kernel & Ear Yield,Chr01,17.35,15.85,18.85,3.00,2,4,,Low
+ZmMQTL_Chr01_0957,Grain oil content,Kernel & Ear Yield,Chr01,172.83,171.33,174.33,3.00,2,2,,Low
+ZmMQTL_Chr01_0958,Grain oil content,Kernel & Ear Yield,Chr01,252.14,250.64,253.64,3.00,2,2,,Low
+ZmMQTL_Chr02_0959,Grain oil content,Kernel & Ear Yield,Chr02,56.42,54.92,57.92,3.00,2,2,,Low
+ZmMQTL_Chr02_0960,Grain oil content,Kernel & Ear Yield,Chr02,154.11,152.61,155.61,3.00,2,2,,Low
+ZmMQTL_Chr03_0961,Grain oil content,Kernel & Ear Yield,Chr03,169.31,167.81,170.81,3.00,2,2,,Low
+ZmMQTL_Chr03_0962,Grain oil content,Kernel & Ear Yield,Chr03,170.09,168.59,171.59,3.00,2,2,,Low
+ZmMQTL_Chr03_0963,Grain oil content,Kernel & Ear Yield,Chr03,180.96,179.46,182.46,3.00,2,2,lg2,Low
+ZmMQTL_Chr04_0964,Grain oil content,Kernel & Ear Yield,Chr04,7.41,5.91,8.91,3.00,2,2,,Low
+ZmMQTL_Chr04_0965,Grain oil content,Kernel & Ear Yield,Chr04,34.38,32.88,35.88,3.00,2,3,,Low
+ZmMQTL_Chr04_0966,Grain oil content,Kernel & Ear Yield,Chr04,168.77,167.27,170.27,3.00,2,4,,Low
+ZmMQTL_Chr04_0967,Grain oil content,Kernel & Ear Yield,Chr04,232.99,231.49,234.49,3.00,2,2,,Low
+ZmMQTL_Chr04_0968,Grain oil content,Kernel & Ear Yield,Chr04,241.44,239.94,242.94,3.00,2,2,,Low
+ZmMQTL_Chr05_0969,Grain oil content,Kernel & Ear Yield,Chr05,16.30,14.80,17.80,3.00,2,4,D9,Low
+ZmMQTL_Chr05_0970,Grain oil content,Kernel & Ear Yield,Chr05,26.17,24.67,27.67,3.00,2,2,,Low
+ZmMQTL_Chr06_0971,Grain oil content,Kernel & Ear Yield,Chr06,108.21,106.71,109.71,3.00,2,2,,Low
+ZmMQTL_Chr07_0972,Grain oil content,Kernel & Ear Yield,Chr07,112.56,111.06,114.06,3.00,2,2,,Low
+ZmMQTL_Chr08_0973,Grain oil content,Kernel & Ear Yield,Chr08,22.31,20.81,23.81,3.00,2,2,,Low
+ZmMQTL_Chr08_0974,Grain oil content,Kernel & Ear Yield,Chr08,39.63,38.13,41.13,3.00,2,2,,Low
+ZmMQTL_Chr08_0975,Grain oil content,Kernel & Ear Yield,Chr08,102.99,101.49,104.49,3.00,2,2,,Low
+ZmMQTL_Chr10_0976,Grain oil content,Kernel & Ear Yield,Chr10,16.69,15.19,18.19,3.00,2,2,,Low
+ZmMQTL_Chr10_0977,Grain oil content,Kernel & Ear Yield,Chr10,27.12,25.62,28.62,3.00,2,2,,Low
+ZmMQTL_Chr10_0978,Grain oil content,Kernel & Ear Yield,Chr10,117.96,116.46,119.46,3.00,2,2,,Low
+ZmMQTL_Chr01_0979,Grain thickness,Kernel & Ear Yield,Chr01,73.64,72.14,75.14,3.00,2,2,,Low
+ZmMQTL_Chr01_0980,Grain thickness,Kernel & Ear Yield,Chr01,232.14,230.64,233.64,3.00,2,4,,Low
+ZmMQTL_Chr03_0981,Grain thickness,Kernel & Ear Yield,Chr03,42.67,41.17,44.17,3.00,2,3,,Low
+ZmMQTL_Chr06_0982,Grain thickness,Kernel & Ear Yield,Chr06,163.93,162.43,165.43,3.00,2,3,,Low
+ZmMQTL_Chr08_0983,Grain thickness,Kernel & Ear Yield,Chr08,133.01,131.51,134.51,3.00,2,2,,Low
+ZmMQTL_Chr10_0984,Grain thickness,Kernel & Ear Yield,Chr10,21.85,20.35,23.35,3.00,2,2,,Low
+ZmMQTL_Chr01_0985,Grain width,Kernel & Ear Yield,Chr01,51.44,49.94,52.94,3.00,2,2,,Low
+ZmMQTL_Chr02_0986,Grain width,Kernel & Ear Yield,Chr02,232.12,230.62,233.62,3.00,2,2,,Low
+ZmMQTL_Chr09_0987,Grain width,Kernel & Ear Yield,Chr09,17.73,16.23,19.23,3.00,2,2,,Low
+ZmMQTL_Chr05_0988,Grain yield per plant,Kernel & Ear Yield,Chr05,11.65,10.15,13.15,3.00,2,2,,Low
+ZmMQTL_Chr01_0989,Grain yield trait,Kernel & Ear Yield,Chr01,3.10,1.60,4.60,3.00,2,3,,Low
+ZmMQTL_Chr01_0990,Grain yield trait,Kernel & Ear Yield,Chr01,8.68,7.18,10.18,3.00,3,3,,Moderate
+ZmMQTL_Chr01_0991,Grain yield trait,Kernel & Ear Yield,Chr01,202.99,201.49,204.49,3.00,2,9,,Low
+ZmMQTL_Chr01_0992,Grain yield trait,Kernel & Ear Yield,Chr01,207.16,205.66,208.66,3.00,2,2,,Low
+ZmMQTL_Chr01_0993,Grain yield trait,Kernel & Ear Yield,Chr01,304.45,302.95,305.95,3.00,2,2,,Low
+ZmMQTL_Chr02_0994,Grain yield trait,Kernel & Ear Yield,Chr02,221.37,219.87,222.87,3.00,2,2,,Low
+ZmMQTL_Chr03_0995,Grain yield trait,Kernel & Ear Yield,Chr03,141.68,140.18,143.18,3.00,2,2,,Low
+ZmMQTL_Chr03_0996,Grain yield trait,Kernel & Ear Yield,Chr03,183.36,181.86,184.86,3.00,2,2,,Low
+ZmMQTL_Chr03_0997,Grain yield trait,Kernel & Ear Yield,Chr03,189.33,187.83,190.83,3.00,2,2,,Low
+ZmMQTL_Chr03_0998,Grain yield trait,Kernel & Ear Yield,Chr03,203.14,201.64,204.64,3.00,2,2,,Low
+ZmMQTL_Chr03_0999,Grain yield trait,Kernel & Ear Yield,Chr03,231.00,229.50,232.50,3.00,2,3,,Low
+ZmMQTL_Chr04_1000,Grain yield trait,Kernel & Ear Yield,Chr04,178.22,176.72,179.72,3.00,2,2,,Low
+ZmMQTL_Chr05_1001,Grain yield trait,Kernel & Ear Yield,Chr05,213.82,212.32,215.32,3.00,2,3,,Low
+ZmMQTL_Chr07_1002,Grain yield trait,Kernel & Ear Yield,Chr07,158.16,156.66,159.66,3.00,2,2,,Low
+ZmMQTL_Chr07_1003,Grain yield trait,Kernel & Ear Yield,Chr07,171.49,169.99,172.99,3.00,3,3,,Moderate
+ZmMQTL_Chr08_1004,Grain yield trait,Kernel & Ear Yield,Chr08,177.50,176.00,179.00,3.00,2,2,,Low
+ZmMQTL_Chr09_1005,Grain yield trait,Kernel & Ear Yield,Chr09,6.26,4.76,7.76,3.00,2,2,,Low
+ZmMQTL_Chr10_1006,Grain yield trait,Kernel & Ear Yield,Chr10,1.58,0.08,3.08,3.00,2,6,ZmNAC111,Low
+ZmMQTL_Chr10_1007,Grain yield trait,Kernel & Ear Yield,Chr10,10.57,9.07,12.07,3.00,2,2,,Low
+ZmMQTL_Chr10_1008,Grain yield trait,Kernel & Ear Yield,Chr10,148.18,146.68,149.68,3.00,2,2,,Low
+ZmMQTL_Chr06_1009,Gray leaf spot severity trait,Leaf & Canopy Architecture,Chr06,168.40,166.90,169.90,3.00,2,2,,Low
+ZmMQTL_Chr01_1010,Head smut severity trait,Biotic Stress Resistance,Chr01,32.60,31.10,34.10,3.00,2,2,,Low
+ZmMQTL_Chr02_1011,Head smut severity trait,Biotic Stress Resistance,Chr02,238.76,237.26,240.26,3.00,2,8,,Low
+ZmMQTL_Chr04_1012,Head smut severity trait,Biotic Stress Resistance,Chr04,217.85,216.35,219.35,3.00,2,2,,Low
+ZmMQTL_Chr08_1013,Head smut severity trait,Biotic Stress Resistance,Chr08,143.00,141.50,144.50,3.00,2,5,,Low
+ZmMQTL_Chr03_1014,Kernel number per row,Kernel & Ear Yield,Chr03,218.21,216.71,219.71,3.00,2,2,,Low
+ZmMQTL_Chr05_1015,Kernel number per row,Kernel & Ear Yield,Chr05,12.66,11.16,14.16,3.00,2,2,,Low
+ZmMQTL_Chr06_1016,Kernel number per row,Kernel & Ear Yield,Chr06,153.31,151.81,154.81,3.00,2,2,,Low
+ZmMQTL_Chr07_1017,Kernel number per row,Kernel & Ear Yield,Chr07,163.42,161.92,164.92,3.00,2,2,,Low
+ZmMQTL_Chr01_1018,Kernel row number per ear,Kernel & Ear Yield,Chr01,11.64,10.14,13.14,3.00,3,3,,Moderate
+ZmMQTL_Chr01_1019,Kernel row number per ear,Kernel & Ear Yield,Chr01,49.18,47.68,50.68,3.00,2,2,,Low
+ZmMQTL_Chr01_1020,Kernel row number per ear,Kernel & Ear Yield,Chr01,52.78,51.28,54.28,3.00,2,5,,Low
+ZmMQTL_Chr01_1021,Kernel row number per ear,Kernel & Ear Yield,Chr01,63.54,62.04,65.04,3.00,2,2,,Low
+ZmMQTL_Chr01_1022,Kernel row number per ear,Kernel & Ear Yield,Chr01,179.47,177.97,180.97,3.00,2,2,,Low
+ZmMQTL_Chr01_1023,Kernel row number per ear,Kernel & Ear Yield,Chr01,208.57,207.07,210.07,3.00,2,4,,Low
+ZmMQTL_Chr01_1024,Kernel row number per ear,Kernel & Ear Yield,Chr01,212.66,211.16,214.16,3.00,2,2,,Low
+ZmMQTL_Chr01_1025,Kernel row number per ear,Kernel & Ear Yield,Chr01,269.40,267.90,270.90,3.00,2,2,,Low
+ZmMQTL_Chr01_1026,Kernel row number per ear,Kernel & Ear Yield,Chr01,271.97,270.47,273.47,3.00,3,3,tb1,Moderate
+ZmMQTL_Chr01_1027,Kernel row number per ear,Kernel & Ear Yield,Chr01,277.00,275.50,278.50,3.00,2,2,,Low
+ZmMQTL_Chr01_1028,Kernel row number per ear,Kernel & Ear Yield,Chr01,282.44,280.94,283.94,3.00,2,2,,Low
+ZmMQTL_Chr01_1029,Kernel row number per ear,Kernel & Ear Yield,Chr01,286.64,285.14,288.14,3.00,4,4,,High
+ZmMQTL_Chr01_1030,Kernel row number per ear,Kernel & Ear Yield,Chr01,298.76,297.26,300.26,3.00,2,4,,Low
+ZmMQTL_Chr01_1031,Kernel row number per ear,Kernel & Ear Yield,Chr01,302.98,301.48,304.48,3.00,3,7,,Moderate
+ZmMQTL_Chr02_1032,Kernel row number per ear,Kernel & Ear Yield,Chr02,2.56,1.06,4.06,3.00,2,2,,Low
+ZmMQTL_Chr02_1033,Kernel row number per ear,Kernel & Ear Yield,Chr02,7.48,5.98,8.98,3.00,2,2,,Low
+ZmMQTL_Chr02_1034,Kernel row number per ear,Kernel & Ear Yield,Chr02,13.19,11.69,14.69,3.00,3,5,lg1,Moderate
+ZmMQTL_Chr02_1035,Kernel row number per ear,Kernel & Ear Yield,Chr02,26.11,24.61,27.61,3.00,2,4,,Low
+ZmMQTL_Chr02_1036,Kernel row number per ear,Kernel & Ear Yield,Chr02,46.21,44.71,47.71,3.00,2,4,,Low
+ZmMQTL_Chr02_1037,Kernel row number per ear,Kernel & Ear Yield,Chr02,54.62,53.12,56.12,3.00,2,3,,Low
+ZmMQTL_Chr02_1038,Kernel row number per ear,Kernel & Ear Yield,Chr02,57.54,56.04,59.04,3.00,3,3,,Moderate
+ZmMQTL_Chr02_1039,Kernel row number per ear,Kernel & Ear Yield,Chr02,215.86,214.36,217.36,3.00,2,5,,Low
+ZmMQTL_Chr02_1040,Kernel row number per ear,Kernel & Ear Yield,Chr02,236.43,234.93,237.93,3.00,2,10,,Low
+ZmMQTL_Chr03_1041,Kernel row number per ear,Kernel & Ear Yield,Chr03,18.35,16.85,19.85,3.00,3,4,,Moderate
+ZmMQTL_Chr03_1042,Kernel row number per ear,Kernel & Ear Yield,Chr03,135.53,134.03,137.03,3.00,2,2,,Low
+ZmMQTL_Chr03_1043,Kernel row number per ear,Kernel & Ear Yield,Chr03,168.52,167.02,170.02,3.00,2,3,,Low
+ZmMQTL_Chr03_1044,Kernel row number per ear,Kernel & Ear Yield,Chr03,172.48,170.98,173.98,3.00,3,4,,Moderate
+ZmMQTL_Chr03_1045,Kernel row number per ear,Kernel & Ear Yield,Chr03,180.76,179.26,182.26,3.00,2,2,lg2,Low
+ZmMQTL_Chr03_1046,Kernel row number per ear,Kernel & Ear Yield,Chr03,187.08,185.58,188.58,3.00,2,2,,Low
+ZmMQTL_Chr03_1047,Kernel row number per ear,Kernel & Ear Yield,Chr03,193.14,191.64,194.64,3.00,3,3,,Moderate
+ZmMQTL_Chr03_1048,Kernel row number per ear,Kernel & Ear Yield,Chr03,203.63,202.13,205.13,3.00,2,2,,Low
+ZmMQTL_Chr03_1049,Kernel row number per ear,Kernel & Ear Yield,Chr03,221.80,220.30,223.30,3.00,3,5,,Moderate
+ZmMQTL_Chr04_1050,Kernel row number per ear,Kernel & Ear Yield,Chr04,3.43,1.93,4.93,3.00,3,7,,Moderate
+ZmMQTL_Chr04_1051,Kernel row number per ear,Kernel & Ear Yield,Chr04,7.66,6.16,9.16,3.00,2,5,,Low
+ZmMQTL_Chr04_1052,Kernel row number per ear,Kernel & Ear Yield,Chr04,13.33,11.83,14.83,3.00,2,2,,Low
+ZmMQTL_Chr04_1053,Kernel row number per ear,Kernel & Ear Yield,Chr04,37.95,36.45,39.45,3.00,2,2,,Low
+ZmMQTL_Chr04_1054,Kernel row number per ear,Kernel & Ear Yield,Chr04,70.61,69.11,72.11,3.00,2,2,ub3,Low
+ZmMQTL_Chr04_1055,Kernel row number per ear,Kernel & Ear Yield,Chr04,87.07,85.57,88.57,3.00,3,3,,Moderate
+ZmMQTL_Chr04_1056,Kernel row number per ear,Kernel & Ear Yield,Chr04,137.77,136.27,139.27,3.00,4,4,,High
+ZmMQTL_Chr04_1057,Kernel row number per ear,Kernel & Ear Yield,Chr04,147.30,145.80,148.80,3.00,3,4,,Moderate
+ZmMQTL_Chr04_1058,Kernel row number per ear,Kernel & Ear Yield,Chr04,197.30,195.80,198.80,3.00,2,2,,Low
+ZmMQTL_Chr04_1059,Kernel row number per ear,Kernel & Ear Yield,Chr04,203.55,202.05,205.05,3.00,5,21,,High
+ZmMQTL_Chr04_1060,Kernel row number per ear,Kernel & Ear Yield,Chr04,233.36,231.86,234.86,3.00,4,6,,High
+ZmMQTL_Chr04_1061,Kernel row number per ear,Kernel & Ear Yield,Chr04,241.47,239.97,242.97,3.00,3,8,,Moderate
+ZmMQTL_Chr05_1062,Kernel row number per ear,Kernel & Ear Yield,Chr05,4.79,3.29,6.29,3.00,2,2,,Low
+ZmMQTL_Chr05_1063,Kernel row number per ear,Kernel & Ear Yield,Chr05,6.92,5.42,8.42,3.00,2,8,,Low
+ZmMQTL_Chr05_1064,Kernel row number per ear,Kernel & Ear Yield,Chr05,13.60,12.10,15.10,3.00,2,2,,Low
+ZmMQTL_Chr05_1065,Kernel row number per ear,Kernel & Ear Yield,Chr05,16.13,14.63,17.63,3.00,2,5,D9,Low
+ZmMQTL_Chr05_1066,Kernel row number per ear,Kernel & Ear Yield,Chr05,44.61,43.11,46.11,3.00,2,2,,Low
+ZmMQTL_Chr05_1067,Kernel row number per ear,Kernel & Ear Yield,Chr05,63.23,61.73,64.73,3.00,2,3,,Low
+ZmMQTL_Chr05_1068,Kernel row number per ear,Kernel & Ear Yield,Chr05,146.76,145.26,148.26,3.00,2,4,,Low
+ZmMQTL_Chr05_1069,Kernel row number per ear,Kernel & Ear Yield,Chr05,187.40,185.90,188.90,3.00,2,2,,Low
+ZmMQTL_Chr05_1070,Kernel row number per ear,Kernel & Ear Yield,Chr05,207.46,205.96,208.96,3.00,2,2,,Low
+ZmMQTL_Chr05_1071,Kernel row number per ear,Kernel & Ear Yield,Chr05,213.50,212.00,215.00,3.00,2,3,,Low
+ZmMQTL_Chr06_1072,Kernel row number per ear,Kernel & Ear Yield,Chr06,119.55,118.05,121.05,3.00,2,3,,Low
+ZmMQTL_Chr06_1073,Kernel row number per ear,Kernel & Ear Yield,Chr06,162.80,161.30,164.30,3.00,2,3,,Low
+ZmMQTL_Chr06_1074,Kernel row number per ear,Kernel & Ear Yield,Chr06,172.21,170.71,173.71,3.00,2,3,,Low
+ZmMQTL_Chr07_1075,Kernel row number per ear,Kernel & Ear Yield,Chr07,124.69,123.19,126.19,3.00,2,4,,Low
+ZmMQTL_Chr07_1076,Kernel row number per ear,Kernel & Ear Yield,Chr07,173.09,171.59,174.59,3.00,2,6,,Low
+ZmMQTL_Chr08_1077,Kernel row number per ear,Kernel & Ear Yield,Chr08,137.75,136.25,139.25,3.00,2,2,,Low
+ZmMQTL_Chr08_1078,Kernel row number per ear,Kernel & Ear Yield,Chr08,168.28,166.78,169.78,3.00,2,3,,Low
+ZmMQTL_Chr08_1079,Kernel row number per ear,Kernel & Ear Yield,Chr08,173.61,172.11,175.11,3.00,3,8,,Moderate
+ZmMQTL_Chr09_1080,Kernel row number per ear,Kernel & Ear Yield,Chr09,3.92,2.42,5.42,3.00,2,5,,Low
+ZmMQTL_Chr09_1081,Kernel row number per ear,Kernel & Ear Yield,Chr09,44.29,42.79,45.79,3.00,2,2,,Low
+ZmMQTL_Chr09_1082,Kernel row number per ear,Kernel & Ear Yield,Chr09,48.51,47.01,50.01,3.00,2,2,,Low
+ZmMQTL_Chr09_1083,Kernel row number per ear,Kernel & Ear Yield,Chr09,111.08,109.58,112.58,3.00,2,2,,Low
+ZmMQTL_Chr09_1084,Kernel row number per ear,Kernel & Ear Yield,Chr09,127.04,125.54,128.54,3.00,2,2,,Low
+ZmMQTL_Chr09_1085,Kernel row number per ear,Kernel & Ear Yield,Chr09,149.77,148.27,151.27,3.00,2,3,,Low
+ZmMQTL_Chr09_1086,Kernel row number per ear,Kernel & Ear Yield,Chr09,150.53,149.03,152.03,3.00,2,3,,Low
+ZmMQTL_Chr10_1087,Kernel row number per ear,Kernel & Ear Yield,Chr10,8.10,6.60,9.60,3.00,2,2,,Low
+ZmMQTL_Chr10_1088,Kernel row number per ear,Kernel & Ear Yield,Chr10,17.19,15.69,18.69,3.00,3,4,,Moderate
+ZmMQTL_Chr10_1089,Kernel row number per ear,Kernel & Ear Yield,Chr10,128.66,127.16,130.16,3.00,2,4,,Low
+ZmMQTL_Chr10_1090,Kernel row number per ear,Kernel & Ear Yield,Chr10,134.52,133.02,136.02,3.00,2,5,,Low
+ZmMQTL_Chr10_1091,Kernel row number per ear,Kernel & Ear Yield,Chr10,138.50,137.00,140.00,3.00,2,3,,Low
+ZmMQTL_Chr10_1092,Kernel row number per ear,Kernel & Ear Yield,Chr10,143.27,141.77,144.77,3.00,4,6,,High
+ZmMQTL_Chr09_1093,Leaf angle,Leaf & Canopy Architecture,Chr09,138.57,137.07,140.07,3.00,2,2,,Low
+ZmMQTL_Chr09_1094,Leaf angle,Leaf & Canopy Architecture,Chr09,145.61,144.11,147.11,3.00,2,2,,Low
+ZmMQTL_Chr01_1095,Leaf length,Kernel & Ear Yield,Chr01,17.93,16.43,19.43,3.00,2,2,,Low
+ZmMQTL_Chr01_1096,Leaf length,Kernel & Ear Yield,Chr01,30.94,29.44,32.44,3.00,2,3,,Low
+ZmMQTL_Chr01_1097,Leaf length,Kernel & Ear Yield,Chr01,51.90,50.40,53.40,3.00,2,5,,Low
+ZmMQTL_Chr01_1098,Leaf length,Kernel & Ear Yield,Chr01,191.42,189.92,192.92,3.00,2,4,,Low
+ZmMQTL_Chr01_1099,Leaf length,Kernel & Ear Yield,Chr01,233.65,232.15,235.15,3.00,2,2,,Low
+ZmMQTL_Chr01_1100,Leaf length,Kernel & Ear Yield,Chr01,257.94,256.44,259.44,3.00,4,8,,High
+ZmMQTL_Chr01_1101,Leaf length,Kernel & Ear Yield,Chr01,287.90,286.40,289.40,3.00,2,2,,Low
+ZmMQTL_Chr02_1102,Leaf length,Kernel & Ear Yield,Chr02,2.73,1.23,4.23,3.00,3,6,,Moderate
+ZmMQTL_Chr02_1103,Leaf length,Kernel & Ear Yield,Chr02,8.65,7.15,10.15,3.00,2,2,,Low
+ZmMQTL_Chr02_1104,Leaf length,Kernel & Ear Yield,Chr02,11.44,9.94,12.94,3.00,2,4,lg1,Low
+ZmMQTL_Chr02_1105,Leaf length,Kernel & Ear Yield,Chr02,214.12,212.62,215.62,3.00,2,5,,Low
+ZmMQTL_Chr02_1106,Leaf length,Kernel & Ear Yield,Chr02,239.27,237.77,240.77,3.00,2,5,,Low
+ZmMQTL_Chr03_1107,Leaf length,Kernel & Ear Yield,Chr03,2.79,1.29,4.29,3.00,2,5,,Low
+ZmMQTL_Chr03_1108,Leaf length,Kernel & Ear Yield,Chr03,6.98,5.48,8.48,3.00,2,2,,Low
+ZmMQTL_Chr03_1109,Leaf length,Kernel & Ear Yield,Chr03,212.42,210.92,213.92,3.00,2,2,,Low
+ZmMQTL_Chr04_1110,Leaf length,Kernel & Ear Yield,Chr04,2.96,1.46,4.46,3.00,2,5,,Low
+ZmMQTL_Chr04_1111,Leaf length,Kernel & Ear Yield,Chr04,142.60,141.10,144.10,3.00,2,2,,Low
+ZmMQTL_Chr04_1112,Leaf length,Kernel & Ear Yield,Chr04,208.70,207.20,210.20,3.00,2,2,,Low
+ZmMQTL_Chr04_1113,Leaf length,Kernel & Ear Yield,Chr04,239.77,238.27,241.27,3.00,2,3,,Low
+ZmMQTL_Chr05_1114,Leaf length,Kernel & Ear Yield,Chr05,3.54,2.04,5.04,3.00,3,5,,Moderate
+ZmMQTL_Chr05_1115,Leaf length,Kernel & Ear Yield,Chr05,56.11,54.61,57.61,3.00,2,3,,Low
+ZmMQTL_Chr06_1116,Leaf length,Kernel & Ear Yield,Chr06,2.94,1.44,4.44,3.00,2,2,,Low
+ZmMQTL_Chr06_1117,Leaf length,Kernel & Ear Yield,Chr06,91.62,90.12,93.12,3.00,2,4,,Low
+ZmMQTL_Chr06_1118,Leaf length,Kernel & Ear Yield,Chr06,109.33,107.83,110.83,3.00,3,5,,Moderate
+ZmMQTL_Chr06_1119,Leaf length,Kernel & Ear Yield,Chr06,116.46,114.96,117.96,3.00,2,2,,Low
+ZmMQTL_Chr06_1120,Leaf length,Kernel & Ear Yield,Chr06,157.43,155.93,158.93,3.00,2,5,,Low
+ZmMQTL_Chr06_1121,Leaf length,Kernel & Ear Yield,Chr06,161.02,159.52,162.52,3.00,3,4,,Moderate
+ZmMQTL_Chr06_1122,Leaf length,Kernel & Ear Yield,Chr06,166.85,165.35,168.35,3.00,3,3,,Moderate
+ZmMQTL_Chr07_1123,Leaf length,Kernel & Ear Yield,Chr07,131.95,130.45,133.45,3.00,2,3,,Low
+ZmMQTL_Chr07_1124,Leaf length,Kernel & Ear Yield,Chr07,161.73,160.23,163.23,3.00,3,4,,Moderate
+ZmMQTL_Chr07_1125,Leaf length,Kernel & Ear Yield,Chr07,172.36,170.86,173.86,3.00,2,3,,Low
+ZmMQTL_Chr08_1126,Leaf length,Kernel & Ear Yield,Chr08,16.54,15.04,18.04,3.00,2,2,,Low
+ZmMQTL_Chr08_1127,Leaf length,Kernel & Ear Yield,Chr08,97.21,95.71,98.71,3.00,2,2,,Low
+ZmMQTL_Chr08_1128,Leaf length,Kernel & Ear Yield,Chr08,128.19,126.69,129.69,3.00,3,3,,Moderate
+ZmMQTL_Chr08_1129,Leaf length,Kernel & Ear Yield,Chr08,152.75,151.25,154.25,3.00,2,2,,Low
+ZmMQTL_Chr08_1130,Leaf length,Kernel & Ear Yield,Chr08,163.09,161.59,164.59,3.00,2,2,,Low
+ZmMQTL_Chr08_1131,Leaf length,Kernel & Ear Yield,Chr08,170.43,168.93,171.93,3.00,2,3,,Low
+ZmMQTL_Chr09_1132,Leaf length,Kernel & Ear Yield,Chr09,13.15,11.65,14.65,3.00,2,3,,Low
+ZmMQTL_Chr09_1133,Leaf length,Kernel & Ear Yield,Chr09,111.80,110.30,113.30,3.00,2,2,,Low
+ZmMQTL_Chr09_1134,Leaf length,Kernel & Ear Yield,Chr09,138.23,136.73,139.73,3.00,2,4,,Low
+ZmMQTL_Chr09_1135,Leaf length,Kernel & Ear Yield,Chr09,143.74,142.24,145.24,3.00,2,2,,Low
+ZmMQTL_Chr09_1136,Leaf length,Kernel & Ear Yield,Chr09,151.93,150.43,153.43,3.00,2,2,,Low
+ZmMQTL_Chr10_1137,Leaf length,Kernel & Ear Yield,Chr10,4.19,2.69,5.69,3.00,2,5,,Low
+ZmMQTL_Chr10_1138,Leaf length,Kernel & Ear Yield,Chr10,148.48,146.98,149.98,3.00,2,2,,Low
+ZmMQTL_Chr01_1139,Leaf number,Leaf & Canopy Architecture,Chr01,33.15,31.65,34.65,3.00,2,3,,Low
+ZmMQTL_Chr02_1140,Leaf number,Leaf & Canopy Architecture,Chr02,12.14,10.64,13.64,3.00,2,6,lg1,Low
+ZmMQTL_Chr02_1141,Leaf number,Leaf & Canopy Architecture,Chr02,26.94,25.44,28.44,3.00,2,2,,Low
+ZmMQTL_Chr04_1142,Leaf number,Leaf & Canopy Architecture,Chr04,203.18,201.68,204.68,3.00,2,2,,Low
+ZmMQTL_Chr05_1143,Leaf number,Leaf & Canopy Architecture,Chr05,2.36,0.86,3.86,3.00,3,3,,Moderate
+ZmMQTL_Chr05_1144,Leaf number,Leaf & Canopy Architecture,Chr05,10.53,9.03,12.03,3.00,2,2,,Low
+ZmMQTL_Chr05_1145,Leaf number,Leaf & Canopy Architecture,Chr05,22.40,20.90,23.90,3.00,2,2,,Low
+ZmMQTL_Chr05_1146,Leaf number,Leaf & Canopy Architecture,Chr05,175.18,173.68,176.68,3.00,2,2,,Low
+ZmMQTL_Chr07_1147,Leaf number,Leaf & Canopy Architecture,Chr07,8.02,6.52,9.52,3.00,2,2,,Low
+ZmMQTL_Chr08_1148,Leaf number,Leaf & Canopy Architecture,Chr08,12.77,11.27,14.27,3.00,2,2,,Low
+ZmMQTL_Chr08_1149,Leaf number,Leaf & Canopy Architecture,Chr08,128.58,127.08,130.08,3.00,2,2,,Low
+ZmMQTL_Chr09_1150,Leaf number,Leaf & Canopy Architecture,Chr09,146.37,144.87,147.87,3.00,2,2,,Low
+ZmMQTL_Chr10_1151,Leaf number,Leaf & Canopy Architecture,Chr10,3.46,1.96,4.96,3.00,2,2,ZmNAC111,Low
+ZmMQTL_Chr10_1152,Leaf number,Leaf & Canopy Architecture,Chr10,142.55,141.05,144.05,3.00,2,2,crtRB1,Low
+ZmMQTL_Chr08_1153,Leaf senescence trait,Leaf & Canopy Architecture,Chr08,159.65,158.15,161.15,3.00,2,3,,Low
+ZmMQTL_Chr01_1154,Leaf width,Leaf & Canopy Architecture,Chr01,17.83,16.33,19.33,3.00,3,7,,Moderate
+ZmMQTL_Chr01_1155,Leaf width,Leaf & Canopy Architecture,Chr01,22.05,20.55,23.55,3.00,2,2,,Low
+ZmMQTL_Chr01_1156,Leaf width,Leaf & Canopy Architecture,Chr01,26.92,25.42,28.42,3.00,3,6,,Moderate
+ZmMQTL_Chr01_1157,Leaf width,Leaf & Canopy Architecture,Chr01,56.19,54.69,57.69,3.00,2,2,,Low
+ZmMQTL_Chr01_1158,Leaf width,Leaf & Canopy Architecture,Chr01,151.77,150.27,153.27,3.00,2,4,,Low
+ZmMQTL_Chr01_1159,Leaf width,Leaf & Canopy Architecture,Chr01,198.60,197.10,200.10,3.00,3,5,ZmDREB2.7,Moderate
+ZmMQTL_Chr01_1160,Leaf width,Leaf & Canopy Architecture,Chr01,217.25,215.75,218.75,3.00,2,3,,Low
+ZmMQTL_Chr01_1161,Leaf width,Leaf & Canopy Architecture,Chr01,232.73,231.23,234.23,3.00,2,2,,Low
+ZmMQTL_Chr01_1162,Leaf width,Leaf & Canopy Architecture,Chr01,246.18,244.68,247.68,3.00,2,2,,Low
+ZmMQTL_Chr01_1163,Leaf width,Leaf & Canopy Architecture,Chr01,286.47,284.97,287.97,3.00,3,4,,Moderate
+ZmMQTL_Chr01_1164,Leaf width,Leaf & Canopy Architecture,Chr01,304.05,302.55,305.55,3.00,2,5,,Low
+ZmMQTL_Chr02_1165,Leaf width,Leaf & Canopy Architecture,Chr02,6.31,4.81,7.81,3.00,2,3,,Low
+ZmMQTL_Chr02_1166,Leaf width,Leaf & Canopy Architecture,Chr02,12.30,10.80,13.80,3.00,4,9,lg1,High
+ZmMQTL_Chr02_1167,Leaf width,Leaf & Canopy Architecture,Chr02,18.38,16.88,19.88,3.00,2,2,,Low
+ZmMQTL_Chr02_1168,Leaf width,Leaf & Canopy Architecture,Chr02,178.20,176.70,179.70,3.00,2,7,,Low
+ZmMQTL_Chr02_1169,Leaf width,Leaf & Canopy Architecture,Chr02,212.76,211.26,214.26,3.00,2,2,,Low
+ZmMQTL_Chr03_1170,Leaf width,Leaf & Canopy Architecture,Chr03,13.43,11.93,14.93,3.00,2,6,,Low
+ZmMQTL_Chr03_1171,Leaf width,Leaf & Canopy Architecture,Chr03,178.02,176.52,179.52,3.00,2,2,,Low
+ZmMQTL_Chr03_1172,Leaf width,Leaf & Canopy Architecture,Chr03,185.34,183.84,186.84,3.00,2,3,,Low
+ZmMQTL_Chr03_1173,Leaf width,Leaf & Canopy Architecture,Chr03,204.10,202.60,205.60,3.00,2,4,,Low
+ZmMQTL_Chr03_1174,Leaf width,Leaf & Canopy Architecture,Chr03,212.71,211.21,214.21,3.00,2,3,,Low
+ZmMQTL_Chr03_1175,Leaf width,Leaf & Canopy Architecture,Chr03,226.55,225.05,228.05,3.00,2,2,,Low
+ZmMQTL_Chr04_1176,Leaf width,Leaf & Canopy Architecture,Chr04,24.31,22.81,25.81,3.00,2,2,,Low
+ZmMQTL_Chr04_1177,Leaf width,Leaf & Canopy Architecture,Chr04,176.60,175.10,178.10,3.00,2,5,,Low
+ZmMQTL_Chr04_1178,Leaf width,Leaf & Canopy Architecture,Chr04,188.98,187.48,190.48,3.00,2,2,,Low
+ZmMQTL_Chr04_1179,Leaf width,Leaf & Canopy Architecture,Chr04,197.14,195.64,198.64,3.00,2,4,,Low
+ZmMQTL_Chr05_1180,Leaf width,Leaf & Canopy Architecture,Chr05,5.05,3.55,6.55,3.00,3,3,,Moderate
+ZmMQTL_Chr05_1181,Leaf width,Leaf & Canopy Architecture,Chr05,13.76,12.26,15.26,3.00,2,2,,Low
+ZmMQTL_Chr05_1182,Leaf width,Leaf & Canopy Architecture,Chr05,218.22,216.72,219.72,3.00,2,2,,Low
+ZmMQTL_Chr05_1183,Leaf width,Leaf & Canopy Architecture,Chr05,220.17,218.67,221.67,3.00,2,4,,Low
+ZmMQTL_Chr06_1184,Leaf width,Leaf & Canopy Architecture,Chr06,114.25,112.75,115.75,3.00,2,3,,Low
+ZmMQTL_Chr06_1185,Leaf width,Leaf & Canopy Architecture,Chr06,122.68,121.18,124.18,3.00,2,2,,Low
+ZmMQTL_Chr06_1186,Leaf width,Leaf & Canopy Architecture,Chr06,137.03,135.53,138.53,3.00,2,6,,Low
+ZmMQTL_Chr06_1187,Leaf width,Leaf & Canopy Architecture,Chr06,146.74,145.24,148.24,3.00,2,2,,Low
+ZmMQTL_Chr06_1188,Leaf width,Leaf & Canopy Architecture,Chr06,152.97,151.47,154.47,3.00,2,4,,Low
+ZmMQTL_Chr06_1189,Leaf width,Leaf & Canopy Architecture,Chr06,169.35,167.85,170.85,3.00,2,4,,Low
+ZmMQTL_Chr08_1190,Leaf width,Leaf & Canopy Architecture,Chr08,3.89,2.39,5.39,3.00,2,4,,Low
+ZmMQTL_Chr08_1191,Leaf width,Leaf & Canopy Architecture,Chr08,17.13,15.63,18.63,3.00,2,2,,Low
+ZmMQTL_Chr08_1192,Leaf width,Leaf & Canopy Architecture,Chr08,22.54,21.04,24.04,3.00,2,3,,Low
+ZmMQTL_Chr08_1193,Leaf width,Leaf & Canopy Architecture,Chr08,91.59,90.09,93.09,3.00,2,2,,Low
+ZmMQTL_Chr08_1194,Leaf width,Leaf & Canopy Architecture,Chr08,125.60,124.10,127.10,3.00,2,5,ZCN8,Low
+ZmMQTL_Chr08_1195,Leaf width,Leaf & Canopy Architecture,Chr08,166.92,165.42,168.42,3.00,2,5,,Low
+ZmMQTL_Chr10_1196,Leaf width,Leaf & Canopy Architecture,Chr10,137.01,135.51,138.51,3.00,3,5,,Moderate
+ZmMQTL_Chr10_1197,Leaf width,Leaf & Canopy Architecture,Chr10,142.87,141.37,144.37,3.00,2,3,crtRB1,Low
+ZmMQTL_Chr10_1198,Leaf width,Leaf & Canopy Architecture,Chr10,147.45,145.95,148.95,3.00,3,4,,Moderate
+ZmMQTL_Chr01_1199,Lethal necrosis severity trait,Agronomic & Physiological,Chr01,25.32,23.82,26.82,3.00,2,2,,Low
+ZmMQTL_Chr01_1200,Lethal necrosis severity trait,Agronomic & Physiological,Chr01,150.29,148.79,151.79,3.00,2,2,,Low
+ZmMQTL_Chr02_1201,Lethal necrosis severity trait,Agronomic & Physiological,Chr02,108.74,107.24,110.24,3.00,2,3,,Low
+ZmMQTL_Chr02_1202,Lethal necrosis severity trait,Agronomic & Physiological,Chr02,199.41,197.91,200.91,3.00,2,2,,Low
+ZmMQTL_Chr02_1203,Lethal necrosis severity trait,Agronomic & Physiological,Chr02,218.58,217.08,220.08,3.00,2,2,,Low
+ZmMQTL_Chr03_1204,Lethal necrosis severity trait,Agronomic & Physiological,Chr03,22.41,20.91,23.91,3.00,2,2,,Low
+ZmMQTL_Chr03_1205,Lethal necrosis severity trait,Agronomic & Physiological,Chr03,33.68,32.18,35.18,3.00,2,2,,Low
+ZmMQTL_Chr03_1206,Lethal necrosis severity trait,Agronomic & Physiological,Chr03,43.62,42.12,45.12,3.00,2,4,,Low
+ZmMQTL_Chr03_1207,Lethal necrosis severity trait,Agronomic & Physiological,Chr03,113.56,112.06,115.06,3.00,2,4,,Low
+ZmMQTL_Chr03_1208,Lethal necrosis severity trait,Agronomic & Physiological,Chr03,168.53,167.03,170.03,3.00,2,2,,Low
+ZmMQTL_Chr03_1209,Lethal necrosis severity trait,Agronomic & Physiological,Chr03,192.25,190.75,193.75,3.00,2,2,,Low
+ZmMQTL_Chr05_1210,Lethal necrosis severity trait,Agronomic & Physiological,Chr05,204.00,202.50,205.50,3.00,2,2,,Low
+ZmMQTL_Chr06_1211,Lethal necrosis severity trait,Agronomic & Physiological,Chr06,161.16,159.66,162.66,3.00,2,8,,Low
+ZmMQTL_Chr06_1212,Lethal necrosis severity trait,Agronomic & Physiological,Chr06,167.03,165.53,168.53,3.00,2,2,,Low
+ZmMQTL_Chr07_1213,Lethal necrosis severity trait,Agronomic & Physiological,Chr07,118.72,117.22,120.22,3.00,2,2,,Low
+ZmMQTL_Chr07_1214,Lethal necrosis severity trait,Agronomic & Physiological,Chr07,163.88,162.38,165.38,3.00,2,3,,Low
+ZmMQTL_Chr10_1215,Lethal necrosis severity trait,Agronomic & Physiological,Chr10,24.27,22.77,25.77,3.00,2,2,,Low
+ZmMQTL_Chr06_1216,Northern corn leaf blight,Biotic Stress Resistance,Chr06,146.00,144.50,147.50,3.00,2,3,,Low
+ZmMQTL_Chr08_1217,Number of root forks,Root & Nutrient Efficiency,Chr08,128.21,126.71,129.71,3.00,2,3,,Low
+ZmMQTL_Chr01_1218,Plant height,Plant Architecture & Height,Chr01,3.54,2.04,5.04,3.00,3,4,,Moderate
+ZmMQTL_Chr01_1219,Plant height,Plant Architecture & Height,Chr01,8.03,6.53,9.53,3.00,3,20,,Moderate
+ZmMQTL_Chr01_1220,Plant height,Plant Architecture & Height,Chr01,11.47,9.97,12.97,3.00,2,27,,Low
+ZmMQTL_Chr01_1221,Plant height,Plant Architecture & Height,Chr01,17.64,16.14,19.14,3.00,3,4,,Moderate
+ZmMQTL_Chr01_1222,Plant height,Plant Architecture & Height,Chr01,24.01,22.51,25.51,3.00,2,3,,Low
+ZmMQTL_Chr01_1223,Plant height,Plant Architecture & Height,Chr01,27.65,26.15,29.15,3.00,4,26,,High
+ZmMQTL_Chr01_1224,Plant height,Plant Architecture & Height,Chr01,32.07,30.57,33.57,3.00,3,5,,Moderate
+ZmMQTL_Chr01_1225,Plant height,Plant Architecture & Height,Chr01,38.30,36.80,39.80,3.00,2,4,,Low
+ZmMQTL_Chr01_1226,Plant height,Plant Architecture & Height,Chr01,40.79,39.29,42.29,3.00,2,7,,Low
+ZmMQTL_Chr01_1227,Plant height,Plant Architecture & Height,Chr01,48.33,46.83,49.83,3.00,4,5,,High
+ZmMQTL_Chr01_1228,Plant height,Plant Architecture & Height,Chr01,53.34,51.84,54.84,3.00,5,6,,High
+ZmMQTL_Chr01_1229,Plant height,Plant Architecture & Height,Chr01,57.09,55.59,58.59,3.00,2,3,,Low
+ZmMQTL_Chr01_1230,Plant height,Plant Architecture & Height,Chr01,62.96,61.46,64.46,3.00,2,16,,Low
+ZmMQTL_Chr01_1231,Plant height,Plant Architecture & Height,Chr01,68.54,67.04,70.04,3.00,2,7,,Low
+ZmMQTL_Chr01_1232,Plant height,Plant Architecture & Height,Chr01,72.54,71.04,74.04,3.00,3,10,,Moderate
+ZmMQTL_Chr01_1233,Plant height,Plant Architecture & Height,Chr01,78.20,76.70,79.70,3.00,2,15,,Low
+ZmMQTL_Chr01_1234,Plant height,Plant Architecture & Height,Chr01,82.83,81.33,84.33,3.00,3,13,,Moderate
+ZmMQTL_Chr01_1235,Plant height,Plant Architecture & Height,Chr01,88.13,86.63,89.63,3.00,3,9,,Moderate
+ZmMQTL_Chr01_1236,Plant height,Plant Architecture & Height,Chr01,94.36,92.86,95.86,3.00,3,8,,Moderate
+ZmMQTL_Chr01_1237,Plant height,Plant Architecture & Height,Chr01,97.38,95.88,98.88,3.00,2,8,,Low
+ZmMQTL_Chr01_1238,Plant height,Plant Architecture & Height,Chr01,114.52,113.02,116.02,3.00,2,2,,Low
+ZmMQTL_Chr01_1239,Plant height,Plant Architecture & Height,Chr01,121.95,120.45,123.45,3.00,3,4,,Moderate
+ZmMQTL_Chr01_1240,Plant height,Plant Architecture & Height,Chr01,139.44,137.94,140.94,3.00,2,2,,Low
+ZmMQTL_Chr01_1241,Plant height,Plant Architecture & Height,Chr01,156.88,155.38,158.38,3.00,2,3,,Low
+ZmMQTL_Chr01_1242,Plant height,Plant Architecture & Height,Chr01,164.20,162.70,165.70,3.00,3,3,,Moderate
+ZmMQTL_Chr01_1243,Plant height,Plant Architecture & Height,Chr01,167.31,165.81,168.81,3.00,3,9,,Moderate
+ZmMQTL_Chr01_1244,Plant height,Plant Architecture & Height,Chr01,183.18,181.68,184.68,3.00,2,15,,Low
+ZmMQTL_Chr01_1245,Plant height,Plant Architecture & Height,Chr01,186.79,185.29,188.29,3.00,3,27,,Moderate
+ZmMQTL_Chr01_1246,Plant height,Plant Architecture & Height,Chr01,197.43,195.93,198.93,3.00,2,16,ZmDREB2.7,Low
+ZmMQTL_Chr01_1247,Plant height,Plant Architecture & Height,Chr01,202.35,200.85,203.85,3.00,3,11,,Moderate
+ZmMQTL_Chr01_1248,Plant height,Plant Architecture & Height,Chr01,208.31,206.81,209.81,3.00,3,20,,Moderate
+ZmMQTL_Chr01_1249,Plant height,Plant Architecture & Height,Chr01,213.52,212.02,215.02,3.00,2,17,,Low
+ZmMQTL_Chr01_1250,Plant height,Plant Architecture & Height,Chr01,216.88,215.38,218.38,3.00,2,12,,Low
+ZmMQTL_Chr01_1251,Plant height,Plant Architecture & Height,Chr01,237.01,235.51,238.51,3.00,4,9,,High
+ZmMQTL_Chr01_1252,Plant height,Plant Architecture & Height,Chr01,243.89,242.39,245.39,3.00,2,7,,Low
+ZmMQTL_Chr01_1253,Plant height,Plant Architecture & Height,Chr01,248.03,246.53,249.53,3.00,4,15,,High
+ZmMQTL_Chr01_1254,Plant height,Plant Architecture & Height,Chr01,253.06,251.56,254.56,3.00,4,12,,High
+ZmMQTL_Chr01_1255,Plant height,Plant Architecture & Height,Chr01,257.93,256.43,259.43,3.00,3,8,,Moderate
+ZmMQTL_Chr01_1256,Plant height,Plant Architecture & Height,Chr01,263.18,261.68,264.68,3.00,6,10,,High
+ZmMQTL_Chr01_1257,Plant height,Plant Architecture & Height,Chr01,277.06,275.56,278.56,3.00,3,9,,Moderate
+ZmMQTL_Chr01_1258,Plant height,Plant Architecture & Height,Chr01,282.18,280.68,283.68,3.00,3,26,,Moderate
+ZmMQTL_Chr01_1259,Plant height,Plant Architecture & Height,Chr01,291.54,290.04,293.04,3.00,3,18,,Moderate
+ZmMQTL_Chr01_1260,Plant height,Plant Architecture & Height,Chr01,302.26,300.76,303.76,3.00,2,5,,Low
+ZmMQTL_Chr02_1261,Plant height,Plant Architecture & Height,Chr02,2.04,0.54,3.54,3.00,3,23,,Moderate
+ZmMQTL_Chr02_1262,Plant height,Plant Architecture & Height,Chr02,8.55,7.05,10.05,3.00,3,6,,Moderate
+ZmMQTL_Chr02_1263,Plant height,Plant Architecture & Height,Chr02,12.75,11.25,14.25,3.00,3,9,lg1,Moderate
+ZmMQTL_Chr02_1264,Plant height,Plant Architecture & Height,Chr02,18.10,16.60,19.60,3.00,5,21,,High
+ZmMQTL_Chr02_1265,Plant height,Plant Architecture & Height,Chr02,27.66,26.16,29.16,3.00,2,5,,Low
+ZmMQTL_Chr02_1266,Plant height,Plant Architecture & Height,Chr02,32.09,30.59,33.59,3.00,4,5,,High
+ZmMQTL_Chr02_1267,Plant height,Plant Architecture & Height,Chr02,37.94,36.44,39.44,3.00,2,2,,Low
+ZmMQTL_Chr02_1268,Plant height,Plant Architecture & Height,Chr02,46.19,44.69,47.69,3.00,4,10,,High
+ZmMQTL_Chr02_1269,Plant height,Plant Architecture & Height,Chr02,52.49,50.99,53.99,3.00,4,6,,High
+ZmMQTL_Chr02_1270,Plant height,Plant Architecture & Height,Chr02,58.79,57.29,60.29,3.00,2,4,,Low
+ZmMQTL_Chr02_1271,Plant height,Plant Architecture & Height,Chr02,61.44,59.94,62.94,3.00,4,6,,High
+ZmMQTL_Chr02_1272,Plant height,Plant Architecture & Height,Chr02,67.09,65.59,68.59,3.00,2,5,,Low
+ZmMQTL_Chr02_1273,Plant height,Plant Architecture & Height,Chr02,73.01,71.51,74.51,3.00,2,5,,Low
+ZmMQTL_Chr02_1274,Plant height,Plant Architecture & Height,Chr02,102.90,101.40,104.40,3.00,2,7,,Low
+ZmMQTL_Chr02_1275,Plant height,Plant Architecture & Height,Chr02,108.62,107.12,110.12,3.00,2,2,,Low
+ZmMQTL_Chr02_1276,Plant height,Plant Architecture & Height,Chr02,112.85,111.35,114.35,3.00,3,8,,Moderate
+ZmMQTL_Chr02_1277,Plant height,Plant Architecture & Height,Chr02,132.50,131.00,134.00,3.00,3,6,,Moderate
+ZmMQTL_Chr02_1278,Plant height,Plant Architecture & Height,Chr02,149.12,147.62,150.62,3.00,2,5,,Low
+ZmMQTL_Chr02_1279,Plant height,Plant Architecture & Height,Chr02,169.63,168.13,171.13,3.00,2,3,,Low
+ZmMQTL_Chr02_1280,Plant height,Plant Architecture & Height,Chr02,172.20,170.70,173.70,3.00,2,3,,Low
+ZmMQTL_Chr02_1281,Plant height,Plant Architecture & Height,Chr02,177.43,175.93,178.93,3.00,2,2,,Low
+ZmMQTL_Chr02_1282,Plant height,Plant Architecture & Height,Chr02,183.81,182.31,185.31,3.00,4,7,,High
+ZmMQTL_Chr02_1283,Plant height,Plant Architecture & Height,Chr02,186.87,185.37,188.37,3.00,2,3,,Low
+ZmMQTL_Chr02_1284,Plant height,Plant Architecture & Height,Chr02,192.89,191.39,194.39,3.00,3,4,,Moderate
+ZmMQTL_Chr02_1285,Plant height,Plant Architecture & Height,Chr02,198.44,196.94,199.94,3.00,4,13,,High
+ZmMQTL_Chr02_1286,Plant height,Plant Architecture & Height,Chr02,207.03,205.53,208.53,3.00,4,6,,High
+ZmMQTL_Chr02_1287,Plant height,Plant Architecture & Height,Chr02,212.64,211.14,214.14,3.00,4,11,,High
+ZmMQTL_Chr02_1288,Plant height,Plant Architecture & Height,Chr02,218.30,216.80,219.80,3.00,4,10,,High
+ZmMQTL_Chr02_1289,Plant height,Plant Architecture & Height,Chr02,221.29,219.79,222.79,3.00,2,11,,Low
+ZmMQTL_Chr02_1290,Plant height,Plant Architecture & Height,Chr02,226.45,224.95,227.95,3.00,2,5,,Low
+ZmMQTL_Chr02_1291,Plant height,Plant Architecture & Height,Chr02,232.45,230.95,233.95,3.00,2,2,,Low
+ZmMQTL_Chr02_1292,Plant height,Plant Architecture & Height,Chr02,238.95,237.45,240.45,3.00,3,8,,Moderate
+ZmMQTL_Chr02_1293,Plant height,Plant Architecture & Height,Chr02,241.55,240.05,243.05,3.00,4,6,,High
+ZmMQTL_Chr03_1294,Plant height,Plant Architecture & Height,Chr03,3.48,1.98,4.98,3.00,2,15,,Low
+ZmMQTL_Chr03_1295,Plant height,Plant Architecture & Height,Chr03,8.56,7.06,10.06,3.00,4,14,,High
+ZmMQTL_Chr03_1296,Plant height,Plant Architecture & Height,Chr03,11.82,10.32,13.32,3.00,4,11,,High
+ZmMQTL_Chr03_1297,Plant height,Plant Architecture & Height,Chr03,17.88,16.38,19.38,3.00,3,24,,Moderate
+ZmMQTL_Chr03_1298,Plant height,Plant Architecture & Height,Chr03,33.41,31.91,34.91,3.00,2,11,,Low
+ZmMQTL_Chr03_1299,Plant height,Plant Architecture & Height,Chr03,42.62,41.12,44.12,3.00,2,3,,Low
+ZmMQTL_Chr03_1300,Plant height,Plant Architecture & Height,Chr03,47.24,45.74,48.74,3.00,2,5,,Low
+ZmMQTL_Chr03_1301,Plant height,Plant Architecture & Height,Chr03,62.65,61.15,64.15,3.00,2,2,,Low
+ZmMQTL_Chr03_1302,Plant height,Plant Architecture & Height,Chr03,95.83,94.33,97.33,3.00,2,2,,Low
+ZmMQTL_Chr03_1303,Plant height,Plant Architecture & Height,Chr03,122.39,120.89,123.89,3.00,2,2,,Low
+ZmMQTL_Chr03_1304,Plant height,Plant Architecture & Height,Chr03,127.16,125.66,128.66,3.00,2,2,,Low
+ZmMQTL_Chr03_1305,Plant height,Plant Architecture & Height,Chr03,139.00,137.50,140.50,3.00,3,6,,Moderate
+ZmMQTL_Chr03_1306,Plant height,Plant Architecture & Height,Chr03,141.24,139.74,142.74,3.00,4,7,,High
+ZmMQTL_Chr03_1307,Plant height,Plant Architecture & Height,Chr03,148.02,146.52,149.52,3.00,2,2,,Low
+ZmMQTL_Chr03_1308,Plant height,Plant Architecture & Height,Chr03,151.59,150.09,153.09,3.00,2,2,,Low
+ZmMQTL_Chr03_1309,Plant height,Plant Architecture & Height,Chr03,158.27,156.77,159.77,3.00,4,11,,High
+ZmMQTL_Chr03_1310,Plant height,Plant Architecture & Height,Chr03,162.06,160.56,163.56,3.00,3,25,,Moderate
+ZmMQTL_Chr03_1311,Plant height,Plant Architecture & Height,Chr03,168.83,167.33,170.33,3.00,6,19,,High
+ZmMQTL_Chr03_1312,Plant height,Plant Architecture & Height,Chr03,172.69,171.19,174.19,3.00,4,9,,High
+ZmMQTL_Chr03_1313,Plant height,Plant Architecture & Height,Chr03,175.39,173.89,176.89,3.00,3,6,,Moderate
+ZmMQTL_Chr03_1314,Plant height,Plant Architecture & Height,Chr03,183.88,182.38,185.38,3.00,4,15,,High
+ZmMQTL_Chr03_1315,Plant height,Plant Architecture & Height,Chr03,187.33,185.83,188.83,3.00,3,10,,Moderate
+ZmMQTL_Chr03_1316,Plant height,Plant Architecture & Height,Chr03,192.45,190.95,193.95,3.00,6,12,,High
+ZmMQTL_Chr03_1317,Plant height,Plant Architecture & Height,Chr03,198.69,197.19,200.19,3.00,4,10,,High
+ZmMQTL_Chr03_1318,Plant height,Plant Architecture & Height,Chr03,203.90,202.40,205.40,3.00,3,17,,Moderate
+ZmMQTL_Chr03_1319,Plant height,Plant Architecture & Height,Chr03,206.20,204.70,207.70,3.00,2,4,,Low
+ZmMQTL_Chr03_1320,Plant height,Plant Architecture & Height,Chr03,213.41,211.91,214.91,3.00,3,7,,Moderate
+ZmMQTL_Chr03_1321,Plant height,Plant Architecture & Height,Chr03,226.01,224.51,227.51,3.00,2,5,,Low
+ZmMQTL_Chr04_1322,Plant height,Plant Architecture & Height,Chr04,2.04,0.54,3.54,3.00,2,6,,Low
+ZmMQTL_Chr04_1323,Plant height,Plant Architecture & Height,Chr04,6.77,5.27,8.27,3.00,2,13,,Low
+ZmMQTL_Chr04_1324,Plant height,Plant Architecture & Height,Chr04,12.08,10.58,13.58,3.00,4,17,,High
+ZmMQTL_Chr04_1325,Plant height,Plant Architecture & Height,Chr04,18.22,16.72,19.72,3.00,2,12,,Low
+ZmMQTL_Chr04_1326,Plant height,Plant Architecture & Height,Chr04,26.99,25.49,28.49,3.00,3,11,,Moderate
+ZmMQTL_Chr04_1327,Plant height,Plant Architecture & Height,Chr04,33.82,32.32,35.32,3.00,3,5,,Moderate
+ZmMQTL_Chr04_1328,Plant height,Plant Architecture & Height,Chr04,37.97,36.47,39.47,3.00,4,7,,High
+ZmMQTL_Chr04_1329,Plant height,Plant Architecture & Height,Chr04,40.59,39.09,42.09,3.00,2,8,,Low
+ZmMQTL_Chr04_1330,Plant height,Plant Architecture & Height,Chr04,46.89,45.39,48.39,3.00,2,3,,Low
+ZmMQTL_Chr04_1331,Plant height,Plant Architecture & Height,Chr04,66.11,64.61,67.61,3.00,2,3,,Low
+ZmMQTL_Chr04_1332,Plant height,Plant Architecture & Height,Chr04,73.28,71.78,74.78,3.00,2,4,,Low
+ZmMQTL_Chr04_1333,Plant height,Plant Architecture & Height,Chr04,77.33,75.83,78.83,3.00,2,4,,Low
+ZmMQTL_Chr04_1334,Plant height,Plant Architecture & Height,Chr04,101.13,99.63,102.63,3.00,2,4,,Low
+ZmMQTL_Chr04_1335,Plant height,Plant Architecture & Height,Chr04,136.34,134.84,137.84,3.00,2,3,,Low
+ZmMQTL_Chr04_1336,Plant height,Plant Architecture & Height,Chr04,151.19,149.69,152.69,3.00,2,3,,Low
+ZmMQTL_Chr04_1337,Plant height,Plant Architecture & Height,Chr04,162.98,161.48,164.48,3.00,4,13,,High
+ZmMQTL_Chr04_1338,Plant height,Plant Architecture & Height,Chr04,168.92,167.42,170.42,3.00,2,5,,Low
+ZmMQTL_Chr04_1339,Plant height,Plant Architecture & Height,Chr04,173.51,172.01,175.01,3.00,2,11,,Low
+ZmMQTL_Chr04_1340,Plant height,Plant Architecture & Height,Chr04,176.26,174.76,177.76,3.00,3,12,,Moderate
+ZmMQTL_Chr04_1341,Plant height,Plant Architecture & Height,Chr04,183.01,181.51,184.51,3.00,4,19,,High
+ZmMQTL_Chr04_1342,Plant height,Plant Architecture & Height,Chr04,188.12,186.62,189.62,3.00,2,19,,Low
+ZmMQTL_Chr04_1343,Plant height,Plant Architecture & Height,Chr04,203.61,202.11,205.11,3.00,5,11,,High
+ZmMQTL_Chr04_1344,Plant height,Plant Architecture & Height,Chr04,208.19,206.69,209.69,3.00,2,4,,Low
+ZmMQTL_Chr04_1345,Plant height,Plant Architecture & Height,Chr04,219.49,217.99,220.99,3.00,3,8,,Moderate
+ZmMQTL_Chr04_1346,Plant height,Plant Architecture & Height,Chr04,220.32,218.82,221.82,3.00,3,8,,Moderate
+ZmMQTL_Chr04_1347,Plant height,Plant Architecture & Height,Chr04,226.15,224.65,227.65,3.00,2,9,,Low
+ZmMQTL_Chr04_1348,Plant height,Plant Architecture & Height,Chr04,232.25,230.75,233.75,3.00,3,9,,Moderate
+ZmMQTL_Chr04_1349,Plant height,Plant Architecture & Height,Chr04,237.01,235.51,238.51,3.00,5,15,,High
+ZmMQTL_Chr04_1350,Plant height,Plant Architecture & Height,Chr04,242.10,240.60,243.60,3.00,4,9,,High
+ZmMQTL_Chr05_1351,Plant height,Plant Architecture & Height,Chr05,1.72,0.22,3.22,3.00,5,17,,High
+ZmMQTL_Chr05_1352,Plant height,Plant Architecture & Height,Chr05,7.51,6.01,9.01,3.00,2,19,,Low
+ZmMQTL_Chr05_1353,Plant height,Plant Architecture & Height,Chr05,12.47,10.97,13.97,3.00,3,12,,Moderate
+ZmMQTL_Chr05_1354,Plant height,Plant Architecture & Height,Chr05,20.96,19.46,22.46,3.00,3,10,,Moderate
+ZmMQTL_Chr05_1355,Plant height,Plant Architecture & Height,Chr05,27.89,26.39,29.39,3.00,4,4,,High
+ZmMQTL_Chr05_1356,Plant height,Plant Architecture & Height,Chr05,33.25,31.75,34.75,3.00,2,4,,Low
+ZmMQTL_Chr05_1357,Plant height,Plant Architecture & Height,Chr05,39.23,37.73,40.73,3.00,2,12,,Low
+ZmMQTL_Chr05_1358,Plant height,Plant Architecture & Height,Chr05,51.87,50.37,53.37,3.00,2,7,,Low
+ZmMQTL_Chr05_1359,Plant height,Plant Architecture & Height,Chr05,66.87,65.37,68.37,3.00,2,6,,Low
+ZmMQTL_Chr05_1360,Plant height,Plant Architecture & Height,Chr05,87.16,85.66,88.66,3.00,3,6,,Moderate
+ZmMQTL_Chr05_1361,Plant height,Plant Architecture & Height,Chr05,132.06,130.56,133.56,3.00,2,12,,Low
+ZmMQTL_Chr05_1362,Plant height,Plant Architecture & Height,Chr05,147.99,146.49,149.49,3.00,2,2,,Low
+ZmMQTL_Chr05_1363,Plant height,Plant Architecture & Height,Chr05,152.66,151.16,154.16,3.00,2,2,,Low
+ZmMQTL_Chr05_1364,Plant height,Plant Architecture & Height,Chr05,156.25,154.75,157.75,3.00,3,3,,Moderate
+ZmMQTL_Chr05_1365,Plant height,Plant Architecture & Height,Chr05,163.72,162.22,165.22,3.00,2,2,,Low
+ZmMQTL_Chr05_1366,Plant height,Plant Architecture & Height,Chr05,167.26,165.76,168.76,3.00,2,3,,Low
+ZmMQTL_Chr05_1367,Plant height,Plant Architecture & Height,Chr05,173.11,171.61,174.61,3.00,3,4,,Moderate
+ZmMQTL_Chr05_1368,Plant height,Plant Architecture & Height,Chr05,175.92,174.42,177.42,3.00,2,12,,Low
+ZmMQTL_Chr05_1369,Plant height,Plant Architecture & Height,Chr05,192.90,191.40,194.40,3.00,2,17,,Low
+ZmMQTL_Chr05_1370,Plant height,Plant Architecture & Height,Chr05,199.04,197.54,200.54,3.00,5,12,,High
+ZmMQTL_Chr05_1371,Plant height,Plant Architecture & Height,Chr05,203.50,202.00,205.00,3.00,3,5,,Moderate
+ZmMQTL_Chr05_1372,Plant height,Plant Architecture & Height,Chr05,208.27,206.77,209.77,3.00,4,30,,High
+ZmMQTL_Chr05_1373,Plant height,Plant Architecture & Height,Chr05,218.49,216.99,219.99,3.00,3,11,,Moderate
+ZmMQTL_Chr05_1374,Plant height,Plant Architecture & Height,Chr05,221.13,219.63,222.63,3.00,2,8,,Low
+ZmMQTL_Chr06_1375,Plant height,Plant Architecture & Height,Chr06,6.73,5.23,8.23,3.00,4,6,,High
+ZmMQTL_Chr06_1376,Plant height,Plant Architecture & Height,Chr06,21.43,19.93,22.93,3.00,4,6,,High
+ZmMQTL_Chr06_1377,Plant height,Plant Architecture & Height,Chr06,27.10,25.60,28.60,3.00,2,11,,Low
+ZmMQTL_Chr06_1378,Plant height,Plant Architecture & Height,Chr06,43.78,42.28,45.28,3.00,2,3,,Low
+ZmMQTL_Chr06_1379,Plant height,Plant Architecture & Height,Chr06,47.11,45.61,48.61,3.00,2,6,,Low
+ZmMQTL_Chr06_1380,Plant height,Plant Architecture & Height,Chr06,83.05,81.55,84.55,3.00,2,5,,Low
+ZmMQTL_Chr06_1381,Plant height,Plant Architecture & Height,Chr06,87.43,85.93,88.93,3.00,2,9,,Low
+ZmMQTL_Chr06_1382,Plant height,Plant Architecture & Height,Chr06,93.79,92.29,95.29,3.00,3,12,,Moderate
+ZmMQTL_Chr06_1383,Plant height,Plant Architecture & Height,Chr06,98.54,97.04,100.04,3.00,4,16,,High
+ZmMQTL_Chr06_1384,Plant height,Plant Architecture & Height,Chr06,103.16,101.66,104.66,3.00,2,4,,Low
+ZmMQTL_Chr06_1385,Plant height,Plant Architecture & Height,Chr06,107.25,105.75,108.75,3.00,5,6,,High
+ZmMQTL_Chr06_1386,Plant height,Plant Architecture & Height,Chr06,117.93,116.43,119.43,3.00,3,6,,Moderate
+ZmMQTL_Chr06_1387,Plant height,Plant Architecture & Height,Chr06,124.57,123.07,126.07,3.00,2,5,,Low
+ZmMQTL_Chr06_1388,Plant height,Plant Architecture & Height,Chr06,128.48,126.98,129.98,3.00,3,6,,Moderate
+ZmMQTL_Chr06_1389,Plant height,Plant Architecture & Height,Chr06,143.48,141.98,144.98,3.00,3,14,,Moderate
+ZmMQTL_Chr06_1390,Plant height,Plant Architecture & Height,Chr06,146.55,145.05,148.05,3.00,2,16,,Low
+ZmMQTL_Chr06_1391,Plant height,Plant Architecture & Height,Chr06,151.13,149.63,152.63,3.00,2,8,,Low
+ZmMQTL_Chr06_1392,Plant height,Plant Architecture & Height,Chr06,161.94,160.44,163.44,3.00,3,9,,Moderate
+ZmMQTL_Chr06_1393,Plant height,Plant Architecture & Height,Chr06,167.26,165.76,168.76,3.00,5,12,,High
+ZmMQTL_Chr06_1394,Plant height,Plant Architecture & Height,Chr06,170.79,169.29,172.29,3.00,2,5,,Low
+ZmMQTL_Chr07_1395,Plant height,Plant Architecture & Height,Chr07,1.15,0.00,2.65,2.65,3,15,,Moderate
+ZmMQTL_Chr07_1396,Plant height,Plant Architecture & Height,Chr07,6.30,4.80,7.80,3.00,3,3,,Moderate
+ZmMQTL_Chr07_1397,Plant height,Plant Architecture & Height,Chr07,21.60,20.10,23.10,3.00,4,12,,High
+ZmMQTL_Chr07_1398,Plant height,Plant Architecture & Height,Chr07,36.46,34.96,37.96,3.00,3,7,,Moderate
+ZmMQTL_Chr07_1399,Plant height,Plant Architecture & Height,Chr07,47.86,46.36,49.36,3.00,2,3,,Low
+ZmMQTL_Chr07_1400,Plant height,Plant Architecture & Height,Chr07,100.80,99.30,102.30,3.00,3,3,,Moderate
+ZmMQTL_Chr07_1401,Plant height,Plant Architecture & Height,Chr07,107.14,105.64,108.64,3.00,2,4,,Low
+ZmMQTL_Chr07_1402,Plant height,Plant Architecture & Height,Chr07,112.51,111.01,114.01,3.00,2,2,,Low
+ZmMQTL_Chr07_1403,Plant height,Plant Architecture & Height,Chr07,122.74,121.24,124.24,3.00,2,3,,Low
+ZmMQTL_Chr07_1404,Plant height,Plant Architecture & Height,Chr07,126.75,125.25,128.25,3.00,2,14,,Low
+ZmMQTL_Chr07_1405,Plant height,Plant Architecture & Height,Chr07,131.34,129.84,132.84,3.00,3,10,,Moderate
+ZmMQTL_Chr07_1406,Plant height,Plant Architecture & Height,Chr07,142.44,140.94,143.94,3.00,3,9,,Moderate
+ZmMQTL_Chr07_1407,Plant height,Plant Architecture & Height,Chr07,146.62,145.12,148.12,3.00,2,11,,Low
+ZmMQTL_Chr07_1408,Plant height,Plant Architecture & Height,Chr07,152.48,150.98,153.98,3.00,4,16,,High
+ZmMQTL_Chr07_1409,Plant height,Plant Architecture & Height,Chr07,158.32,156.82,159.82,3.00,5,16,,High
+ZmMQTL_Chr07_1410,Plant height,Plant Architecture & Height,Chr07,164.09,162.59,165.59,3.00,2,12,,Low
+ZmMQTL_Chr07_1411,Plant height,Plant Architecture & Height,Chr07,167.12,165.62,168.62,3.00,2,25,,Low
+ZmMQTL_Chr07_1412,Plant height,Plant Architecture & Height,Chr07,172.38,170.88,173.88,3.00,5,12,,High
+ZmMQTL_Chr07_1413,Plant height,Plant Architecture & Height,Chr07,176.98,175.48,178.48,3.00,3,7,,Moderate
+ZmMQTL_Chr07_1414,Plant height,Plant Architecture & Height,Chr07,180.96,179.46,182.46,3.00,2,4,,Low
+ZmMQTL_Chr08_1415,Plant height,Plant Architecture & Height,Chr08,1.35,0.00,2.85,2.85,4,12,,High
+ZmMQTL_Chr08_1416,Plant height,Plant Architecture & Height,Chr08,6.15,4.65,7.65,3.00,2,3,,Low
+ZmMQTL_Chr08_1417,Plant height,Plant Architecture & Height,Chr08,10.75,9.25,12.25,3.00,2,3,,Low
+ZmMQTL_Chr08_1418,Plant height,Plant Architecture & Height,Chr08,16.42,14.92,17.92,3.00,2,3,,Low
+ZmMQTL_Chr08_1419,Plant height,Plant Architecture & Height,Chr08,22.55,21.05,24.05,3.00,2,24,,Low
+ZmMQTL_Chr08_1420,Plant height,Plant Architecture & Height,Chr08,26.69,25.19,28.19,3.00,4,5,,High
+ZmMQTL_Chr08_1421,Plant height,Plant Architecture & Height,Chr08,30.17,28.67,31.67,3.00,2,3,,Low
+ZmMQTL_Chr08_1422,Plant height,Plant Architecture & Height,Chr08,52.83,51.33,54.33,3.00,2,2,,Low
+ZmMQTL_Chr08_1423,Plant height,Plant Architecture & Height,Chr08,60.72,59.22,62.22,3.00,2,3,,Low
+ZmMQTL_Chr08_1424,Plant height,Plant Architecture & Height,Chr08,69.18,67.68,70.68,3.00,3,4,,Moderate
+ZmMQTL_Chr08_1425,Plant height,Plant Architecture & Height,Chr08,72.50,71.00,74.00,3.00,3,3,,Moderate
+ZmMQTL_Chr08_1426,Plant height,Plant Architecture & Height,Chr08,82.67,81.17,84.17,3.00,3,15,,Moderate
+ZmMQTL_Chr08_1427,Plant height,Plant Architecture & Height,Chr08,88.07,86.57,89.57,3.00,4,18,,High
+ZmMQTL_Chr08_1428,Plant height,Plant Architecture & Height,Chr08,92.43,90.93,93.93,3.00,2,5,,Low
+ZmMQTL_Chr08_1429,Plant height,Plant Architecture & Height,Chr08,96.69,95.19,98.19,3.00,3,8,,Moderate
+ZmMQTL_Chr08_1430,Plant height,Plant Architecture & Height,Chr08,108.57,107.07,110.07,3.00,4,9,,High
+ZmMQTL_Chr08_1431,Plant height,Plant Architecture & Height,Chr08,112.10,110.60,113.60,3.00,3,14,,Moderate
+ZmMQTL_Chr08_1432,Plant height,Plant Architecture & Height,Chr08,117.26,115.76,118.76,3.00,2,8,,Low
+ZmMQTL_Chr08_1433,Plant height,Plant Architecture & Height,Chr08,123.09,121.59,124.59,3.00,4,17,,High
+ZmMQTL_Chr08_1434,Plant height,Plant Architecture & Height,Chr08,126.46,124.96,127.96,3.00,3,10,ZCN8,Moderate
+ZmMQTL_Chr08_1435,Plant height,Plant Architecture & Height,Chr08,132.45,130.95,133.95,3.00,4,11,,High
+ZmMQTL_Chr08_1436,Plant height,Plant Architecture & Height,Chr08,136.86,135.36,138.36,3.00,3,39,ZmRap2.7,Moderate
+ZmMQTL_Chr08_1437,Plant height,Plant Architecture & Height,Chr08,141.43,139.93,142.93,3.00,3,16,,Moderate
+ZmMQTL_Chr08_1438,Plant height,Plant Architecture & Height,Chr08,147.06,145.56,148.56,3.00,3,5,lcyE,Moderate
+ZmMQTL_Chr08_1439,Plant height,Plant Architecture & Height,Chr08,163.62,162.12,165.12,3.00,6,7,,High
+ZmMQTL_Chr08_1440,Plant height,Plant Architecture & Height,Chr08,169.05,167.55,170.55,3.00,4,11,,High
+ZmMQTL_Chr08_1441,Plant height,Plant Architecture & Height,Chr08,174.28,172.78,175.78,3.00,4,24,,High
+ZmMQTL_Chr08_1442,Plant height,Plant Architecture & Height,Chr08,177.24,175.74,178.74,3.00,2,16,,Low
+ZmMQTL_Chr09_1443,Plant height,Plant Architecture & Height,Chr09,2.49,0.99,3.99,3.00,2,2,,Low
+ZmMQTL_Chr09_1444,Plant height,Plant Architecture & Height,Chr09,11.47,9.97,12.97,3.00,4,5,,High
+ZmMQTL_Chr09_1445,Plant height,Plant Architecture & Height,Chr09,20.56,19.06,22.06,3.00,4,7,ZmCCT9,High
+ZmMQTL_Chr09_1446,Plant height,Plant Architecture & Height,Chr09,25.53,24.03,27.03,3.00,2,6,wx1,Low
+ZmMQTL_Chr09_1447,Plant height,Plant Architecture & Height,Chr09,32.21,30.71,33.71,3.00,2,2,,Low
+ZmMQTL_Chr09_1448,Plant height,Plant Architecture & Height,Chr09,38.00,36.50,39.50,3.00,2,3,,Low
+ZmMQTL_Chr09_1449,Plant height,Plant Architecture & Height,Chr09,74.44,72.94,75.94,3.00,3,6,,Moderate
+ZmMQTL_Chr09_1450,Plant height,Plant Architecture & Height,Chr09,77.26,75.76,78.76,3.00,2,3,,Low
+ZmMQTL_Chr09_1451,Plant height,Plant Architecture & Height,Chr09,82.51,81.01,84.01,3.00,2,2,,Low
+ZmMQTL_Chr09_1452,Plant height,Plant Architecture & Height,Chr09,88.90,87.40,90.40,3.00,3,3,,Moderate
+ZmMQTL_Chr09_1453,Plant height,Plant Architecture & Height,Chr09,91.95,90.45,93.45,3.00,2,7,,Low
+ZmMQTL_Chr09_1454,Plant height,Plant Architecture & Height,Chr09,97.43,95.93,98.93,3.00,3,5,,Moderate
+ZmMQTL_Chr09_1455,Plant height,Plant Architecture & Height,Chr09,103.20,101.70,104.70,3.00,3,8,,Moderate
+ZmMQTL_Chr09_1456,Plant height,Plant Architecture & Height,Chr09,108.20,106.70,109.70,3.00,2,10,,Low
+ZmMQTL_Chr09_1457,Plant height,Plant Architecture & Height,Chr09,111.72,110.22,113.22,3.00,3,10,,Moderate
+ZmMQTL_Chr09_1458,Plant height,Plant Architecture & Height,Chr09,117.83,116.33,119.33,3.00,2,11,,Low
+ZmMQTL_Chr09_1459,Plant height,Plant Architecture & Height,Chr09,122.25,120.75,123.75,3.00,2,12,,Low
+ZmMQTL_Chr09_1460,Plant height,Plant Architecture & Height,Chr09,129.49,127.99,130.99,3.00,2,5,,Low
+ZmMQTL_Chr09_1461,Plant height,Plant Architecture & Height,Chr09,132.35,130.85,133.85,3.00,4,6,,High
+ZmMQTL_Chr09_1462,Plant height,Plant Architecture & Height,Chr09,137.23,135.73,138.73,3.00,3,13,,Moderate
+ZmMQTL_Chr09_1463,Plant height,Plant Architecture & Height,Chr09,141.83,140.33,143.33,3.00,3,16,ZmVPP1,Moderate
+ZmMQTL_Chr09_1464,Plant height,Plant Architecture & Height,Chr09,147.23,145.73,148.73,3.00,2,10,,Low
+ZmMQTL_Chr09_1465,Plant height,Plant Architecture & Height,Chr09,152.57,151.07,154.07,3.00,2,19,,Low
+ZmMQTL_Chr09_1466,Plant height,Plant Architecture & Height,Chr09,157.63,156.13,159.13,3.00,6,23,,High
+ZmMQTL_Chr10_1467,Plant height,Plant Architecture & Height,Chr10,2.14,0.64,3.64,3.00,5,14,ZmNAC111,High
+ZmMQTL_Chr10_1468,Plant height,Plant Architecture & Height,Chr10,6.07,4.57,7.57,3.00,5,19,,High
+ZmMQTL_Chr10_1469,Plant height,Plant Architecture & Height,Chr10,13.60,12.10,15.10,3.00,2,4,,Low
+ZmMQTL_Chr10_1470,Plant height,Plant Architecture & Height,Chr10,15.54,14.04,17.04,3.00,2,2,,Low
+ZmMQTL_Chr10_1471,Plant height,Plant Architecture & Height,Chr10,26.22,24.72,27.72,3.00,2,4,,Low
+ZmMQTL_Chr10_1472,Plant height,Plant Architecture & Height,Chr10,56.84,55.34,58.34,3.00,2,4,,Low
+ZmMQTL_Chr10_1473,Plant height,Plant Architecture & Height,Chr10,64.28,62.78,65.78,3.00,2,3,,Low
+ZmMQTL_Chr10_1474,Plant height,Plant Architecture & Height,Chr10,72.68,71.18,74.18,3.00,3,3,,Moderate
+ZmMQTL_Chr10_1475,Plant height,Plant Architecture & Height,Chr10,76.00,74.50,77.50,3.00,2,3,,Low
+ZmMQTL_Chr10_1476,Plant height,Plant Architecture & Height,Chr10,82.42,80.92,83.92,3.00,2,2,,Low
+ZmMQTL_Chr10_1477,Plant height,Plant Architecture & Height,Chr10,87.55,86.05,89.05,3.00,2,9,,Low
+ZmMQTL_Chr10_1478,Plant height,Plant Architecture & Height,Chr10,97.78,96.28,99.28,3.00,3,12,,Moderate
+ZmMQTL_Chr10_1479,Plant height,Plant Architecture & Height,Chr10,113.22,111.72,114.72,3.00,3,6,,Moderate
+ZmMQTL_Chr10_1480,Plant height,Plant Architecture & Height,Chr10,116.47,114.97,117.97,3.00,2,5,,Low
+ZmMQTL_Chr10_1481,Plant height,Plant Architecture & Height,Chr10,137.53,136.03,139.03,3.00,2,13,,Low
+ZmMQTL_Chr10_1482,Plant height,Plant Architecture & Height,Chr10,142.45,140.95,143.95,3.00,3,25,crtRB1,Moderate
+ZmMQTL_Chr10_1483,Plant height,Plant Architecture & Height,Chr10,148.39,146.89,149.89,3.00,3,35,,Moderate
+ZmMQTL_Chr01_1484,Quantum efficiency of photosystem II,Plant Architecture & Height,Chr01,18.50,17.00,20.00,3.00,2,3,,Low
+ZmMQTL_Chr02_1485,Quantum efficiency of photosystem II,Plant Architecture & Height,Chr02,15.87,14.37,17.37,3.00,2,21,,Low
+ZmMQTL_Chr03_1486,Quantum efficiency of photosystem II,Plant Architecture & Height,Chr03,8.54,7.04,10.04,3.00,2,4,,Low
+ZmMQTL_Chr07_1487,Quantum efficiency of photosystem II,Plant Architecture & Height,Chr07,136.47,134.97,137.97,3.00,2,2,,Low
+ZmMQTL_Chr10_1488,Quantum efficiency of photosystem II,Plant Architecture & Height,Chr10,77.46,75.96,78.96,3.00,2,2,,Low
+ZmMQTL_Chr10_1489,Quantum efficiency of photosystem II,Plant Architecture & Height,Chr10,88.58,87.08,90.08,3.00,2,12,,Low
+ZmMQTL_Chr02_1490,Rind penetrometer resistance,Biotic Stress Resistance,Chr02,32.50,31.00,34.00,3.00,2,2,,Low
+ZmMQTL_Chr02_1491,Rind penetrometer resistance,Biotic Stress Resistance,Chr02,228.33,226.83,229.83,3.00,2,2,,Low
+ZmMQTL_Chr10_1492,Rind penetrometer resistance,Biotic Stress Resistance,Chr10,97.71,96.21,99.21,3.00,2,2,,Low
+ZmMQTL_Chr01_1493,Root Surface Area,Root & Nutrient Efficiency,Chr01,222.24,220.74,223.74,3.00,2,2,,Low
+ZmMQTL_Chr02_1494,Root Surface Area,Root & Nutrient Efficiency,Chr02,2.65,1.15,4.15,3.00,2,4,,Low
+ZmMQTL_Chr02_1495,Root Surface Area,Root & Nutrient Efficiency,Chr02,44.24,42.74,45.74,3.00,2,2,,Low
+ZmMQTL_Chr02_1496,Root Surface Area,Root & Nutrient Efficiency,Chr02,107.45,105.95,108.95,3.00,2,2,,Low
+ZmMQTL_Chr04_1497,Root Surface Area,Root & Nutrient Efficiency,Chr04,147.92,146.42,149.42,3.00,3,3,,Moderate
+ZmMQTL_Chr04_1498,Root Surface Area,Root & Nutrient Efficiency,Chr04,195.32,193.82,196.82,3.00,2,3,,Low
+ZmMQTL_Chr06_1499,Root Surface Area,Root & Nutrient Efficiency,Chr06,26.79,25.29,28.29,3.00,2,2,,Low
+ZmMQTL_Chr06_1500,Root Surface Area,Root & Nutrient Efficiency,Chr06,41.67,40.17,43.17,3.00,2,2,,Low
+ZmMQTL_Chr10_1501,Root Surface Area,Root & Nutrient Efficiency,Chr10,147.58,146.08,149.08,3.00,2,2,,Low
+ZmMQTL_Chr01_1502,Root diameter,Kernel & Ear Yield,Chr01,33.01,31.51,34.51,3.00,2,2,,Low
+ZmMQTL_Chr01_1503,Root diameter,Kernel & Ear Yield,Chr01,258.47,256.97,259.97,3.00,2,2,,Low
+ZmMQTL_Chr02_1504,Root diameter,Kernel & Ear Yield,Chr02,3.16,1.66,4.66,3.00,2,20,,Low
+ZmMQTL_Chr02_1505,Root diameter,Kernel & Ear Yield,Chr02,6.83,5.33,8.33,3.00,2,19,,Low
+ZmMQTL_Chr02_1506,Root diameter,Kernel & Ear Yield,Chr02,209.18,207.68,210.68,3.00,2,8,,Low
+ZmMQTL_Chr02_1507,Root diameter,Kernel & Ear Yield,Chr02,219.23,217.73,220.73,3.00,2,3,,Low
+ZmMQTL_Chr03_1508,Root diameter,Kernel & Ear Yield,Chr03,1.44,0.00,2.94,2.94,2,5,,Low
+ZmMQTL_Chr03_1509,Root diameter,Kernel & Ear Yield,Chr03,19.31,17.81,20.81,3.00,2,2,,Low
+ZmMQTL_Chr05_1510,Root diameter,Kernel & Ear Yield,Chr05,209.68,208.18,211.18,3.00,2,4,,Low
+ZmMQTL_Chr06_1511,Root diameter,Kernel & Ear Yield,Chr06,163.33,161.83,164.83,3.00,2,2,,Low
+ZmMQTL_Chr07_1512,Root diameter,Kernel & Ear Yield,Chr07,11.86,10.36,13.36,3.00,2,3,o2,Low
+ZmMQTL_Chr07_1513,Root diameter,Kernel & Ear Yield,Chr07,126.24,124.74,127.74,3.00,2,3,,Low
+ZmMQTL_Chr08_1514,Root diameter,Kernel & Ear Yield,Chr08,16.71,15.21,18.21,3.00,2,4,,Low
+ZmMQTL_Chr10_1515,Root diameter,Kernel & Ear Yield,Chr10,4.48,2.98,5.98,3.00,2,2,,Low
+ZmMQTL_Chr01_1516,Root dry weight,Kernel & Ear Yield,Chr01,2.03,0.53,3.53,3.00,2,5,,Low
+ZmMQTL_Chr01_1517,Root dry weight,Kernel & Ear Yield,Chr01,7.06,5.56,8.56,3.00,2,2,,Low
+ZmMQTL_Chr01_1518,Root dry weight,Kernel & Ear Yield,Chr01,11.58,10.08,13.08,3.00,2,3,,Low
+ZmMQTL_Chr01_1519,Root dry weight,Kernel & Ear Yield,Chr01,90.88,89.38,92.38,3.00,2,2,,Low
+ZmMQTL_Chr01_1520,Root dry weight,Kernel & Ear Yield,Chr01,193.28,191.78,194.78,3.00,2,2,,Low
+ZmMQTL_Chr01_1521,Root dry weight,Kernel & Ear Yield,Chr01,242.54,241.04,244.04,3.00,2,3,,Low
+ZmMQTL_Chr02_1522,Root dry weight,Kernel & Ear Yield,Chr02,0.63,0.00,2.13,2.13,2,4,,Low
+ZmMQTL_Chr02_1523,Root dry weight,Kernel & Ear Yield,Chr02,22.64,21.14,24.14,3.00,2,8,,Low
+ZmMQTL_Chr02_1524,Root dry weight,Kernel & Ear Yield,Chr02,42.54,41.04,44.04,3.00,2,2,,Low
+ZmMQTL_Chr02_1525,Root dry weight,Kernel & Ear Yield,Chr02,162.85,161.35,164.35,3.00,2,2,,Low
+ZmMQTL_Chr02_1526,Root dry weight,Kernel & Ear Yield,Chr02,217.22,215.72,218.72,3.00,3,6,,Moderate
+ZmMQTL_Chr03_1527,Root dry weight,Kernel & Ear Yield,Chr03,5.71,4.21,7.21,3.00,2,3,,Low
+ZmMQTL_Chr03_1528,Root dry weight,Kernel & Ear Yield,Chr03,219.26,217.76,220.76,3.00,2,5,,Low
+ZmMQTL_Chr03_1529,Root dry weight,Kernel & Ear Yield,Chr03,232.71,231.21,234.21,3.00,2,2,,Low
+ZmMQTL_Chr04_1530,Root dry weight,Kernel & Ear Yield,Chr04,7.94,6.44,9.44,3.00,2,3,,Low
+ZmMQTL_Chr04_1531,Root dry weight,Kernel & Ear Yield,Chr04,18.17,16.67,19.67,3.00,2,4,,Low
+ZmMQTL_Chr04_1532,Root dry weight,Kernel & Ear Yield,Chr04,117.01,115.51,118.51,3.00,2,5,,Low
+ZmMQTL_Chr04_1533,Root dry weight,Kernel & Ear Yield,Chr04,178.20,176.70,179.70,3.00,2,3,,Low
+ZmMQTL_Chr04_1534,Root dry weight,Kernel & Ear Yield,Chr04,202.76,201.26,204.26,3.00,2,3,,Low
+ZmMQTL_Chr05_1535,Root dry weight,Kernel & Ear Yield,Chr05,4.71,3.21,6.21,3.00,2,5,,Low
+ZmMQTL_Chr05_1536,Root dry weight,Kernel & Ear Yield,Chr05,182.77,181.27,184.27,3.00,2,4,,Low
+ZmMQTL_Chr05_1537,Root dry weight,Kernel & Ear Yield,Chr05,214.64,213.14,216.14,3.00,2,4,,Low
+ZmMQTL_Chr05_1538,Root dry weight,Kernel & Ear Yield,Chr05,217.34,215.84,218.84,3.00,2,6,,Low
+ZmMQTL_Chr06_1539,Root dry weight,Kernel & Ear Yield,Chr06,152.61,151.11,154.11,3.00,2,2,,Low
+ZmMQTL_Chr07_1540,Root dry weight,Kernel & Ear Yield,Chr07,165.35,163.85,166.85,3.00,2,2,,Low
+ZmMQTL_Chr07_1541,Root dry weight,Kernel & Ear Yield,Chr07,178.64,177.14,180.14,3.00,2,2,,Low
+ZmMQTL_Chr08_1542,Root dry weight,Kernel & Ear Yield,Chr08,8.35,6.85,9.85,3.00,2,3,,Low
+ZmMQTL_Chr08_1543,Root dry weight,Kernel & Ear Yield,Chr08,161.44,159.94,162.94,3.00,2,2,,Low
+ZmMQTL_Chr09_1544,Root dry weight,Kernel & Ear Yield,Chr09,6.45,4.95,7.95,3.00,2,2,,Low
+ZmMQTL_Chr09_1545,Root dry weight,Kernel & Ear Yield,Chr09,117.14,115.64,118.64,3.00,3,3,,Moderate
+ZmMQTL_Chr09_1546,Root dry weight,Kernel & Ear Yield,Chr09,124.03,122.53,125.53,3.00,2,3,,Low
+ZmMQTL_Chr09_1547,Root dry weight,Kernel & Ear Yield,Chr09,126.36,124.86,127.86,3.00,2,3,,Low
+ZmMQTL_Chr09_1548,Root dry weight,Kernel & Ear Yield,Chr09,132.37,130.87,133.87,3.00,2,3,,Low
+ZmMQTL_Chr01_1549,Root length,Kernel & Ear Yield,Chr01,193.37,191.87,194.87,3.00,2,2,,Low
+ZmMQTL_Chr01_1550,Root tip number,Root & Nutrient Efficiency,Chr01,256.01,254.51,257.51,3.00,2,2,,Low
+ZmMQTL_Chr02_1551,Root tip number,Root & Nutrient Efficiency,Chr02,22.45,20.95,23.95,3.00,2,2,,Low
+ZmMQTL_Chr05_1552,Root tip number,Root & Nutrient Efficiency,Chr05,221.74,220.24,223.24,3.00,2,2,,Low
+ZmMQTL_Chr06_1553,Root tip number,Root & Nutrient Efficiency,Chr06,154.62,153.12,156.12,3.00,2,3,,Low
+ZmMQTL_Chr02_1554,Root to shoot ratio,Root & Nutrient Efficiency,Chr02,237.41,235.91,238.91,3.00,2,2,,Low
+ZmMQTL_Chr10_1555,Root to shoot ratio,Root & Nutrient Efficiency,Chr10,142.93,141.43,144.43,3.00,2,2,crtRB1,Low
+ZmMQTL_Chr01_1556,Root volume,Root & Nutrient Efficiency,Chr01,16.54,15.04,18.04,3.00,2,2,,Low
+ZmMQTL_Chr01_1557,Root volume,Root & Nutrient Efficiency,Chr01,67.73,66.23,69.23,3.00,2,2,,Low
+ZmMQTL_Chr03_1558,Root volume,Root & Nutrient Efficiency,Chr03,31.58,30.08,33.08,3.00,2,2,,Low
+ZmMQTL_Chr04_1559,Root volume,Root & Nutrient Efficiency,Chr04,148.39,146.89,149.89,3.00,2,2,,Low
+ZmMQTL_Chr04_1560,Root volume,Root & Nutrient Efficiency,Chr04,173.02,171.52,174.52,3.00,2,2,,Low
+ZmMQTL_Chr05_1561,Root volume,Root & Nutrient Efficiency,Chr05,217.35,215.85,218.85,3.00,2,4,,Low
+ZmMQTL_Chr06_1562,Root volume,Root & Nutrient Efficiency,Chr06,33.10,31.60,34.60,3.00,3,3,,Moderate
+ZmMQTL_Chr06_1563,Root volume,Root & Nutrient Efficiency,Chr06,42.38,40.88,43.88,3.00,2,4,,Low
+ZmMQTL_Chr06_1564,Root volume,Root & Nutrient Efficiency,Chr06,57.42,55.92,58.92,3.00,2,5,,Low
+ZmMQTL_Chr09_1565,Root volume,Root & Nutrient Efficiency,Chr09,0.89,0.00,2.39,2.39,2,2,,Low
+ZmMQTL_Chr09_1566,Root volume,Root & Nutrient Efficiency,Chr09,14.58,13.08,16.08,3.00,2,3,,Low
+ZmMQTL_Chr10_1567,Root volume,Root & Nutrient Efficiency,Chr10,50.60,49.10,52.10,3.00,2,13,,Low
+ZmMQTL_Chr10_1568,Root volume,Root & Nutrient Efficiency,Chr10,142.45,140.95,143.95,3.00,2,2,crtRB1,Low
+ZmMQTL_Chr10_1569,Root volume,Root & Nutrient Efficiency,Chr10,146.24,144.74,147.74,3.00,2,3,,Low
+ZmMQTL_Chr01_1570,Seedling vigor trait,Agronomic & Physiological,Chr01,262.52,261.02,264.02,3.00,2,2,,Low
+ZmMQTL_Chr02_1571,Seedling vigor trait,Agronomic & Physiological,Chr02,10.46,8.96,11.96,3.00,2,3,,Low
+ZmMQTL_Chr07_1572,Seedling vigor trait,Agronomic & Physiological,Chr07,16.41,14.91,17.91,3.00,2,2,,Low
+ZmMQTL_Chr02_1573,Shoot biomass,Plant Architecture & Height,Chr02,222.85,221.35,224.35,3.00,2,2,,Low
+ZmMQTL_Chr02_1574,Shoot dry weight,Kernel & Ear Yield,Chr02,57.75,56.25,59.25,3.00,2,2,,Low
+ZmMQTL_Chr02_1575,Shoot dry weight,Kernel & Ear Yield,Chr02,210.85,209.35,212.35,3.00,2,3,,Low
+ZmMQTL_Chr04_1576,Shoot dry weight,Kernel & Ear Yield,Chr04,202.22,200.72,203.72,3.00,2,4,,Low
+ZmMQTL_Chr04_1577,Shoot dry weight,Kernel & Ear Yield,Chr04,238.21,236.71,239.71,3.00,2,2,,Low
+ZmMQTL_Chr06_1578,Shoot dry weight,Kernel & Ear Yield,Chr06,132.98,131.48,134.48,3.00,2,2,,Low
+ZmMQTL_Chr08_1579,Shoot dry weight,Kernel & Ear Yield,Chr08,108.25,106.75,109.75,3.00,2,2,,Low
+ZmMQTL_Chr01_1580,Shoot fresh weight,Kernel & Ear Yield,Chr01,67.09,65.59,68.59,3.00,2,2,,Low
+ZmMQTL_Chr05_1581,Shoot length,Kernel & Ear Yield,Chr05,7.95,6.45,9.45,3.00,2,2,,Low
+ZmMQTL_Chr01_1582,Silking time,Kernel & Ear Yield,Chr01,42.45,40.95,43.95,3.00,2,4,,Low
+ZmMQTL_Chr01_1583,Silking time,Kernel & Ear Yield,Chr01,47.22,45.72,48.72,3.00,2,2,,Low
+ZmMQTL_Chr01_1584,Silking time,Kernel & Ear Yield,Chr01,67.71,66.21,69.21,3.00,2,2,,Low
+ZmMQTL_Chr01_1585,Silking time,Kernel & Ear Yield,Chr01,105.97,104.47,107.47,3.00,2,3,,Low
+ZmMQTL_Chr01_1586,Silking time,Kernel & Ear Yield,Chr01,232.64,231.14,234.14,3.00,2,4,,Low
+ZmMQTL_Chr02_1587,Silking time,Kernel & Ear Yield,Chr02,81.98,80.48,83.48,3.00,2,6,,Low
+ZmMQTL_Chr02_1588,Silking time,Kernel & Ear Yield,Chr02,87.13,85.63,88.63,3.00,2,2,,Low
+ZmMQTL_Chr02_1589,Silking time,Kernel & Ear Yield,Chr02,108.14,106.64,109.64,3.00,2,2,,Low
+ZmMQTL_Chr02_1590,Silking time,Kernel & Ear Yield,Chr02,222.40,220.90,223.90,3.00,2,9,,Low
+ZmMQTL_Chr03_1591,Silking time,Kernel & Ear Yield,Chr03,4.61,3.11,6.11,3.00,2,5,,Low
+ZmMQTL_Chr03_1592,Silking time,Kernel & Ear Yield,Chr03,5.76,4.26,7.26,3.00,2,5,,Low
+ZmMQTL_Chr03_1593,Silking time,Kernel & Ear Yield,Chr03,28.47,26.97,29.97,3.00,2,4,,Low
+ZmMQTL_Chr03_1594,Silking time,Kernel & Ear Yield,Chr03,157.98,156.48,159.48,3.00,2,5,,Low
+ZmMQTL_Chr04_1595,Silking time,Kernel & Ear Yield,Chr04,22.05,20.55,23.55,3.00,2,2,,Low
+ZmMQTL_Chr04_1596,Silking time,Kernel & Ear Yield,Chr04,245.07,243.57,246.57,3.00,2,2,,Low
+ZmMQTL_Chr05_1597,Silking time,Kernel & Ear Yield,Chr05,23.85,22.35,25.35,3.00,2,4,,Low
+ZmMQTL_Chr05_1598,Silking time,Kernel & Ear Yield,Chr05,32.62,31.12,34.12,3.00,2,5,,Low
+ZmMQTL_Chr05_1599,Silking time,Kernel & Ear Yield,Chr05,146.54,145.04,148.04,3.00,2,2,,Low
+ZmMQTL_Chr05_1600,Silking time,Kernel & Ear Yield,Chr05,153.52,152.02,155.02,3.00,2,4,,Low
+ZmMQTL_Chr06_1601,Silking time,Kernel & Ear Yield,Chr06,105.98,104.48,107.48,3.00,2,3,,Low
+ZmMQTL_Chr06_1602,Silking time,Kernel & Ear Yield,Chr06,164.11,162.61,165.61,3.00,3,6,,Moderate
+ZmMQTL_Chr07_1603,Silking time,Kernel & Ear Yield,Chr07,25.97,24.47,27.47,3.00,2,2,,Low
+ZmMQTL_Chr07_1604,Silking time,Kernel & Ear Yield,Chr07,147.03,145.53,148.53,3.00,2,7,,Low
+ZmMQTL_Chr07_1605,Silking time,Kernel & Ear Yield,Chr07,157.92,156.42,159.42,3.00,2,4,,Low
+ZmMQTL_Chr07_1606,Silking time,Kernel & Ear Yield,Chr07,162.20,160.70,163.70,3.00,2,6,,Low
+ZmMQTL_Chr07_1607,Silking time,Kernel & Ear Yield,Chr07,166.17,164.67,167.67,3.00,2,6,,Low
+ZmMQTL_Chr07_1608,Silking time,Kernel & Ear Yield,Chr07,171.17,169.67,172.67,3.00,2,4,,Low
+ZmMQTL_Chr08_1609,Silking time,Kernel & Ear Yield,Chr08,124.87,123.37,126.37,3.00,2,3,,Low
+ZmMQTL_Chr08_1610,Silking time,Kernel & Ear Yield,Chr08,127.75,126.25,129.25,3.00,2,13,ZCN8,Low
+ZmMQTL_Chr08_1611,Silking time,Kernel & Ear Yield,Chr08,137.91,136.41,139.41,3.00,2,20,,Low
+ZmMQTL_Chr08_1612,Silking time,Kernel & Ear Yield,Chr08,140.01,138.51,141.51,3.00,2,3,,Low
+ZmMQTL_Chr08_1613,Silking time,Kernel & Ear Yield,Chr08,146.51,145.01,148.01,3.00,2,3,lcyE,Low
+ZmMQTL_Chr09_1614,Silking time,Kernel & Ear Yield,Chr09,71.37,69.87,72.87,3.00,2,3,,Low
+ZmMQTL_Chr10_1615,Silking time,Kernel & Ear Yield,Chr10,2.23,0.73,3.73,3.00,2,2,ZmNAC111,Low
+ZmMQTL_Chr10_1616,Silking time,Kernel & Ear Yield,Chr10,8.01,6.51,9.51,3.00,2,10,,Low
+ZmMQTL_Chr10_1617,Silking time,Kernel & Ear Yield,Chr10,10.66,9.16,12.16,3.00,2,5,,Low
+ZmMQTL_Chr10_1618,Silking time,Kernel & Ear Yield,Chr10,88.72,87.22,90.22,3.00,2,3,,Low
+ZmMQTL_Chr10_1619,Silking time,Kernel & Ear Yield,Chr10,98.73,97.23,100.23,3.00,2,8,,Low
+ZmMQTL_Chr10_1620,Silking time,Kernel & Ear Yield,Chr10,107.57,106.07,109.07,3.00,2,4,,Low
+ZmMQTL_Chr01_1621,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,92.31,90.81,93.81,3.00,2,6,,Low
+ZmMQTL_Chr01_1622,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,214.43,212.93,215.93,3.00,2,2,,Low
+ZmMQTL_Chr01_1623,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,223.33,221.83,224.83,3.00,2,7,,Low
+ZmMQTL_Chr01_1624,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,226.43,224.93,227.93,3.00,2,3,,Low
+ZmMQTL_Chr01_1625,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,257.34,255.84,258.84,3.00,2,3,,Low
+ZmMQTL_Chr01_1626,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,277.13,275.63,278.63,3.00,2,3,,Low
+ZmMQTL_Chr01_1627,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,284.48,282.98,285.98,3.00,2,4,,Low
+ZmMQTL_Chr01_1628,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,286.29,284.79,287.79,3.00,2,4,,Low
+ZmMQTL_Chr01_1629,Southern leaf blight resistance,Biotic Stress Resistance,Chr01,298.89,297.39,300.39,3.00,2,2,,Low
+ZmMQTL_Chr02_1630,Southern leaf blight resistance,Biotic Stress Resistance,Chr02,11.00,9.50,12.50,3.00,2,2,,Low
+ZmMQTL_Chr02_1631,Southern leaf blight resistance,Biotic Stress Resistance,Chr02,38.45,36.95,39.95,3.00,2,3,,Low
+ZmMQTL_Chr02_1632,Southern leaf blight resistance,Biotic Stress Resistance,Chr02,145.69,144.19,147.19,3.00,2,5,,Low
+ZmMQTL_Chr02_1633,Southern leaf blight resistance,Biotic Stress Resistance,Chr02,212.69,211.19,214.19,3.00,2,3,,Low
+ZmMQTL_Chr03_1634,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,4.39,2.89,5.89,3.00,2,6,,Low
+ZmMQTL_Chr03_1635,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,16.87,15.37,18.37,3.00,2,10,,Low
+ZmMQTL_Chr03_1636,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,22.42,20.92,23.92,3.00,2,5,,Low
+ZmMQTL_Chr03_1637,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,32.77,31.27,34.27,3.00,2,2,,Low
+ZmMQTL_Chr03_1638,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,132.43,130.93,133.93,3.00,2,2,,Low
+ZmMQTL_Chr03_1639,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,159.52,158.02,161.02,3.00,2,2,,Low
+ZmMQTL_Chr03_1640,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,184.59,183.09,186.09,3.00,2,3,,Low
+ZmMQTL_Chr03_1641,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,219.91,218.41,221.41,3.00,2,3,,Low
+ZmMQTL_Chr03_1642,Southern leaf blight resistance,Biotic Stress Resistance,Chr03,223.58,222.08,225.08,3.00,2,9,sh2,Low
+ZmMQTL_Chr04_1643,Southern leaf blight resistance,Biotic Stress Resistance,Chr04,3.06,1.56,4.56,3.00,2,7,,Low
+ZmMQTL_Chr04_1644,Southern leaf blight resistance,Biotic Stress Resistance,Chr04,74.61,73.11,76.11,3.00,2,2,,Low
+ZmMQTL_Chr04_1645,Southern leaf blight resistance,Biotic Stress Resistance,Chr04,113.59,112.09,115.09,3.00,2,2,,Low
+ZmMQTL_Chr04_1646,Southern leaf blight resistance,Biotic Stress Resistance,Chr04,186.34,184.84,187.84,3.00,2,3,,Low
+ZmMQTL_Chr04_1647,Southern leaf blight resistance,Biotic Stress Resistance,Chr04,239.18,237.68,240.68,3.00,2,4,,Low
+ZmMQTL_Chr04_1648,Southern leaf blight resistance,Biotic Stress Resistance,Chr04,240.80,239.30,242.30,3.00,2,2,,Low
+ZmMQTL_Chr05_1649,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,6.77,5.27,8.27,3.00,2,2,,Low
+ZmMQTL_Chr05_1650,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,16.12,14.62,17.62,3.00,2,4,D9,Low
+ZmMQTL_Chr05_1651,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,33.22,31.72,34.72,3.00,2,4,,Low
+ZmMQTL_Chr05_1652,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,41.86,40.36,43.36,3.00,2,3,,Low
+ZmMQTL_Chr05_1653,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,73.66,72.16,75.16,3.00,2,2,,Low
+ZmMQTL_Chr05_1654,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,157.76,156.26,159.26,3.00,2,2,,Low
+ZmMQTL_Chr05_1655,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,191.34,189.84,192.84,3.00,2,4,,Low
+ZmMQTL_Chr05_1656,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,207.33,205.83,208.83,3.00,2,2,,Low
+ZmMQTL_Chr05_1657,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,214.48,212.98,215.98,3.00,2,3,,Low
+ZmMQTL_Chr05_1658,Southern leaf blight resistance,Biotic Stress Resistance,Chr05,220.48,218.98,221.98,3.00,2,5,,Low
+ZmMQTL_Chr06_1659,Southern leaf blight resistance,Biotic Stress Resistance,Chr06,7.08,5.58,8.58,3.00,2,6,,Low
+ZmMQTL_Chr06_1660,Southern leaf blight resistance,Biotic Stress Resistance,Chr06,22.44,20.94,23.94,3.00,2,2,,Low
+ZmMQTL_Chr06_1661,Southern leaf blight resistance,Biotic Stress Resistance,Chr06,157.37,155.87,158.87,3.00,2,5,,Low
+ZmMQTL_Chr07_1662,Southern leaf blight resistance,Biotic Stress Resistance,Chr07,2.55,1.05,4.05,3.00,2,8,,Low
+ZmMQTL_Chr07_1663,Southern leaf blight resistance,Biotic Stress Resistance,Chr07,7.99,6.49,9.49,3.00,2,3,,Low
+ZmMQTL_Chr07_1664,Southern leaf blight resistance,Biotic Stress Resistance,Chr07,41.52,40.02,43.02,3.00,2,2,,Low
+ZmMQTL_Chr07_1665,Southern leaf blight resistance,Biotic Stress Resistance,Chr07,122.18,120.68,123.68,3.00,2,2,,Low
+ZmMQTL_Chr07_1666,Southern leaf blight resistance,Biotic Stress Resistance,Chr07,162.14,160.64,163.64,3.00,2,4,,Low
+ZmMQTL_Chr08_1667,Southern leaf blight resistance,Biotic Stress Resistance,Chr08,22.92,21.42,24.42,3.00,2,3,,Low
+ZmMQTL_Chr08_1668,Southern leaf blight resistance,Biotic Stress Resistance,Chr08,126.69,125.19,128.19,3.00,2,4,ZCN8,Low
+ZmMQTL_Chr08_1669,Southern leaf blight resistance,Biotic Stress Resistance,Chr08,168.04,166.54,169.54,3.00,2,4,,Low
+ZmMQTL_Chr08_1670,Southern leaf blight resistance,Biotic Stress Resistance,Chr08,172.41,170.91,173.91,3.00,2,8,,Low
+ZmMQTL_Chr08_1671,Southern leaf blight resistance,Biotic Stress Resistance,Chr08,176.59,175.09,178.09,3.00,2,7,,Low
+ZmMQTL_Chr09_1672,Southern leaf blight resistance,Biotic Stress Resistance,Chr09,16.05,14.55,17.55,3.00,2,6,,Low
+ZmMQTL_Chr09_1673,Southern leaf blight resistance,Biotic Stress Resistance,Chr09,113.42,111.92,114.92,3.00,2,5,,Low
+ZmMQTL_Chr09_1674,Southern leaf blight resistance,Biotic Stress Resistance,Chr09,120.28,118.78,121.78,3.00,2,2,,Low
+ZmMQTL_Chr10_1675,Southern leaf blight resistance,Biotic Stress Resistance,Chr10,2.64,1.14,4.14,3.00,2,7,ZmNAC111,Low
+ZmMQTL_Chr10_1676,Southern leaf blight resistance,Biotic Stress Resistance,Chr10,31.11,29.61,32.61,3.00,2,2,,Low
+ZmMQTL_Chr10_1677,Southern leaf blight resistance,Biotic Stress Resistance,Chr10,135.86,134.36,137.36,3.00,2,6,,Low
+ZmMQTL_Chr09_1678,Stalk bending strength,Plant Architecture & Height,Chr09,101.97,100.47,103.47,3.00,2,6,,Low
+ZmMQTL_Chr08_1679,Tar Spot Complex Resistance,Biotic Stress Resistance,Chr08,82.62,81.12,84.12,3.00,3,32,,Moderate
+ZmMQTL_Chr08_1680,Tar Spot Complex Resistance,Biotic Stress Resistance,Chr08,86.60,85.10,88.10,3.00,2,7,,Low
+ZmMQTL_Chr01_1681,Tassel branch number,Kernel & Ear Yield,Chr01,12.51,11.01,14.01,3.00,2,3,,Low
+ZmMQTL_Chr01_1682,Tassel branch number,Kernel & Ear Yield,Chr01,17.31,15.81,18.81,3.00,2,4,,Low
+ZmMQTL_Chr01_1683,Tassel branch number,Kernel & Ear Yield,Chr01,41.27,39.77,42.77,3.00,2,3,,Low
+ZmMQTL_Chr01_1684,Tassel branch number,Kernel & Ear Yield,Chr01,52.77,51.27,54.27,3.00,2,2,,Low
+ZmMQTL_Chr01_1685,Tassel branch number,Kernel & Ear Yield,Chr01,186.41,184.91,187.91,3.00,2,2,,Low
+ZmMQTL_Chr01_1686,Tassel branch number,Kernel & Ear Yield,Chr01,202.31,200.81,203.81,3.00,2,4,,Low
+ZmMQTL_Chr01_1687,Tassel branch number,Kernel & Ear Yield,Chr01,220.73,219.23,222.23,3.00,2,2,,Low
+ZmMQTL_Chr01_1688,Tassel branch number,Kernel & Ear Yield,Chr01,261.74,260.24,263.24,3.00,2,2,,Low
+ZmMQTL_Chr01_1689,Tassel branch number,Kernel & Ear Yield,Chr01,297.85,296.35,299.35,3.00,2,3,,Low
+ZmMQTL_Chr02_1690,Tassel branch number,Kernel & Ear Yield,Chr02,3.32,1.82,4.82,3.00,3,10,,Moderate
+ZmMQTL_Chr02_1691,Tassel branch number,Kernel & Ear Yield,Chr02,6.88,5.38,8.38,3.00,2,9,,Low
+ZmMQTL_Chr02_1692,Tassel branch number,Kernel & Ear Yield,Chr02,13.62,12.12,15.12,3.00,3,14,lg1,Moderate
+ZmMQTL_Chr02_1693,Tassel branch number,Kernel & Ear Yield,Chr02,18.09,16.59,19.59,3.00,2,6,,Low
+ZmMQTL_Chr02_1694,Tassel branch number,Kernel & Ear Yield,Chr02,24.59,23.09,26.09,3.00,2,4,,Low
+ZmMQTL_Chr02_1695,Tassel branch number,Kernel & Ear Yield,Chr02,27.87,26.37,29.37,3.00,3,10,,Moderate
+ZmMQTL_Chr02_1696,Tassel branch number,Kernel & Ear Yield,Chr02,183.70,182.20,185.20,3.00,2,4,,Low
+ZmMQTL_Chr02_1697,Tassel branch number,Kernel & Ear Yield,Chr02,190.77,189.27,192.27,3.00,3,3,,Moderate
+ZmMQTL_Chr02_1698,Tassel branch number,Kernel & Ear Yield,Chr02,212.68,211.18,214.18,3.00,2,3,,Low
+ZmMQTL_Chr02_1699,Tassel branch number,Kernel & Ear Yield,Chr02,220.63,219.13,222.13,3.00,2,2,,Low
+ZmMQTL_Chr02_1700,Tassel branch number,Kernel & Ear Yield,Chr02,241.25,239.75,242.75,3.00,2,4,,Low
+ZmMQTL_Chr03_1701,Tassel branch number,Kernel & Ear Yield,Chr03,6.66,5.16,8.16,3.00,2,2,,Low
+ZmMQTL_Chr03_1702,Tassel branch number,Kernel & Ear Yield,Chr03,48.00,46.50,49.50,3.00,2,2,,Low
+ZmMQTL_Chr03_1703,Tassel branch number,Kernel & Ear Yield,Chr03,173.76,172.26,175.26,3.00,2,4,,Low
+ZmMQTL_Chr03_1704,Tassel branch number,Kernel & Ear Yield,Chr03,182.31,180.81,183.81,3.00,4,18,,High
+ZmMQTL_Chr03_1705,Tassel branch number,Kernel & Ear Yield,Chr03,187.24,185.74,188.74,3.00,2,13,,Low
+ZmMQTL_Chr03_1706,Tassel branch number,Kernel & Ear Yield,Chr03,204.19,202.69,205.69,3.00,2,2,,Low
+ZmMQTL_Chr03_1707,Tassel branch number,Kernel & Ear Yield,Chr03,221.44,219.94,222.94,3.00,2,5,,Low
+ZmMQTL_Chr04_1708,Tassel branch number,Kernel & Ear Yield,Chr04,57.46,55.96,58.96,3.00,2,2,,Low
+ZmMQTL_Chr04_1709,Tassel branch number,Kernel & Ear Yield,Chr04,150.56,149.06,152.06,3.00,2,2,,Low
+ZmMQTL_Chr04_1710,Tassel branch number,Kernel & Ear Yield,Chr04,161.96,160.46,163.46,3.00,2,3,,Low
+ZmMQTL_Chr04_1711,Tassel branch number,Kernel & Ear Yield,Chr04,172.59,171.09,174.09,3.00,2,11,,Low
+ZmMQTL_Chr04_1712,Tassel branch number,Kernel & Ear Yield,Chr04,182.17,180.67,183.67,3.00,3,14,,Moderate
+ZmMQTL_Chr04_1713,Tassel branch number,Kernel & Ear Yield,Chr04,202.22,200.72,203.72,3.00,3,9,,Moderate
+ZmMQTL_Chr04_1714,Tassel branch number,Kernel & Ear Yield,Chr04,207.32,205.82,208.82,3.00,2,5,,Low
+ZmMQTL_Chr04_1715,Tassel branch number,Kernel & Ear Yield,Chr04,213.12,211.62,214.62,3.00,3,5,,Moderate
+ZmMQTL_Chr04_1716,Tassel branch number,Kernel & Ear Yield,Chr04,217.62,216.12,219.12,3.00,2,2,,Low
+ZmMQTL_Chr05_1717,Tassel branch number,Kernel & Ear Yield,Chr05,2.84,1.34,4.34,3.00,2,2,,Low
+ZmMQTL_Chr05_1718,Tassel branch number,Kernel & Ear Yield,Chr05,8.62,7.12,10.12,3.00,3,7,,Moderate
+ZmMQTL_Chr05_1719,Tassel branch number,Kernel & Ear Yield,Chr05,10.41,8.91,11.91,3.00,3,5,,Moderate
+ZmMQTL_Chr05_1720,Tassel branch number,Kernel & Ear Yield,Chr05,147.00,145.50,148.50,3.00,2,3,,Low
+ZmMQTL_Chr05_1721,Tassel branch number,Kernel & Ear Yield,Chr05,171.19,169.69,172.69,3.00,2,3,,Low
+ZmMQTL_Chr05_1722,Tassel branch number,Kernel & Ear Yield,Chr05,201.46,199.96,202.96,3.00,2,2,,Low
+ZmMQTL_Chr05_1723,Tassel branch number,Kernel & Ear Yield,Chr05,206.33,204.83,207.83,3.00,2,6,,Low
+ZmMQTL_Chr05_1724,Tassel branch number,Kernel & Ear Yield,Chr05,212.35,210.85,213.85,3.00,3,7,,Moderate
+ZmMQTL_Chr05_1725,Tassel branch number,Kernel & Ear Yield,Chr05,218.89,217.39,220.39,3.00,3,5,,Moderate
+ZmMQTL_Chr06_1726,Tassel branch number,Kernel & Ear Yield,Chr06,122.58,121.08,124.08,3.00,2,4,,Low
+ZmMQTL_Chr06_1727,Tassel branch number,Kernel & Ear Yield,Chr06,157.02,155.52,158.52,3.00,2,2,,Low
+ZmMQTL_Chr06_1728,Tassel branch number,Kernel & Ear Yield,Chr06,168.08,166.58,169.58,3.00,2,4,,Low
+ZmMQTL_Chr07_1729,Tassel branch number,Kernel & Ear Yield,Chr07,25.89,24.39,27.39,3.00,2,4,,Low
+ZmMQTL_Chr07_1730,Tassel branch number,Kernel & Ear Yield,Chr07,97.04,95.54,98.54,3.00,2,3,,Low
+ZmMQTL_Chr07_1731,Tassel branch number,Kernel & Ear Yield,Chr07,112.89,111.39,114.39,3.00,3,4,,Moderate
+ZmMQTL_Chr07_1732,Tassel branch number,Kernel & Ear Yield,Chr07,124.31,122.81,125.81,3.00,2,2,,Low
+ZmMQTL_Chr07_1733,Tassel branch number,Kernel & Ear Yield,Chr07,130.78,129.28,132.28,3.00,3,6,,Moderate
+ZmMQTL_Chr07_1734,Tassel branch number,Kernel & Ear Yield,Chr07,135.47,133.97,136.97,3.00,3,3,,Moderate
+ZmMQTL_Chr07_1735,Tassel branch number,Kernel & Ear Yield,Chr07,172.77,171.27,174.27,3.00,3,15,,Moderate
+ZmMQTL_Chr08_1736,Tassel branch number,Kernel & Ear Yield,Chr08,165.30,163.80,166.80,3.00,2,3,,Low
+ZmMQTL_Chr08_1737,Tassel branch number,Kernel & Ear Yield,Chr08,177.48,175.98,178.98,3.00,3,4,,Moderate
+ZmMQTL_Chr09_1738,Tassel branch number,Kernel & Ear Yield,Chr09,12.24,10.74,13.74,3.00,2,2,,Low
+ZmMQTL_Chr09_1739,Tassel branch number,Kernel & Ear Yield,Chr09,101.21,99.71,102.71,3.00,2,7,,Low
+ZmMQTL_Chr09_1740,Tassel branch number,Kernel & Ear Yield,Chr09,131.73,130.23,133.23,3.00,2,3,,Low
+ZmMQTL_Chr09_1741,Tassel branch number,Kernel & Ear Yield,Chr09,152.32,150.82,153.82,3.00,2,2,,Low
+ZmMQTL_Chr09_1742,Tassel branch number,Kernel & Ear Yield,Chr09,157.58,156.08,159.08,3.00,2,7,,Low
+ZmMQTL_Chr10_1743,Tassel branch number,Kernel & Ear Yield,Chr10,7.78,6.28,9.28,3.00,3,4,,Moderate
+ZmMQTL_Chr10_1744,Tassel branch number,Kernel & Ear Yield,Chr10,13.88,12.38,15.38,3.00,2,2,,Low
+ZmMQTL_Chr10_1745,Tassel branch number,Kernel & Ear Yield,Chr10,92.52,91.02,94.02,3.00,2,2,ZmCCT10,Low
+ZmMQTL_Chr10_1746,Tassel branch number,Kernel & Ear Yield,Chr10,146.85,145.35,148.35,3.00,2,2,,Low
+ZmMQTL_Chr01_1747,Tassel branch zone length,Kernel & Ear Yield,Chr01,27.87,26.37,29.37,3.00,2,6,,Low
+ZmMQTL_Chr01_1748,Tassel branch zone length,Kernel & Ear Yield,Chr01,263.00,261.50,264.50,3.00,2,2,,Low
+ZmMQTL_Chr02_1749,Tassel branch zone length,Kernel & Ear Yield,Chr02,38.33,36.83,39.83,3.00,2,3,,Low
+ZmMQTL_Chr02_1750,Tassel branch zone length,Kernel & Ear Yield,Chr02,43.57,42.07,45.07,3.00,2,3,,Low
+ZmMQTL_Chr02_1751,Tassel branch zone length,Kernel & Ear Yield,Chr02,61.46,59.96,62.96,3.00,2,3,,Low
+ZmMQTL_Chr02_1752,Tassel branch zone length,Kernel & Ear Yield,Chr02,188.30,186.80,189.80,3.00,2,3,,Low
+ZmMQTL_Chr02_1753,Tassel branch zone length,Kernel & Ear Yield,Chr02,206.07,204.57,207.57,3.00,2,3,,Low
+ZmMQTL_Chr05_1754,Tassel branch zone length,Kernel & Ear Yield,Chr05,16.53,15.03,18.03,3.00,2,3,D9,Low
+ZmMQTL_Chr05_1755,Tassel branch zone length,Kernel & Ear Yield,Chr05,176.63,175.13,178.13,3.00,2,6,,Low
+ZmMQTL_Chr06_1756,Tassel branch zone length,Kernel & Ear Yield,Chr06,153.89,152.39,155.39,3.00,2,5,,Low
+ZmMQTL_Chr06_1757,Tassel branch zone length,Kernel & Ear Yield,Chr06,168.48,166.98,169.98,3.00,2,6,,Low
+ZmMQTL_Chr07_1758,Tassel branch zone length,Kernel & Ear Yield,Chr07,101.96,100.46,103.46,3.00,2,2,,Low
+ZmMQTL_Chr07_1759,Tassel branch zone length,Kernel & Ear Yield,Chr07,121.88,120.38,123.38,3.00,2,2,,Low
+ZmMQTL_Chr01_1760,Tassel length,Kernel & Ear Yield,Chr01,6.00,4.50,7.50,3.00,2,2,,Low
+ZmMQTL_Chr01_1761,Tassel length,Kernel & Ear Yield,Chr01,17.17,15.67,18.67,3.00,3,10,,Moderate
+ZmMQTL_Chr01_1762,Tassel length,Kernel & Ear Yield,Chr01,23.23,21.73,24.73,3.00,2,8,,Low
+ZmMQTL_Chr01_1763,Tassel length,Kernel & Ear Yield,Chr01,25.94,24.44,27.44,3.00,3,5,,Moderate
+ZmMQTL_Chr01_1764,Tassel length,Kernel & Ear Yield,Chr01,32.08,30.58,33.58,3.00,2,7,,Low
+ZmMQTL_Chr01_1765,Tassel length,Kernel & Ear Yield,Chr01,52.52,51.02,54.02,3.00,3,10,,Moderate
+ZmMQTL_Chr01_1766,Tassel length,Kernel & Ear Yield,Chr01,58.02,56.52,59.52,3.00,2,6,,Low
+ZmMQTL_Chr01_1767,Tassel length,Kernel & Ear Yield,Chr01,106.28,104.78,107.78,3.00,2,4,,Low
+ZmMQTL_Chr01_1768,Tassel length,Kernel & Ear Yield,Chr01,183.65,182.15,185.15,3.00,2,4,,Low
+ZmMQTL_Chr01_1769,Tassel length,Kernel & Ear Yield,Chr01,186.52,185.02,188.02,3.00,2,4,,Low
+ZmMQTL_Chr01_1770,Tassel length,Kernel & Ear Yield,Chr01,191.57,190.07,193.07,3.00,2,8,,Low
+ZmMQTL_Chr01_1771,Tassel length,Kernel & Ear Yield,Chr01,218.12,216.62,219.62,3.00,2,2,,Low
+ZmMQTL_Chr01_1772,Tassel length,Kernel & Ear Yield,Chr01,242.41,240.91,243.91,3.00,3,3,,Moderate
+ZmMQTL_Chr01_1773,Tassel length,Kernel & Ear Yield,Chr01,252.36,250.86,253.86,3.00,2,4,,Low
+ZmMQTL_Chr01_1774,Tassel length,Kernel & Ear Yield,Chr01,255.43,253.93,256.93,3.00,2,6,,Low
+ZmMQTL_Chr01_1775,Tassel length,Kernel & Ear Yield,Chr01,272.52,271.02,274.02,3.00,2,2,tb1,Low
+ZmMQTL_Chr01_1776,Tassel length,Kernel & Ear Yield,Chr01,278.53,277.03,280.03,3.00,3,7,D8,Moderate
+ZmMQTL_Chr01_1777,Tassel length,Kernel & Ear Yield,Chr01,282.85,281.35,284.35,3.00,2,9,,Low
+ZmMQTL_Chr01_1778,Tassel length,Kernel & Ear Yield,Chr01,286.16,284.66,287.66,3.00,2,7,,Low
+ZmMQTL_Chr01_1779,Tassel length,Kernel & Ear Yield,Chr01,290.21,288.71,291.71,3.00,2,3,,Low
+ZmMQTL_Chr01_1780,Tassel length,Kernel & Ear Yield,Chr01,306.13,304.63,307.63,3.00,2,2,,Low
+ZmMQTL_Chr02_1781,Tassel length,Kernel & Ear Yield,Chr02,3.64,2.14,5.14,3.00,3,4,,Moderate
+ZmMQTL_Chr02_1782,Tassel length,Kernel & Ear Yield,Chr02,6.77,5.27,8.27,3.00,3,9,,Moderate
+ZmMQTL_Chr02_1783,Tassel length,Kernel & Ear Yield,Chr02,52.71,51.21,54.21,3.00,2,4,,Low
+ZmMQTL_Chr02_1784,Tassel length,Kernel & Ear Yield,Chr02,222.14,220.64,223.64,3.00,2,2,,Low
+ZmMQTL_Chr03_1785,Tassel length,Kernel & Ear Yield,Chr03,2.79,1.29,4.29,3.00,2,3,,Low
+ZmMQTL_Chr03_1786,Tassel length,Kernel & Ear Yield,Chr03,8.66,7.16,10.16,3.00,3,9,,Moderate
+ZmMQTL_Chr03_1787,Tassel length,Kernel & Ear Yield,Chr03,19.10,17.60,20.60,3.00,2,2,,Low
+ZmMQTL_Chr03_1788,Tassel length,Kernel & Ear Yield,Chr03,168.96,167.46,170.46,3.00,2,2,,Low
+ZmMQTL_Chr03_1789,Tassel length,Kernel & Ear Yield,Chr03,196.61,195.11,198.11,3.00,2,2,,Low
+ZmMQTL_Chr03_1790,Tassel length,Kernel & Ear Yield,Chr03,208.32,206.82,209.82,3.00,2,6,,Low
+ZmMQTL_Chr03_1791,Tassel length,Kernel & Ear Yield,Chr03,212.26,210.76,213.76,3.00,2,5,,Low
+ZmMQTL_Chr04_1792,Tassel length,Kernel & Ear Yield,Chr04,5.40,3.90,6.90,3.00,2,2,,Low
+ZmMQTL_Chr04_1793,Tassel length,Kernel & Ear Yield,Chr04,27.56,26.06,29.06,3.00,2,5,,Low
+ZmMQTL_Chr04_1794,Tassel length,Kernel & Ear Yield,Chr04,33.58,32.08,35.08,3.00,2,2,,Low
+ZmMQTL_Chr04_1795,Tassel length,Kernel & Ear Yield,Chr04,148.72,147.22,150.22,3.00,2,3,,Low
+ZmMQTL_Chr04_1796,Tassel length,Kernel & Ear Yield,Chr04,158.06,156.56,159.56,3.00,2,3,,Low
+ZmMQTL_Chr04_1797,Tassel length,Kernel & Ear Yield,Chr04,186.42,184.92,187.92,3.00,2,3,,Low
+ZmMQTL_Chr04_1798,Tassel length,Kernel & Ear Yield,Chr04,190.89,189.39,192.39,3.00,2,5,,Low
+ZmMQTL_Chr04_1799,Tassel length,Kernel & Ear Yield,Chr04,195.98,194.48,197.48,3.00,2,2,,Low
+ZmMQTL_Chr04_1800,Tassel length,Kernel & Ear Yield,Chr04,210.53,209.03,212.03,3.00,2,3,,Low
+ZmMQTL_Chr04_1801,Tassel length,Kernel & Ear Yield,Chr04,222.85,221.35,224.35,3.00,2,7,,Low
+ZmMQTL_Chr04_1802,Tassel length,Kernel & Ear Yield,Chr04,242.16,240.66,243.66,3.00,2,9,,Low
+ZmMQTL_Chr05_1803,Tassel length,Kernel & Ear Yield,Chr05,6.35,4.85,7.85,3.00,3,7,,Moderate
+ZmMQTL_Chr05_1804,Tassel length,Kernel & Ear Yield,Chr05,58.76,57.26,60.26,3.00,2,3,,Low
+ZmMQTL_Chr05_1805,Tassel length,Kernel & Ear Yield,Chr05,67.92,66.42,69.42,3.00,2,3,,Low
+ZmMQTL_Chr05_1806,Tassel length,Kernel & Ear Yield,Chr05,83.00,81.50,84.50,3.00,2,3,,Low
+ZmMQTL_Chr05_1807,Tassel length,Kernel & Ear Yield,Chr05,92.12,90.62,93.62,3.00,2,3,,Low
+ZmMQTL_Chr05_1808,Tassel length,Kernel & Ear Yield,Chr05,136.98,135.48,138.48,3.00,2,3,,Low
+ZmMQTL_Chr05_1809,Tassel length,Kernel & Ear Yield,Chr05,178.97,177.47,180.47,3.00,2,3,,Low
+ZmMQTL_Chr05_1810,Tassel length,Kernel & Ear Yield,Chr05,186.18,184.68,187.68,3.00,3,3,,Moderate
+ZmMQTL_Chr05_1811,Tassel length,Kernel & Ear Yield,Chr05,192.00,190.50,193.50,3.00,2,3,,Low
+ZmMQTL_Chr05_1812,Tassel length,Kernel & Ear Yield,Chr05,203.84,202.34,205.34,3.00,2,2,,Low
+ZmMQTL_Chr05_1813,Tassel length,Kernel & Ear Yield,Chr05,206.63,205.13,208.13,3.00,3,6,,Moderate
+ZmMQTL_Chr05_1814,Tassel length,Kernel & Ear Yield,Chr05,219.01,217.51,220.51,3.00,2,2,,Low
+ZmMQTL_Chr06_1815,Tassel length,Kernel & Ear Yield,Chr06,29.11,27.61,30.61,3.00,2,6,,Low
+ZmMQTL_Chr06_1816,Tassel length,Kernel & Ear Yield,Chr06,32.87,31.37,34.37,3.00,2,12,,Low
+ZmMQTL_Chr06_1817,Tassel length,Kernel & Ear Yield,Chr06,66.64,65.14,68.14,3.00,2,4,y1,Low
+ZmMQTL_Chr06_1818,Tassel length,Kernel & Ear Yield,Chr06,116.44,114.94,117.94,3.00,2,3,,Low
+ZmMQTL_Chr06_1819,Tassel length,Kernel & Ear Yield,Chr06,122.70,121.20,124.20,3.00,2,3,,Low
+ZmMQTL_Chr06_1820,Tassel length,Kernel & Ear Yield,Chr06,137.00,135.50,138.50,3.00,3,3,,Moderate
+ZmMQTL_Chr06_1821,Tassel length,Kernel & Ear Yield,Chr06,143.00,141.50,144.50,3.00,2,3,,Low
+ZmMQTL_Chr06_1822,Tassel length,Kernel & Ear Yield,Chr06,148.73,147.23,150.23,3.00,3,4,,Moderate
+ZmMQTL_Chr06_1823,Tassel length,Kernel & Ear Yield,Chr06,153.97,152.47,155.47,3.00,3,8,,Moderate
+ZmMQTL_Chr06_1824,Tassel length,Kernel & Ear Yield,Chr06,159.25,157.75,160.75,3.00,3,8,,Moderate
+ZmMQTL_Chr07_1825,Tassel length,Kernel & Ear Yield,Chr07,3.37,1.87,4.87,3.00,2,2,,Low
+ZmMQTL_Chr07_1826,Tassel length,Kernel & Ear Yield,Chr07,8.11,6.61,9.61,3.00,2,2,,Low
+ZmMQTL_Chr07_1827,Tassel length,Kernel & Ear Yield,Chr07,37.26,35.76,38.76,3.00,2,2,,Low
+ZmMQTL_Chr07_1828,Tassel length,Kernel & Ear Yield,Chr07,106.10,104.60,107.60,3.00,2,4,,Low
+ZmMQTL_Chr07_1829,Tassel length,Kernel & Ear Yield,Chr07,122.24,120.74,123.74,3.00,2,3,,Low
+ZmMQTL_Chr07_1830,Tassel length,Kernel & Ear Yield,Chr07,136.95,135.45,138.45,3.00,2,4,,Low
+ZmMQTL_Chr07_1831,Tassel length,Kernel & Ear Yield,Chr07,149.33,147.83,150.83,3.00,2,3,,Low
+ZmMQTL_Chr07_1832,Tassel length,Kernel & Ear Yield,Chr07,158.18,156.68,159.68,3.00,3,5,,Moderate
+ZmMQTL_Chr07_1833,Tassel length,Kernel & Ear Yield,Chr07,169.23,167.73,170.73,3.00,2,2,,Low
+ZmMQTL_Chr07_1834,Tassel length,Kernel & Ear Yield,Chr07,172.83,171.33,174.33,3.00,2,5,,Low
+ZmMQTL_Chr08_1835,Tassel length,Kernel & Ear Yield,Chr08,7.18,5.68,8.68,3.00,2,2,,Low
+ZmMQTL_Chr08_1836,Tassel length,Kernel & Ear Yield,Chr08,113.09,111.59,114.59,3.00,2,2,,Low
+ZmMQTL_Chr08_1837,Tassel length,Kernel & Ear Yield,Chr08,120.81,119.31,122.31,3.00,2,3,,Low
+ZmMQTL_Chr08_1838,Tassel length,Kernel & Ear Yield,Chr08,142.47,140.97,143.97,3.00,2,4,,Low
+ZmMQTL_Chr08_1839,Tassel length,Kernel & Ear Yield,Chr08,165.32,163.82,166.82,3.00,2,3,,Low
+ZmMQTL_Chr08_1840,Tassel length,Kernel & Ear Yield,Chr08,178.64,177.14,180.14,3.00,2,17,,Low
+ZmMQTL_Chr09_1841,Tassel length,Kernel & Ear Yield,Chr09,12.57,11.07,14.07,3.00,2,6,,Low
+ZmMQTL_Chr09_1842,Tassel length,Kernel & Ear Yield,Chr09,28.86,27.36,30.36,3.00,2,2,,Low
+ZmMQTL_Chr09_1843,Tassel length,Kernel & Ear Yield,Chr09,30.95,29.45,32.45,3.00,2,4,,Low
+ZmMQTL_Chr09_1844,Tassel length,Kernel & Ear Yield,Chr09,46.34,44.84,47.84,3.00,2,3,,Low
+ZmMQTL_Chr09_1845,Tassel length,Kernel & Ear Yield,Chr09,69.11,67.61,70.61,3.00,2,2,,Low
+ZmMQTL_Chr09_1846,Tassel length,Kernel & Ear Yield,Chr09,100.67,99.17,102.17,3.00,2,3,,Low
+ZmMQTL_Chr09_1847,Tassel length,Kernel & Ear Yield,Chr09,106.48,104.98,107.98,3.00,2,3,,Low
+ZmMQTL_Chr09_1848,Tassel length,Kernel & Ear Yield,Chr09,111.74,110.24,113.24,3.00,2,2,,Low
+ZmMQTL_Chr09_1849,Tassel length,Kernel & Ear Yield,Chr09,128.61,127.11,130.11,3.00,2,3,,Low
+ZmMQTL_Chr09_1850,Tassel length,Kernel & Ear Yield,Chr09,133.97,132.47,135.47,3.00,3,7,,Moderate
+ZmMQTL_Chr09_1851,Tassel length,Kernel & Ear Yield,Chr09,149.14,147.64,150.64,3.00,3,4,,Moderate
+ZmMQTL_Chr09_1852,Tassel length,Kernel & Ear Yield,Chr09,154.46,152.96,155.96,3.00,2,5,,Low
+ZmMQTL_Chr10_1853,Tassel length,Kernel & Ear Yield,Chr10,10.57,9.07,12.07,3.00,2,2,,Low
+ZmMQTL_Chr10_1854,Tassel length,Kernel & Ear Yield,Chr10,15.12,13.62,16.62,3.00,2,2,,Low
+ZmMQTL_Chr10_1855,Tassel length,Kernel & Ear Yield,Chr10,23.66,22.16,25.16,3.00,2,4,,Low
+ZmMQTL_Chr10_1856,Tassel length,Kernel & Ear Yield,Chr10,118.12,116.62,119.62,3.00,2,2,,Low
+ZmMQTL_Chr10_1857,Tassel length,Kernel & Ear Yield,Chr10,142.32,140.82,143.82,3.00,2,3,crtRB1,Low
+ZmMQTL_Chr01_1858,Tassel spike length,Kernel & Ear Yield,Chr01,15.51,14.01,17.01,3.00,2,9,,Low
+ZmMQTL_Chr01_1859,Tassel spike length,Kernel & Ear Yield,Chr01,282.82,281.32,284.32,3.00,2,6,,Low
+ZmMQTL_Chr01_1860,Tassel spike length,Kernel & Ear Yield,Chr01,304.30,302.80,305.80,3.00,2,5,,Low
+ZmMQTL_Chr05_1861,Tassel spike length,Kernel & Ear Yield,Chr05,7.99,6.49,9.49,3.00,2,4,,Low
+ZmMQTL_Chr05_1862,Tassel spike length,Kernel & Ear Yield,Chr05,181.77,180.27,183.27,3.00,2,2,,Low
+ZmMQTL_Chr06_1863,Tassel spike length,Kernel & Ear Yield,Chr06,159.16,157.66,160.66,3.00,2,4,,Low
+ZmMQTL_Chr06_1864,Tassel spike length,Kernel & Ear Yield,Chr06,168.64,167.14,170.14,3.00,2,4,,Low
+ZmMQTL_Chr07_1865,Tassel spike length,Kernel & Ear Yield,Chr07,5.15,3.65,6.65,3.00,2,3,,Low
+ZmMQTL_Chr07_1866,Tassel spike length,Kernel & Ear Yield,Chr07,148.86,147.36,150.36,3.00,2,4,,Low
+ZmMQTL_Chr07_1867,Tassel spike length,Kernel & Ear Yield,Chr07,172.61,171.11,174.11,3.00,2,10,,Low
+ZmMQTL_Chr02_1868,Total biomass yield,Kernel & Ear Yield,Chr02,212.75,211.25,214.25,3.00,2,3,,Low
+ZmMQTL_Chr05_1869,Total biomass yield,Kernel & Ear Yield,Chr05,172.84,171.34,174.34,3.00,2,3,,Low
+ZmMQTL_Chr07_1870,Total biomass yield,Kernel & Ear Yield,Chr07,21.48,19.98,22.98,3.00,2,2,,Low
+ZmMQTL_Chr09_1871,Total biomass yield,Kernel & Ear Yield,Chr09,103.32,101.82,104.82,3.00,2,2,,Low
+ZmMQTL_Chr01_1872,Total root length,Kernel & Ear Yield,Chr01,5.57,4.07,7.07,3.00,2,2,,Low
+ZmMQTL_Chr01_1873,Total root length,Kernel & Ear Yield,Chr01,51.17,49.67,52.67,3.00,2,2,,Low
+ZmMQTL_Chr01_1874,Total root length,Kernel & Ear Yield,Chr01,203.09,201.59,204.59,3.00,2,2,,Low
+ZmMQTL_Chr02_1875,Total root length,Kernel & Ear Yield,Chr02,108.52,107.02,110.02,3.00,2,5,,Low
+ZmMQTL_Chr02_1876,Total root length,Kernel & Ear Yield,Chr02,163.35,161.85,164.85,3.00,2,3,,Low
+ZmMQTL_Chr02_1877,Total root length,Kernel & Ear Yield,Chr02,217.39,215.89,218.89,3.00,2,2,,Low
+ZmMQTL_Chr02_1878,Total root length,Kernel & Ear Yield,Chr02,227.41,225.91,228.91,3.00,2,2,,Low
+ZmMQTL_Chr03_1879,Total root length,Kernel & Ear Yield,Chr03,1.64,0.14,3.14,3.00,2,6,,Low
+ZmMQTL_Chr03_1880,Total root length,Kernel & Ear Yield,Chr03,202.32,200.82,203.82,3.00,2,2,,Low
+ZmMQTL_Chr04_1881,Total root length,Kernel & Ear Yield,Chr04,246.45,244.95,247.95,3.00,2,2,,Low
+ZmMQTL_Chr05_1882,Total root length,Kernel & Ear Yield,Chr05,156.64,155.14,158.14,3.00,2,2,,Low
+ZmMQTL_Chr05_1883,Total root length,Kernel & Ear Yield,Chr05,217.62,216.12,219.12,3.00,2,4,,Low
+ZmMQTL_Chr06_1884,Total root length,Kernel & Ear Yield,Chr06,68.28,66.78,69.78,3.00,2,2,y1,Low
+ZmMQTL_Chr06_1885,Total root length,Kernel & Ear Yield,Chr06,88.91,87.41,90.41,3.00,2,3,,Low
+ZmMQTL_Chr07_1886,Total root length,Kernel & Ear Yield,Chr07,12.55,11.05,14.05,3.00,2,2,,Low
+ZmMQTL_Chr07_1887,Total root length,Kernel & Ear Yield,Chr07,179.90,178.40,181.40,3.00,2,3,,Low
+ZmMQTL_Chr08_1888,Total root length,Kernel & Ear Yield,Chr08,128.26,126.76,129.76,3.00,3,3,,Moderate
+ZmMQTL_Chr08_1889,Total root length,Kernel & Ear Yield,Chr08,168.31,166.81,169.81,3.00,2,2,,Low
+ZmMQTL_Chr09_1890,Total root length,Kernel & Ear Yield,Chr09,12.60,11.10,14.10,3.00,2,2,,Low
+ZmMQTL_Chr10_1891,Total root length,Kernel & Ear Yield,Chr10,77.94,76.44,79.44,3.00,2,2,,Low
+ZmMQTL_Chr01_1892,Upper Leaf Angle,Leaf & Canopy Architecture,Chr01,32.86,31.36,34.36,3.00,2,3,,Low
+ZmMQTL_Chr01_1893,Upper Leaf Angle,Leaf & Canopy Architecture,Chr01,121.13,119.63,122.63,3.00,2,2,,Low
+ZmMQTL_Chr01_1894,Upper Leaf Angle,Leaf & Canopy Architecture,Chr01,176.00,174.50,177.50,3.00,2,2,,Low
+ZmMQTL_Chr01_1895,Upper Leaf Angle,Leaf & Canopy Architecture,Chr01,237.21,235.71,238.71,3.00,2,2,,Low
+ZmMQTL_Chr01_1896,Upper Leaf Angle,Leaf & Canopy Architecture,Chr01,253.42,251.92,254.92,3.00,2,2,,Low
+ZmMQTL_Chr02_1897,Upper Leaf Angle,Leaf & Canopy Architecture,Chr02,3.34,1.84,4.84,3.00,2,6,,Low
+ZmMQTL_Chr02_1898,Upper Leaf Angle,Leaf & Canopy Architecture,Chr02,14.59,13.09,16.09,3.00,2,4,,Low
+ZmMQTL_Chr02_1899,Upper Leaf Angle,Leaf & Canopy Architecture,Chr02,15.19,13.69,16.69,3.00,2,3,,Low
+ZmMQTL_Chr03_1900,Upper Leaf Angle,Leaf & Canopy Architecture,Chr03,38.09,36.59,39.59,3.00,2,2,,Low
+ZmMQTL_Chr03_1901,Upper Leaf Angle,Leaf & Canopy Architecture,Chr03,153.74,152.24,155.24,3.00,2,2,,Low
+ZmMQTL_Chr03_1902,Upper Leaf Angle,Leaf & Canopy Architecture,Chr03,163.20,161.70,164.70,3.00,2,4,,Low
+ZmMQTL_Chr03_1903,Upper Leaf Angle,Leaf & Canopy Architecture,Chr03,168.83,167.33,170.33,3.00,2,3,,Low
+ZmMQTL_Chr03_1904,Upper Leaf Angle,Leaf & Canopy Architecture,Chr03,173.58,172.08,175.08,3.00,2,2,,Low
+ZmMQTL_Chr03_1905,Upper Leaf Angle,Leaf & Canopy Architecture,Chr03,178.76,177.26,180.26,3.00,2,6,,Low
+ZmMQTL_Chr03_1906,Upper Leaf Angle,Leaf & Canopy Architecture,Chr03,180.93,179.43,182.43,3.00,2,4,lg2,Low
+ZmMQTL_Chr06_1907,Upper Leaf Angle,Leaf & Canopy Architecture,Chr06,95.98,94.48,97.48,3.00,2,5,,Low
+ZmMQTL_Chr07_1908,Upper Leaf Angle,Leaf & Canopy Architecture,Chr07,132.45,130.95,133.95,3.00,2,3,,Low
+ZmMQTL_Chr07_1909,Upper Leaf Angle,Leaf & Canopy Architecture,Chr07,173.53,172.03,175.03,3.00,2,5,,Low
+ZmMQTL_Chr08_1910,Upper Leaf Angle,Leaf & Canopy Architecture,Chr08,1.66,0.16,3.16,3.00,2,5,,Low
+ZmMQTL_Chr08_1911,Upper Leaf Angle,Leaf & Canopy Architecture,Chr08,164.23,162.73,165.73,3.00,2,2,,Low
+ZmMQTL_Chr08_1912,Upper Leaf Angle,Leaf & Canopy Architecture,Chr08,173.13,171.63,174.63,3.00,2,4,,Low
+ZmMQTL_Chr09_1913,Upper Leaf Angle,Leaf & Canopy Architecture,Chr09,47.17,45.67,48.67,3.00,2,3,,Low
+ZmMQTL_Chr09_1914,Upper Leaf Angle,Leaf & Canopy Architecture,Chr09,150.50,149.00,152.00,3.00,2,6,,Low
+ZmMQTL_Chr10_1915,Upper Leaf Angle,Leaf & Canopy Architecture,Chr10,102.70,101.20,104.20,3.00,2,2,,Low
+ZmMQTL_Chr10_1916,Upper Leaf Angle,Leaf & Canopy Architecture,Chr10,121.94,120.44,123.44,3.00,2,2,,Low
+ZmMQTL_Chr10_1917,Upper Leaf Angle,Leaf & Canopy Architecture,Chr10,143.70,142.20,145.20,3.00,2,5,,Low
+ZmMQTL_Chr07_1918,Zinc concentration,Kernel Quality & Nutrition,Chr07,178.84,177.34,180.34,3.00,2,2,,Low

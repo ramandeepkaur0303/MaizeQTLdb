@@ -8,7 +8,7 @@
    "description": "Genes the studies name as candidates.",
    "rows": 4706,
    "columns": 13,
-   "bytes": 794754
+   "bytes": 804556
   },
   {
    "group": "Other",
@@ -48,7 +48,7 @@
    "description": "Every 1-Mb window with its study count and q value.",
    "rows": 2138,
    "columns": 8,
-   "bytes": 87740
+   "bytes": 87193
   },
   {
    "group": "Analyses",
@@ -58,7 +58,7 @@
    "description": "Regions where more independent studies map loci than chance gives.",
    "rows": 2,
    "columns": 15,
-   "bytes": 1949
+   "bytes": 1960
   },
   {
    "group": "Other",
@@ -146,9 +146,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 5739,
+   "rows": 4425,
    "columns": 11,
-   "bytes": 955119
+   "bytes": 812741
   },
   {
    "group": "Other",
@@ -216,9 +216,9 @@
    "path": "qtl.csv",
    "file": "qtl.csv",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 155860,
-   "columns": 29,
-   "bytes": 38625623
+   "rows": 205539,
+   "columns": 31,
+   "bytes": 67188907
   },
   {
    "group": "Other",

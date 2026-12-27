@@ -1,0 +1,125 @@
+parent,child,role,group
+Gordon Hopkins Red,Reid Yellow Dent,female,Founder OPV
+Little Yellow,Reid Yellow Dent,male,Founder OPV
+16-line Stiff Stalk Synthetic,Iowa Stiff Stalk Synthetic (BSSS),female,Stiff Stalk (SS)
+Reid Yellow Dent derived,Iowa Stiff Stalk Synthetic (BSSS),male,Stiff Stalk (SS)
+Reid Yellow Dent (selection),Iodent,female,Iodent (NSS)
+Reid Yellow Dent,Iodent,male,Iodent (NSS)
+Pride of the North,Minnesota 13,female,Northern Flint/Dent
+Open-pollinated,Minnesota 13,male,Northern Flint/Dent
+Iowa Stiff Stalk Synthetic (BSSS),B14,female,Stiff Stalk (SS)
+BSSS C0,B14,male,Stiff Stalk (SS)
+Iowa Stiff Stalk Synthetic (BSSS),B37,female,Stiff Stalk (SS)
+BSSS C0,B37,male,Stiff Stalk (SS)
+Iowa Stiff Stalk Synthetic (BSSS),B73,female,Stiff Stalk (SS)
+BSSS C5 (HT),B73,male,Stiff Stalk (SS)
+Iowa Stiff Stalk Synthetic (BSSS),B84,female,Stiff Stalk (SS)
+BSSS C7 (HT),B84,male,Stiff Stalk (SS)
+Mt42,A632,female,Stiff Stalk (SS)
+B14*4,A632,male,Stiff Stalk (SS)
+V3,CM105,female,Stiff Stalk (SS)
+B14*2,CM105,male,Stiff Stalk (SS)
+B73,LH132,female,Stiff Stalk (SS)
+H93//B73,LH132,male,Stiff Stalk (SS)
+LH119,LH195,female,Stiff Stalk (SS)
+LH132,LH195,male,Stiff Stalk (SS)
+A3G-3-3-1-3,PHG39,female,Stiff Stalk (SS)
+A34-16,PHG39,male,Stiff Stalk (SS)
+PHB09,PHJ40,female,Stiff Stalk (SS)
+PHB36,PHJ40,male,Stiff Stalk (SS)
+Iowa Stiff Stalk Synthetic (BSSS),N28,female,Stiff Stalk (SS)
+BSSS C0,N28,male,Stiff Stalk (SS)
+Lancaster Sure Crop,C103,female,Lancaster (NSS)
+Lancaster Sure Crop,C103,male,Lancaster (NSS)
+Krug,CI187-2,female,Non-Stiff Stalk
+Reid Yellow Dent,CI187-2,male,Non-Stiff Stalk
+CI187-2,Mo17,female,Lancaster (NSS)
+C103,Mo17,male,Lancaster (NSS)
+Lancaster Sure Crop,Oh40B,female,Lancaster (NSS)
+8-line composite,Oh40B,male,Lancaster (NSS)
+Oh40B,Oh43,female,Non-Stiff Stalk
+W8,Oh43,male,Non-Stiff Stalk
+A171,A619,female,Non-Stiff Stalk
+Oh43*2,A619,male,Non-Stiff Stalk
+Mo17*2,LH51,female,Lancaster (NSS)
+H99,LH51,male,Lancaster (NSS)
+610,LH82,female,Non-Stiff Stalk
+LH7,LH82,male,Non-Stiff Stalk
+PHG35,PH207,female,Iodent (NSS)
+PHG39-rel (Iodent),PH207,male,Iodent (NSS)
+PH848,PHG29,female,Iodent (NSS)
+PH207,PHG29,male,Iodent (NSS)
+W25,W22,female,Non-Stiff Stalk
+B10,W22,male,Non-Stiff Stalk
+WF9,W64A,female,Non-Stiff Stalk
+CI187-2,W64A,male,Non-Stiff Stalk
+4-29,A188,female,Non-Stiff Stalk
+64*4,A188,male,Non-Stiff Stalk
+Illinois Synthetic 60C,H99,female,Non-Stiff Stalk
+Synthetic,H99,male,Non-Stiff Stalk
+BSCB1(R)C9,B97,female,Non-Stiff Stalk
+Iowa Corn Borer Syn,B97,male,Non-Stiff Stalk
+Tuxpeño/Antigua,CML52,female,Tropical
+CIMMYT Pop 590,CML52,male,Tropical
+Antigua/Veracruz,CML69,female,Tropical
+CIMMYT Pop 590,CML69,male,Tropical
+Pop 29,CML103,female,Tropical
+CIMMYT Subtropical,CML103,male,Tropical
+Suwan-1,CML228,female,Tropical
+Thai Composite,CML228,male,Tropical
+G24,CML247,female,Tropical
+Tuxpeño,CML247,male,Tropical
+Pop 43,CML277,female,Tropical
+La Posta,CML277,male,Tropical
+Pop 21,CML322,female,Tropical
+Tuxpeño Sequía,CML322,male,Tropical
+Pop 590,CML333,female,Tropical
+CIMMYT MBR,CML333,male,Tropical
+Supergold,Hp301,female,Popcorn
+Popcorn,Hp301,male,Popcorn
+Country Gentleman,Il14H,female,Sweet corn
+Sweet corn,Il14H,male,Sweet corn
+Purdue Bantam,P39,female,Sweet corn
+Golden Bantam,P39,male,Sweet corn
+Suwan-1(S)C4,Ki3,female,Tropical
+Thai Composite,Ki3,male,Tropical
+Suwan-1(S)C4,Ki11,female,Tropical
+Thai Composite,Ki11,male,Tropical
+Boone County White,Ky21,female,Mixed / White
+White Dent,Ky21,male,Mixed / White
+21A,M37W,female,Mixed / Tropical
+Jellicorse,M37W,male,Mixed / Tropical
+K64r,M162W,female,Mixed
+B1138T,M162W,male,Mixed
+Mo22,Mo18W,female,Mixed / White
+WF9,Mo18W,male,Mixed / White
+A619,MS71,female,Non-Stiff Stalk
+R168,MS71,male,Non-Stiff Stalk
+NC296,NC350,female,Tropical/Temperate
+Tzi8,NC350,male,Tropical/Temperate
+NC296,NC358,female,Mixed
+B73,NC358,male,Mixed
+Oh07,Oh7B,female,Non-Stiff Stalk
+38-11,Oh7B,male,Non-Stiff Stalk
+Yellow Surecropper,Tx303,female,Tropical/Mixed
+TZSR-W,Tzi8,female,Tropical
+IITA Streak-Resistant,Tzi8,male,Tropical
+Tang Si Ping Tou,Huangzaosi,female,Tang SPT (China)
+U8112,Ye478,female,Reid-PA (China)
+Shen5003,Ye478,male,Reid-PA (China)
+Ye478 (variant),Zheng58,female,Reid-PA (China)
+Ye478,Zheng58,male,Reid-PA (China)
+Huangzaosi,Chang7-2,female,Tang SPT (China)
+V59//S901,Chang7-2,male,Tang SPT (China)
+Zheng58,Zhengdan 958,female,Elite Hybrid
+Chang7-2,Zhengdan 958,male,Elite Hybrid
+Bai Gu Lv 9,Dan340,female,Luda Red Cob
+Pod corn,Dan340,male,Luda Red Cob
+Lacaune,F2,female,European Flint
+Lacaune,F7,female,European Flint
+Lizargarate,EP1,female,European Flint
+German Flint,DK105,male,European Flint
+Pop 500,CML312,female,Subtropical
+CIMMYT Subtropical,CML312,male,Subtropical
+Pop 43,CML444,female,Subtropical
+CIMMYT Subtropical,CML444,male,Subtropical

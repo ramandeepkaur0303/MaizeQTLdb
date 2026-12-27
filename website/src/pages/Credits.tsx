@@ -48,7 +48,7 @@ export default function Credits() {
       <section className="mt-10 space-y-3">
         <h2 className="text-xl font-semibold">Imagery</h2>
         <p className="text-sm text-wheat-700">
-          Home-page photograph: "Maize field north of Beech Grove, AR" by Brandonrush, Wikimedia Commons, released
+          Home-page photograph: "Maize field in Bavaria in Summer 2013.JPG" by High Contrast, Wikimedia Commons, released
           under CC0 (<a className="underline" href="https://commons.wikimedia.org/wiki/File:Maize_field_north_of_Beech_Grove,_AR.jpg" target="_blank" rel="noreferrer">source</a>).
         </p>
       </section>

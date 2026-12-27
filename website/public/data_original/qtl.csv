@@ -1,0 +1,229 @@
+id,record_type,trait,trait_category,locus_name,chromosome,start_bp,end_bp,pos_bp,lod,neg_log10_p,pve,candidate_gene,reference,study_id,pmid,year,source
+ZmQTL_00001,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qPHE5-1,Chr05,214800000,215800000,215300000,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00002,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qPHE5-2,Chr05,367,1000367,500367,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00003,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qEHE2-1,Chr02,103700000,104700000,104200000,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00004,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qEHE5-1,Chr05,372,1000372,500372,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00005,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qPEHE2-1,Chr02,27000000,28000000,27500000,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00006,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qETLE3-1,Chr03,39800000,40800000,40300000,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00007,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qETLE6-1,Chr06,92300000,93300000,92800000,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00008,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qETLE10-1,Chr10,80600000,81600000,81100000,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00009,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qKRE2-1,Chr02,158400000,159400000,158900000,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00010,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qKRE3-1,Chr03,194700000,195700000,195200000,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00011,QTL,QTL mapping and transcriptome analysis reveal,Agronomic & Physiological,qKRE3-2,Chr03,324,1000324,500324,,,,,Zhang F (2026),43100698,43100698,2026,Europe PMC Open-Access Literature
+ZmQTL_00012,QTL,Genetic Dissection of Shelling Percentage in,Agronomic & Physiological,qSP7,Chr07,166930000,167930000,167430000,4.1,,3.41,,Bai Y (2026),42074502,42074502,2026,Europe PMC Open-Access Literature
+ZmQTL_00013,QTL,Genetic Dissection of Shelling Percentage in,Agronomic & Physiological,qSP7,Chr07,162170000,163170000,162670000,4.99,,3.35,,Bai Y (2026),42074502,42074502,2026,Europe PMC Open-Access Literature
+ZmQTL_00014,QTL,Genetic Dissection of Shelling Percentage in,Agronomic & Physiological,qSP7,Chr07,161620000,162620000,162120000,4.91,,3.39,,Bai Y (2026),42074502,42074502,2026,Europe PMC Open-Access Literature
+ZmQTL_00015,QTL,Genetic Dissection of Shelling Percentage in,Agronomic & Physiological,qSP10,Chr10,122710000,123710000,123210000,5.9,,4.56,,Bai Y (2026),42074502,42074502,2026,Europe PMC Open-Access Literature
+ZmQTL_00016,QTL,Genetic Dissection of Shelling Percentage in,Agronomic & Physiological,qSP10,Chr10,129060000,130060000,129560000,6.84,,2.96,,Bai Y (2026),42074502,42074502,2026,Europe PMC Open-Access Literature
+ZmQTL_00017,QTL,Genetic Dissection of Shelling Percentage in,Agronomic & Physiological,qSP10,Chr10,93910000,94910000,94410000,6.83,,6.45,,Bai Y (2026),42074502,42074502,2026,Europe PMC Open-Access Literature
+ZmQTL_00018,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr03_18,Chr03,161374700,162374700,161874700,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00019,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr04_19,Chr04,123145300,124145300,123645300,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00020,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr04_20,Chr04,178802900,179802900,179302900,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00021,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr04_21,Chr04,178802900,179802900,179302900,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00022,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr04_22,Chr04,178802900,179802900,179302900,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00023,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr04_23,Chr04,178802900,179802900,179302900,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00024,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr04_24,Chr04,178802900,179802900,179302900,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00025,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr07_25,Chr07,72823800,73823800,73323800,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00026,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr07_26,Chr07,181232300,182232300,181732300,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00027,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr07_27,Chr07,181232300,182232300,181732300,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00028,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr08_28,Chr08,15122200,16122200,15622200,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00029,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr08_29,Chr08,15122200,16122200,15622200,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00030,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr08_30,Chr08,116122300,117122300,116622300,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00031,QTL,Quantitative trait loci mapping of heterosis,Agronomic & Physiological,qChr08_31,Chr08,116122300,117122300,116622300,,,,,Li X (2026),41526813,41526813,2026,Europe PMC Open-Access Literature
+ZmQTL_00032,QTL,Identification of a Major QTL Controlling Mai,Agronomic & Physiological,qLRN7,Chr07,16998001,17998001,17498001,,,,,Liu D (2026),42589616,42589616,2026,Europe PMC Open-Access Literature
+ZmQTL_00033,QTL,Identification of a Major QTL Controlling Mai,Agronomic & Physiological,qLRN9,Chr09,16242001,17242001,16742001,,,,,Liu D (2026),42589616,42589616,2026,Europe PMC Open-Access Literature
+ZmQTL_00034,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qHI2,Chr02,40120000,41120000,40620000,,,69,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00035,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qHI3,Chr03,10080000,11080000,10580000,,,35,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00036,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qHI6,Chr06,15810000,16810000,16310000,,,2,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00037,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qHI8,Chr08,38940000,39940000,39440000,,,41,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00038,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr02_38,Chr02,186384027,187384027,186884027,,,0.58,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00039,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr02_39,Chr02,186384242,187384242,186884242,,,0.28,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00040,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr02_40,Chr02,186384636,187384636,186884636,,,0.43,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00041,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr03_41,Chr03,217212966,218212966,217712966,,,0.34,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00042,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr03_42,Chr03,217212967,218212967,217712967,,,0.34,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00043,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr03_43,Chr03,217214782,218214782,217714782,,,0.27,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00044,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr08_44,Chr08,144700162,145700162,145200162,,,0.27,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00045,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr08_45,Chr08,144700252,145700252,145200252,,,0.31,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00046,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr08_46,Chr08,144700393,145700393,145200393,,,0.5,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00047,QTL,QTL-Seq Identifies Extra QTLs and Candidate G,Agronomic & Physiological,qChr08_47,Chr08,144700487,145700487,145200487,,,0.72,,Khammona K (2026),41901373,41901373,2026,Europe PMC Open-Access Literature
+ZmQTL_00048,QTL,U1/HAE,Agronomic & Physiological,qU1,Chr01,165467245,166467245,165967245,,,9.79,,Li X (2026),41751525,41751525,2026,Europe PMC Open-Access Literature
+ZmQTL_00049,QTL,U1/HAE,Agronomic & Physiological,qU2,Chr07,148457037,149457037,148957037,,,9.55,,Li X (2026),41751525,41751525,2026,Europe PMC Open-Access Literature
+ZmQTL_00050,QTL,U1/PH,Agronomic & Physiological,qU3,Chr01,165433756,166433756,165933756,,,10.55,,Li X (2026),41751525,41751525,2026,Europe PMC Open-Access Literature
+ZmQTL_00051,QTL,U1/PH,Agronomic & Physiological,qU4,Chr05,6757775,7757775,7257775,,,9.73,,Li X (2026),41751525,41751525,2026,Europe PMC Open-Access Literature
+ZmQTL_00052,QTL,"CW, EL, HKW, ED, KRN",Agronomic & Physiological,MQTL1,Chr01,145300000,146300000,145800000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00053,QTL,"EW, HKW, KRN, KNR, GW",Agronomic & Physiological,MQTL2,Chr01,205900000,206900000,206400000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00054,QTL,"CW, ED, EL, EW, KL, HKW, KRN, KNR",Agronomic & Physiological,MQTL3,Chr01,431,1000431,500431,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00055,QTL,HKW,Agronomic & Physiological,MQTL4,Chr01,519,1000519,500519,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00056,QTL,"CD, ED, EL, HKW",Agronomic & Physiological,MQTL5,Chr01,662,1000662,500662,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00057,QTL,"CD, CW, ED, EL, EW, HKW, KRN",Agronomic & Physiological,MQTL6,Chr01,748,1000748,500748,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00058,QTL,"CD, KRN",Agronomic & Physiological,MQTL7,Chr01,874,1000874,500874,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00059,QTL,"CW, KRN",Agronomic & Physiological,MQTL8,Chr01,1113,1001113,501113,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00060,QTL,"ED, EL, EW, HKW, GWP, KRN, KNR",Agronomic & Physiological,MQTL9,Chr02,56400000,57400000,56900000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00061,QTL,"CW, EW, KRN",Agronomic & Physiological,MQTL10,Chr02,229200000,230200000,229700000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00062,QTL,"ED, HKW, KRN, GW",Agronomic & Physiological,MQTL12,Chr02,372,1000372,500372,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00063,QTL,"EW, KRN, KW, HKW, GW",Agronomic & Physiological,MQTL13,Chr02,421,1000421,500421,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00064,QTL,"ED, EL, KRN",Agronomic & Physiological,MQTL14,Chr02,584,1000584,500584,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00065,QTL,"ED, EL, HKW",Agronomic & Physiological,MQTL15,Chr03,7600000,8600000,8100000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00066,QTL,"CW, ED, EL, KL, EW, KNR, KRN, HKW, GW",Agronomic & Physiological,MQTL16,Chr03,141500000,142500000,142000000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00067,QTL,"CW, ED, HKW",Agronomic & Physiological,MQTL17,Chr03,189000000,190000000,189500000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00068,QTL,KRN,Agronomic & Physiological,MQTL19,Chr03,508,1000508,500508,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00069,QTL,"ED, EL, KRN",Agronomic & Physiological,MQTL20,Chr03,612,1000612,500612,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00070,QTL,"CD, CW, EL, HKW",Agronomic & Physiological,MQTL21,Chr04,141500000,142500000,142000000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00071,QTL,"CW, EL, EW, HKW, KRN",Agronomic & Physiological,MQTL23,Chr04,511,1000511,500511,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00072,QTL,"CW, EW, HKW, KRN",Agronomic & Physiological,MQTL24,Chr04,608,1000608,500608,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00073,QTL,"ED, EL, KRN",Agronomic & Physiological,MQTL25,Chr04,663,1000663,500663,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00074,QTL,HKW,Agronomic & Physiological,MQTL26,Chr05,82400000,83400000,82900000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00075,QTL,"ED, KL, HKW, KRN",Agronomic & Physiological,MQTL28,Chr05,420,1000420,500420,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00076,QTL,"ED, EL, EW",Agronomic & Physiological,MQTL29,Chr05,543,1000543,500543,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00077,QTL,"CW, HKW",Agronomic & Physiological,MQTL30,Chr06,70100000,71100000,70600000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00078,QTL,"CD, KL, EL, KW",Agronomic & Physiological,MQTL32,Chr06,386,1000386,500386,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00079,QTL,"ED, HKW, KRN",Agronomic & Physiological,MQTL33,Chr07,164900000,165900000,165400000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00080,QTL,"CW, ED, HKW, KRN",Agronomic & Physiological,MQTL35,Chr07,385,1000385,500385,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00081,QTL,EL,Agronomic & Physiological,MQTL36,Chr07,463,1000463,500463,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00082,QTL,"EL, EW, KNR, GW",Agronomic & Physiological,MQTL38,Chr08,343,1000343,500343,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00083,QTL,"EL, HKW, KRN",Agronomic & Physiological,MQTL41,Chr09,479,1000479,500479,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00084,QTL,"EL, HKW, KRN, KNR",Agronomic & Physiological,MQTL42,Chr10,96300000,97300000,96800000,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00085,QTL,"ED, EL, EW, KNR, KRN, GW",Agronomic & Physiological,MQTL44,Chr10,460,1000460,500460,,,,,Li X (2025),41095208,41095208,2025,Europe PMC Open-Access Literature
+ZmQTL_00086,QTL,"QPH&lt;sub&gt;1.01&lt;/sub&gt;, a dominant QT",Agronomic & Physiological,qPH1.01,Chr01,4770076,5770076,5270076,,,,,Chen C (2025),41267357,41267357,2025,Europe PMC Open-Access Literature
+ZmQTL_00087,QTL,"QPH&lt;sub&gt;1.01&lt;/sub&gt;, a dominant QT",Agronomic & Physiological,qPH2.05,Chr02,97620009,98620009,98120009,,,,,Chen C (2025),41267357,41267357,2025,Europe PMC Open-Access Literature
+ZmQTL_00088,QTL,"QPH&lt;sub&gt;1.01&lt;/sub&gt;, a dominant QT",Agronomic & Physiological,qPH7.02,Chr07,34140001,35140001,34640001,,,,,Chen C (2025),41267357,41267357,2025,Europe PMC Open-Access Literature
+ZmQTL_00089,QTL,"QPH&lt;sub&gt;1.01&lt;/sub&gt;, a dominant QT",Agronomic & Physiological,qPH9.01,Chr09,4830181,5830181,5330181,,,,,Chen C (2025),41267357,41267357,2025,Europe PMC Open-Access Literature
+ZmQTL_00090,QTL,Mining candidate genes for maize plant height,Plant Architecture & Height,qChr01_90,Chr01,201909524,202909524,202409524,,,2.48% (3.60E,,Qian F (2025),40625872,40625872,2025,Europe PMC Open-Access Literature
+ZmQTL_00091,QTL,Mining candidate genes for maize plant height,Plant Architecture & Height,qChr03_91,Chr03,200267362,201267362,200767362,,,1.31% (3.32E,,Qian F (2025),40625872,40625872,2025,Europe PMC Open-Access Literature
+ZmQTL_00092,QTL,Mining candidate genes for maize plant height,Plant Architecture & Height,qChr02_92,Chr02,79335071,80335071,79835071,,,,,Qian F (2025),40625872,40625872,2025,Europe PMC Open-Access Literature
+ZmQTL_00093,QTL,Mining candidate genes for maize plant height,Plant Architecture & Height,qChr07_93,Chr07,157639029,158639029,158139029,,,,,Qian F (2025),40625872,40625872,2025,Europe PMC Open-Access Literature
+ZmQTL_00094,QTL,Mining candidate genes for maize plant height,Plant Architecture & Height,qChr02_94,Chr02,221912962,222912962,222412962,,,,,Qian F (2025),40625872,40625872,2025,Europe PMC Open-Access Literature
+ZmQTL_00095,QTL,"PH, EH",Agronomic & Physiological,MQTL1–1,Chr01,30900000,31900000,31400000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00096,QTL,"PH, EH",Agronomic & Physiological,MQTL1–2,Chr01,130300000,131300000,130800000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00097,QTL,"PH, EH",Agronomic & Physiological,MQTL1–3,Chr01,232500000,233500000,233000000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00098,QTL,EH,Agronomic & Physiological,MQTL1–4,Chr01,402,1000402,500402,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00099,QTL,PH,Agronomic & Physiological,MQTL1–5,Chr01,488,1000488,500488,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00100,QTL,"PH, EH",Agronomic & Physiological,MQTL1–6,Chr01,779,1000779,500779,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00101,QTL,"PH, EH",Agronomic & Physiological,MQTL2–1,Chr02,54900000,55900000,55400000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00102,QTL,"PH, EH",Agronomic & Physiological,MQTL2–2,Chr02,89100000,90100000,89600000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00103,QTL,"PH, EH",Agronomic & Physiological,MQTL2–3,Chr02,404,1000404,500404,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00104,QTL,"PH, EH",Agronomic & Physiological,MQTL3–1,Chr03,108400000,109400000,108900000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00105,QTL,"PH, EH",Agronomic & Physiological,MQTL3–2,Chr03,193900000,194900000,194400000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00106,QTL,"PH, EH",Agronomic & Physiological,MQTL3–3,Chr03,350,1000350,500350,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00107,QTL,"PH, EH",Agronomic & Physiological,MQTL3–4,Chr03,474,1000474,500474,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00108,QTL,"PH, EH",Agronomic & Physiological,MQTL3–5,Chr03,567,1000567,500567,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00109,QTL,"PH, EH",Agronomic & Physiological,MQTL3–6,Chr03,803,1000803,500803,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00110,QTL,EH,Agronomic & Physiological,MQTL4–2,Chr04,535,1000535,500535,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00111,QTL,"PH, EH",Agronomic & Physiological,MQTL5–1,Chr05,586,1000586,500586,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00112,QTL,"PH, EH",Agronomic & Physiological,MQTL7–2,Chr07,401,1000401,500401,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00113,QTL,"PH, EH",Agronomic & Physiological,MQTL8–2,Chr08,348,1000348,500348,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00114,QTL,PH,Agronomic & Physiological,MQTL8–3,Chr08,505,1000505,500505,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00115,QTL,"PH, EH",Agronomic & Physiological,MQTL10–1,Chr10,68700000,69700000,69200000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00116,QTL,PH,Agronomic & Physiological,MQTL10–2,Chr10,144900000,145900000,145400000,,,,,Li X (2025),40647952,40647952,2025,Europe PMC Open-Access Literature
+ZmQTL_00117,QTL,Hunting for the genetic loci underlying root,Root & Nutrient Efficiency,qRLR1,Chr03,163610000,164610000,164110000,,,,,Mu X (2025),41249958,41249958,2025,Europe PMC Open-Access Literature
+ZmQTL_00118,QTL,Hunting for the genetic loci underlying root,Root & Nutrient Efficiency,qRLR2,Chr06,24390000,25390000,24890000,,,,,Mu X (2025),41249958,41249958,2025,Europe PMC Open-Access Literature
+ZmQTL_00119,QTL,Hunting for the genetic loci underlying root,Root & Nutrient Efficiency,qRLR3,Chr06,41340000,42340000,41840000,,,,,Mu X (2025),41249958,41249958,2025,Europe PMC Open-Access Literature
+ZmQTL_00120,QTL,Hunting for the genetic loci underlying root,Root & Nutrient Efficiency,qRLR4,Chr08,35520000,36520000,36020000,,,,,Mu X (2025),41249958,41249958,2025,Europe PMC Open-Access Literature
+ZmQTL_00121,QTL,Hunting for the genetic loci underlying root,Root & Nutrient Efficiency,qRLR5,Chr08,80070000,81070000,80570000,,,,,Mu X (2025),41249958,41249958,2025,Europe PMC Open-Access Literature
+ZmQTL_00122,QTL,Hunting for the genetic loci underlying root,Root & Nutrient Efficiency,qRLR6,Chr08,137160000,138160000,137660000,,,,,Mu X (2025),41249958,41249958,2025,Europe PMC Open-Access Literature
+ZmQTL_00123,QTL,Hunting for the genetic loci underlying root,Root & Nutrient Efficiency,qRLR7,Chr10,33360000,34360000,33860000,,,,,Mu X (2025),41249958,41249958,2025,Europe PMC Open-Access Literature
+ZmQTL_00124,QTL,Hunting for the genetic loci underlying root,Root & Nutrient Efficiency,qRLR8,Chr10,51320000,52320000,51820000,,,,,Mu X (2025),41249958,41249958,2025,Europe PMC Open-Access Literature
+ZmQTL_00125,QTL,QTL Mapping and Candidate Gene Screening for,Agronomic & Physiological,qOIL-1-1,Chr01,240930000,256570000,248750000,3.34,,,,Wu J (2025),40284069,40284069,2025,Europe PMC Open-Access Literature
+ZmQTL_00126,QTL,QTL Mapping and Candidate Gene Screening for,Agronomic & Physiological,qOIL-3-1,Chr03,6530000,12140000,9335000,3.03,,,,Wu J (2025),40284069,40284069,2025,Europe PMC Open-Access Literature
+ZmQTL_00127,QTL,QTL Mapping and Candidate Gene Screening for,Agronomic & Physiological,qOIL-4-1,Chr04,11400000,139470000,75435000,4.71,,,,Wu J (2025),40284069,40284069,2025,Europe PMC Open-Access Literature
+ZmQTL_00128,QTL,QTL Mapping and Candidate Gene Screening for,Agronomic & Physiological,qOIL-5-1,Chr05,3820000,7250000,5535000,3.37,,,,Wu J (2025),40284069,40284069,2025,Europe PMC Open-Access Literature
+ZmQTL_00129,QTL,QTL Mapping and Candidate Gene Screening for,Agronomic & Physiological,qOIL-6-1,Chr06,88910000,102890000,95900000,3.51,,,,Wu J (2025),40284069,40284069,2025,Europe PMC Open-Access Literature
+ZmQTL_00130,QTL,QTL Mapping and Candidate Gene Screening for,Agronomic & Physiological,qOIL-8-1,Chr08,22650000,116150000,69400000,3.06,,,,Wu J (2025),40284069,40284069,2025,Europe PMC Open-Access Literature
+ZmQTL_00131,QTL,PH,Agronomic & Physiological,qPH1-1,Chr01,106550000,147170000,126860000,24.25,,19.23,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00132,QTL,PH,Agronomic & Physiological,qPH1-2,Chr01,275980000,279440000,277710000,16.50,,10.26,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00133,QTL,PH,Agronomic & Physiological,qPH2-1,Chr02,189180000,189180000,189180000,6.73,,3.69,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00134,QTL,PH,Agronomic & Physiological,qPH2-3,Chr02,213880000,214050000,213965000,4.02,,2.11,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00135,QTL,PH,Agronomic & Physiological,qPH3,Chr03,141310000,149280000,145295000,7.48,,4.08,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00136,QTL,PH,Agronomic & Physiological,qPH7-1,Chr07,24830000,25830000,25330000,4.29,,2.31,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00137,QTL,PH,Agronomic & Physiological,qPH7-2,Chr07,160180000,161470000,160825000,10.62,,6.13,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00138,QTL,PH,Agronomic & Physiological,qPH8-5,Chr08,170420000,170960000,170690000,5.40,,2.94,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00139,QTL,PH,Agronomic & Physiological,qPH8-6,Chr08,127660000,137300000,132480000,3.79,,2.00,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00140,QTL,PH,Agronomic & Physiological,qPH10-2,Chr10,144630000,144910000,144770000,5.51,,2.90,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00141,QTL,EH,Agronomic & Physiological,qEH1-1,Chr01,106550000,147170000,126860000,6.19,,1.04,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00142,QTL,EH,Agronomic & Physiological,qEH1-4,Chr01,275980000,279440000,277710000,4.17,,0.62,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00143,QTL,EH,Agronomic & Physiological,qEH3-1,Chr03,43620000,45240000,44430000,80.27,,37.26,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00144,QTL,EH,Agronomic & Physiological,qEH3-2,Chr03,149830000,149830000,149830000,5.13,,0.78,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00145,QTL,EH,Agronomic & Physiological,qEH6,Chr06,161330000,162220000,161775000,4.46,,0.67,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00146,QTL,EH,Agronomic & Physiological,qEH7-1,Chr07,138720000,138920000,138820000,3.90,,0.59,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00147,QTL,EH,Agronomic & Physiological,qEH10,Chr10,136960000,137280000,137120000,5.75,,0.87,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00148,QTL,PH,Agronomic & Physiological,qPH2-2,Chr02,207810000,208020000,207915000,3.74,,0.96,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00149,QTL,PH,Agronomic & Physiological,qPH7-3,Chr07,167260000,167260000,167260000,14.57,,4.26,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00150,QTL,PH,Agronomic & Physiological,qPH7-4,Chr07,168130000,168440000,168285000,7.24,,1.93,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00151,QTL,PH,Agronomic & Physiological,qPH8-1,Chr08,22510000,22560000,22535000,35.08,,13.77,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00152,QTL,PH,Agronomic & Physiological,qPH8-2,Chr08,23890000,24130000,24010000,24.40,,8.54,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00153,QTL,PH,Agronomic & Physiological,qPH10-1,Chr10,6870000,8150000,7510000,3.96,,1.06,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00154,QTL,EH,Agronomic & Physiological,qEH7-2,Chr07,167770000,167880000,167825000,4.55,,4.66,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00155,QTL,EH,Agronomic & Physiological,qEH7-4,Chr07,174540000,174580000,174560000,6.24,,6.61,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00156,QTL,EH,Agronomic & Physiological,qEH9-1,Chr09,11460000,12720000,12090000,3.78,,3.89,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00157,QTL,EH,Agronomic & Physiological,qEH9-2,Chr09,141030000,142460000,141745000,7.87,,8.83,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00158,QTL,PH,Agronomic & Physiological,qPH4,Chr04,183240000,183760000,183500000,3.69,,4.21,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00159,QTL,PH,Agronomic & Physiological,qPH8-3,Chr08,116550000,117350000,116950000,4.12,,4.81,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00160,QTL,PH,Agronomic & Physiological,qPH8-4,Chr08,124650000,128590000,126620000,7.87,,9.55,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00161,QTL,EH,Agronomic & Physiological,qEH1-2,Chr01,224140000,225400000,224770000,6.31,,1.89,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00162,QTL,EH,Agronomic & Physiological,qEH1-3,Chr01,256730000,257640000,257185000,3.94,,1.15,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00163,QTL,EH,Agronomic & Physiological,qEH7-3,Chr07,173290000,174010000,173650000,19.77,,7.11,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00164,QTL,EH,Agronomic & Physiological,qEH7-4,Chr07,174540000,174580000,174560000,26.97,,10.59,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00165,QTL,PH,Agronomic & Physiological,qPH1-1,Chr01,106550000,147170000,126860000,12.11,,3.70,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00166,QTL,PH,Agronomic & Physiological,qPH1-2,Chr01,275980000,279440000,277710000,8.39,,2.09,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00167,QTL,PH,Agronomic & Physiological,qPH7-2,Chr07,160180000,161470000,160825000,5.84,,1.31,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00168,QTL,PH,Agronomic & Physiological,qPH7-3,Chr07,167260000,167260000,167260000,9.82,,1.24,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00169,QTL,PH,Agronomic & Physiological,qPH7-4,Chr07,168130000,168440000,168285000,5.62,,0.56,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00170,QTL,PH,Agronomic & Physiological,qPH8-1,Chr08,22510000,22560000,22535000,29.34,,3.80,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00171,QTL,PH,Agronomic & Physiological,qPH8-2,Chr08,23890000,24130000,24010000,19.33,,2.31,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00172,QTL,PH,Agronomic & Physiological,qPH8-3,Chr08,116550000,117350000,116950000,4.41,,0.43,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00173,QTL,PH,Agronomic & Physiological,qPH8-4,Chr08,124650000,128590000,126620000,8.38,,0.80,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00174,QTL,EH,Agronomic & Physiological,qEH1-2,Chr01,224140000,225400000,224770000,5.22,,0.57,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00175,QTL,EH,Agronomic & Physiological,qEH1-3,Chr01,256730000,257640000,257185000,4.84,,0.23,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00176,QTL,EH,Agronomic & Physiological,qEH3-1,Chr03,43620000,45240000,44430000,41.36,,2.63,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00177,QTL,EH,Agronomic & Physiological,qEH7-3,Chr07,173290000,174010000,173650000,21.37,,1.70,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00178,QTL,EH,Agronomic & Physiological,qEH7-4,Chr07,174540000,174580000,174560000,22.23,,3.78,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00179,QTL,EH,Agronomic & Physiological,qEH9-2,Chr09,141030000,142460000,141745000,7.00,,0.45,,Yang H (2024),38590752,38590752,2024,Europe PMC Open-Access Literature
+ZmQTL_00180,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,vitamin E synthesis 4,Chr05,205825585,206825585,206325585,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00181,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,homogentisate phytyltransferase 1,Chr09,110047718,111047718,110547718,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00182,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,Tocopherol cyclase/sucrose export defective 1 (SXD,Chr05,136805707,137805707,137305707,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00183,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,"2-methyl-6-phytyl-1,4-hydroquinone methyltransfera",Chr01,175969708,176969708,176469708,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00184,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,Homogentisate geranylgeranyltransferase/HGGT,Chr02,206364248,207364248,206864248,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00185,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,Homogentisate geranylgeranyltransferase/HGGT,Chr03,5766073,6766073,6266073,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00186,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,Homogentisate geranylgeranyltransferase/HGGT,Chr09,51047616,52047616,51547616,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00187,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,Homogentisate geranylgeranyltransferase/HGGT,Chr09,95895574,96895574,96395574,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00188,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,vte5—vitamin E synthesis 5,Chr02,2509566,3509566,3009566,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00189,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,Geranylgeranyl diphosphate reductase/Geranylgerany,Chr05,212543655,213543655,213043655,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00190,QTL,A Summary of Two Decades of QTL and Candidate,Agronomic & Physiological,hppd1—4-hydroxyphenylpyruvate dioxygenase 1,Chr05,86084654,87084654,86584654,,,,,Kassem MA (2024),38674406,38674406,2024,Europe PMC Open-Access Literature
+ZmQTL_00191,QTL,Axis,Agronomic & Physiological,qChr04_191,Chr04,167403585,168403585,167903585,,,0.18,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00192,QTL,Axis,Agronomic & Physiological,qChr04_192,Chr04,167403585,168403585,167903585,,,0.18,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00193,QTL,Kernel,Kernel & Ear Yield,qChr05_193,Chr05,2356674,3356674,2856674,,,0.10,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00194,QTL,Axis,Agronomic & Physiological,qChr06_194,Chr06,155668107,156668107,156168107,,,0.13,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00195,QTL,Axis,Agronomic & Physiological,qChr06_195,Chr06,155668107,156668107,156168107,,,0.10,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00196,QTL,Axis,Agronomic & Physiological,qChr06_196,Chr06,155668107,156668107,156168107,,,0.13,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00197,QTL,Stem,Plant Architecture & Height,qChr10_197,Chr10,127359876,128359876,127859876,,,0.23,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00198,QTL,Stem,Plant Architecture & Height,qChr10_198,Chr10,127359876,128359876,127859876,,,0.17,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00199,QTL,Stem,Plant Architecture & Height,qChr10_199,Chr10,127359876,128359876,127859876,,,0.24,,Gao J (2024),38397246,38397246,2024,Europe PMC Open-Access Literature
+ZmQTL_00200,QTL,ERN,Agronomic & Physiological,qChr01_200,Chr01,3069018,4069018,3569018,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00201,QTL,ERN,Agronomic & Physiological,qChr05_201,Chr05,212791755,213791755,213291755,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00202,QTL,ED,Agronomic & Physiological,qChr05_202,Chr05,5898430,6898430,6398430,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00203,QTL,"ERN, ED",Agronomic & Physiological,qChr03_203,Chr03,194720972,195720972,195220972,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00204,QTL,"ERN, ED",Agronomic & Physiological,qChr03_204,Chr03,218404753,219404753,218904753,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00205,QTL,"ERN, ED",Agronomic & Physiological,qChr07_205,Chr07,168679099,169679099,169179099,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00206,QTL,EW,Agronomic & Physiological,qChr06_206,Chr06,88904986,89904986,89404986,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00207,QTL,EW,Agronomic & Physiological,qChr09_207,Chr09,140213959,141213959,140713959,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00208,QTL,"EW, HKW",Agronomic & Physiological,qChr09_208,Chr09,75603144,76603144,76103144,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00209,QTL,VW,Agronomic & Physiological,qChr03_209,Chr03,160707766,161707766,161207766,,,,,Qian F (2023),38005703,38005703,2023,Europe PMC Open-Access Literature
+ZmQTL_00210,QTL,GLS DS,Biotic Stress Resistance,GLS DS,Chr01,163000000,164000000,163500000,8.95,,5.33,,Omondi DO (2023),38028598,38028598,2023,Europe PMC Open-Access Literature
+ZmQTL_00211,QTL,NCLB DS,Biotic Stress Resistance,NCLB DS,Chr01,70000000,71000000,70500000,6.20,,4.27,,Omondi DO (2023),38028598,38028598,2023,Europe PMC Open-Access Literature
+ZmQTL_00212,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qChr01_212,Chr01,305000000,306000000,305500000,,,,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00213,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qChr01_213,Chr01,79000000,80000000,79500000,,,,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00214,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qKNR7-1,Chr07,160710000,161710000,161210000,5.04,,0.103,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00215,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qKNR1-1,Chr01,157410000,158410000,157910000,2.57,,0.095,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00216,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qChr07_216,Chr07,165940000,166940000,166440000,,,,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00217,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qChr01_217,Chr01,266450000,267450000,266950000,,,,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00218,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qChr01_218,Chr01,99467951,99508106,99488028,,,,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00219,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qChr01_219,Chr01,99467951,99508106,99488028,,,,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00220,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qChr07_220,Chr07,160710000,161710000,161210000,,,,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00221,QTL,Mapping and Functional Analysis of QTL for Ke,Agronomic & Physiological,qChr07_221,Chr07,171585347,172585347,172085347,,,,,Wang Y (2023),37232750,37232750,2023,Europe PMC Open-Access Literature
+ZmQTL_00222,QTL,REC,Agronomic & Physiological,qTREC3-1,Chr03,2100000,3100000,2600000,3.08,,2.09,,He RY (2023),36768951,36768951,2023,Europe PMC Open-Access Literature
+ZmQTL_00223,QTL,REC,Agronomic & Physiological,qTREC6-1,Chr06,3410000,4410000,3910000,4.82,,3.46,,He RY (2023),36768951,36768951,2023,Europe PMC Open-Access Literature
+ZmQTL_00224,QTL,REC,Agronomic & Physiological,qTREC8-1,Chr08,9090000,10090000,9590000,3.57,,6.03,,He RY (2023),36768951,36768951,2023,Europe PMC Open-Access Literature
+ZmQTL_00225,QTL,SFW,Agronomic & Physiological,qTSFW4-1,Chr04,5520000,6520000,6020000,6.51,,8.77,,He RY (2023),36768951,36768951,2023,Europe PMC Open-Access Literature
+ZmQTL_00226,QTL,SDW,Agronomic & Physiological,qTSDW2-1,Chr02,60000,1060000,560000,3.72,,1.00,,He RY (2023),36768951,36768951,2023,Europe PMC Open-Access Literature
+ZmQTL_00227,QTL,SDW,Agronomic & Physiological,qTSDW4-1,Chr04,5520000,6520000,6020000,3.99,,1.41,,He RY (2023),36768951,36768951,2023,Europe PMC Open-Access Literature
+ZmQTL_00228,QTL,RL/PH,Agronomic & Physiological,qTRLRPH2-1,Chr02,1250000,2250000,1750000,7.41,,10.57,,He RY (2023),36768951,36768951,2023,Europe PMC Open-Access Literature
