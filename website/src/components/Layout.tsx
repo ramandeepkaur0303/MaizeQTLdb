@@ -35,6 +35,7 @@ const NAV: { title: string; items: Item[] }[] = [
   { title: 'Tools', items: [
     { to: '/statistics', label: 'Statistics', icon: BarChart3 },
     { to: '/downloads', label: 'Downloads', icon: Download },
+    { to: '/convert', label: 'Assembly conversion', icon: Repeat },
   ] },
   { title: 'Help & about', items: [
     { to: '/tutorial', label: 'Tutorial', icon: BookOpen },

@@ -1,6 +1,6 @@
 import { BarChart3, ExternalLink } from 'lucide-react'
 import PgddGeneBadge from './PgddGeneBadge'
-import { chrOfGene } from '../lib/expression'
+import { hasGeneCard } from '../lib/expression'
 import { openGene } from './ExprProfile'
 import { ensemblGeneUrl, geneKind, ncbiSearchAllUrl } from '../lib/externalLinks'
 
@@ -32,9 +32,9 @@ export default function CandidateGeneCell({ value }: { value?: string | null }) 
         return (
           <span key={i} className="inline-flex items-center gap-1">
             {link}
-            {kind === 'model' && chrOfGene(bare) && (
+            {hasGeneCard(bare) && (
               <button type="button" onClick={() => openGene(bare)} className="text-wheat-500 hover:text-wheat-800"
-                title={`Gene card: expression of ${bare} in 29 tissues`} aria-label={`Expression of ${bare}`}>
+                title={`Gene card: expression of ${bare} in 6 tissues`} aria-label={`Expression of ${bare}`}>
                 <BarChart3 className="h-3 w-3" />
               </button>
             )}

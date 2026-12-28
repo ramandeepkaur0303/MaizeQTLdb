@@ -14,7 +14,7 @@ const MAX_ROWS = 400
 const cell = (level: number) => `rgba(21, 128, 61, ${(0.04 + 0.96 * level).toFixed(3)})`
 
 /**
- * Genes x 29 tissues heatmap of log2(TPM + 1). Colour is relative to each
+ * Genes x 6 tissues heatmap of log2(TPM + 1). Colour is relative to each
  * gene's own maximum by default (to read where a gene is expressed), or on one
  * scale for all genes (to compare levels). Hover a cell for the TPM value.
  */
@@ -135,7 +135,7 @@ export default function ExpressionHeatmap({ genes, meta, filename, notes, candid
                 return (
                   <tr key={g.id}>
                     <td className="sticky left-0 bg-white pl-2 pr-2 font-mono whitespace-nowrap">
-                      <button type="button" className="underline decoration-wheat-300 hover:decoration-wheat-800" onClick={() => openGene(g.id)} title="Gene card: annotation and expression in 29 tissues">{g.id}</button>
+                      <button type="button" className="underline decoration-wheat-300 hover:decoration-wheat-800" onClick={() => openGene(g.id)} title="Gene card: annotation and expression in 6 tissues">{g.id}</button>
                       {url && <a className="ml-1 inline-flex align-middle text-wheat-400 hover:text-wheat-800" href={url} target="_blank" rel="noreferrer" title="Open in Phytozome"><ExternalLink className="h-3 w-3" /></a>}
                       <PgddGeneBadge id={g.id} />
                     </td>

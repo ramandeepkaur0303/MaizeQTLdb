@@ -10,6 +10,8 @@ import GlossaryHeader from '../components/GlossaryHeader'
 import MarkerCell from '../components/MarkerCell'
 import ExpressionLink, { loadCounts } from '../components/ExpressionLink'
 import LocusPanel from '../components/LocusPanel'
+import { DEFAULT_ASSEMBLY, convertRegion, ensureChain } from '../lib/liftover'
+import { useAssemblyView } from '../lib/assemblyView'
 import { Region, chrOfGene, findGenes, recordRegion } from '../lib/expression'
 import CandidateGeneCell from '../components/CandidateGeneCell'
 import { useCSV } from '../lib/useCSV'
@@ -264,16 +266,33 @@ export default function AdvancedSearch() {
   const locus0 = useMemo(() => parseLocus(f.q), [f.q])
   const [locus, setLocus] = useState<{ region: Region; gene?: string; found?: boolean } | null>(null)
   const [valid, setValid] = useState<Record<string, unknown> | null>(null)
+  const { assembly } = useAssemblyView()
+  const [asmNote, setAsmNote] = useState('')
   useEffect(() => {
     let live = true
-    if (!locus0) { setLocus(null); return }
+    if (!locus0) { setLocus(null); setAsmNote(''); return }
     loadCounts().then((c) => live && setValid(c))
+    setAsmNote('')
+    if (!locus0.gene && assembly !== DEFAULT_ASSEMBLY) {
+      // The records are stored on the reference: read the typed region in the assembly chosen above.
+      const q = locus0.region
+      setLocus(null)
+      ensureChain(assembly, DEFAULT_ASSEMBLY).then((ok) => {
+        if (!live) return
+        const c = ok ? convertRegion(q.chr, q.start, q.end, assembly, DEFAULT_ASSEMBLY) : null
+        const f2 = (x: number) => (x / 1e6).toFixed(2)
+        if (!c) { setAsmNote(`${q.chr}:${f2(q.start)}–${f2(q.end)} Mb on ${assembly} has no equivalent on ${DEFAULT_ASSEMBLY}, so no region search was made.`); return }
+        setAsmNote(`Region read on ${assembly}; searched as ${q.chr}:${f2(c.start)}–${f2(c.end)} Mb on ${DEFAULT_ASSEMBLY}.`)
+        setLocus({ region: { chr: q.chr, start: c.start, end: c.end } })
+      })
+      return () => { live = false }
+    }
     if (!locus0.gene) { setLocus(locus0); return }
     findGenes([locus0.gene]).then(([h]) => live && setLocus(h.gene
       ? { region: { chr: h.gene.chr, start: h.gene.start, end: h.gene.end }, gene: h.gene.id, found: true }
       : { ...locus0, found: false }))
     return () => { live = false }
-  }, [locus0])
+  }, [locus0, assembly])
   const inLocus = (id: string, chr?: string, ...fields: (string | undefined)[]) =>
     !!locus && !!valid && id in valid && overlaps(recordRegion(chr, ...fields), locus.region)
 
@@ -451,6 +470,7 @@ export default function AdvancedSearch() {
           </div>
         </div>
 
+        {asmNote && <p className="rounded border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-900">{asmNote}</p>}
         {locus0 && <LocusPanel locus={locus} query={f.q} nQtl={filtered.length} nMeta={metaRows.length} />}
 
         <div className="mb-3 inline-flex flex-wrap rounded border border-wheat-200 bg-wheat-100 p-1">

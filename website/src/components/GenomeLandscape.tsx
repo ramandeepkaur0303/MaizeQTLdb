@@ -106,7 +106,7 @@ export default function GenomeLandscape({ svgRef, genomeFilter = 'all', dark = f
           {Array.from({ length: Math.floor((maxBins * land.bin_mb) / 100) + 1 }, (_, k) => k * 100).map((mb) => (
             <text key={mb} x={L + (mb / land.bin_mb) * cw} y={H - 22} fontSize="10" textAnchor="middle" fill={sub}>{mb}</text>
           ))}
-          <text x={W - R} y={H - 8} fontSize="10" textAnchor="end" fill={sub}>Mb on B73 RefGen_v5 a4</text>
+          <text x={W - R} y={H - 8} fontSize="10" textAnchor="end" fill={sub}>Mb on B73 RefGen_v5</text>
           {/* legends */}
           <g transform={`translate(${L},${H - 14})`}>
             {Array.from({ length: 8 }, (_, k) => <rect key={k} x={k * 14} y={0} width={14} height={8} fill={ramp(k / 7, 'qtl')} />)}

@@ -474,7 +474,7 @@ export default function Map() {
                 <div>
                   <p className="font-medium text-wheat-800 dark:text-wheat-100">Chromosomes</p>
                   <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">
-                    The 10 maize chromosomes (1-10) are laid out side by side. Height is proportional to the B73 RefGen_v5 a4 physical length against the Mb scale on the left, and the pinched waist marks the approximate centromere (middle of the gene-poor pericentromere).
+                    The 10 maize chromosomes (1-10) are laid out side by side. Height is proportional to the B73 RefGen_v5 physical length against the Mb scale on the left, and the pinched waist marks the approximate centromere (middle of the gene-poor pericentromere).
                   </p>
                 </div>
                 <div>

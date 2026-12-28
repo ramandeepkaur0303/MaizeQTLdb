@@ -197,7 +197,7 @@ export default function HotspotsPage() {
               <li>Every QTL and GWAS record placed on B73 RefGen_v5 with an interval up to 5 Mb is placed at its midpoint; unplaced records and wider intervals are left out.</li>
               <li>A study counts once per 1-Mb window, however many records or environments it reports there, so one large study cannot make a hotspot by itself.</li>
               <li>Null model: each study keeps its number of occupied windows, placed at random across the genome ({s?.n_perm ?? 1000} permutations). Window p-values are corrected with Benjamini-Hochberg; windows with q &lt; {s?.fdr ?? 0.01} are significant, and adjacent ones merge into a hotspot.</li>
-              <li>Positions come from the record's markers, from cM interpolation on its genetic map, or from genome alignment of ZH13 and B73 RefGen_v5 coordinates (see the Placement column of each record). cM-interpolated intervals are the least precise. Seed composition and plant morphology are the largest shares of the data, so they often lead the category list.</li>
+              <li>Positions come from the record's markers, from cM interpolation on its genetic map, or from conversion of older assemblies to B73 RefGen_v5 (see the Placement column of each record). cM-interpolated intervals are the least precise. Seed composition and plant morphology are the largest shares of the data, so they often lead the category list.</li>
               <li>Same method as WheatQTLdb and CottonQTLome. The genes column opens the ranked genes of the hotspot with expression and annotation evidence.</li>
             </ul>
           </section>

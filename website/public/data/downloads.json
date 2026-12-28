@@ -17,7 +17,7 @@
    "file": "cloned_genes.csv",
    "description": "Cloned genes",
    "rows": 19,
-   "columns": 9,
+   "columns": 20,
    "bytes": 5282
   },
   {
@@ -57,7 +57,7 @@
    "file": "hotspots.csv",
    "description": "Regions where more independent studies map loci than chance gives.",
    "rows": 2,
-   "columns": 15,
+   "columns": 22,
    "bytes": 2376
   },
   {
@@ -146,9 +146,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 2939,
-   "columns": 11,
-   "bytes": 777705
+   "rows": 2967,
+   "columns": 15,
+   "bytes": 796247
   },
   {
    "group": "Other",
@@ -216,9 +216,9 @@
    "path": "qtl.csv",
    "file": "qtl.csv",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 200152,
+   "rows": 208502,
    "columns": 31,
-   "bytes": 64850505
+   "bytes": 68342699
   },
   {
    "group": "Other",

@@ -22,7 +22,7 @@ const TASKS = [
 
 const EXAMPLES = ["Plant height", "Days to silk", "Tassel length", "Zm00001eb000010", "1:34.6-40.2 Mb"]
 
-const CITATION = 'MaizeQTLdb v1.0: a curated database of maize QTL, GWAS associations and meta-QTL on the B73 RefGen_v5 a4 genome, part of PlantQTLome on PGDD 2.0. https://chibba.agtec.uga.edu/ (manuscript in preparation; until it appears, please cite the original studies and MaizeGDB).'
+const CITATION = 'MaizeQTLdb v1.0: a curated database of maize QTL, GWAS associations and meta-QTL on the B73 RefGen_v5 genome, part of PlantQTLome on PGDD 2.0. https://chibba.agtec.uga.edu/ (manuscript in preparation; until it appears, please cite the original studies and MaizeGDB).'
 
 export default function Home() {
   const news = useNews()

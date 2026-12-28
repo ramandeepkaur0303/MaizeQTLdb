@@ -17,15 +17,15 @@ function parseLine(line: string): { chr: string; start: number; end: number } | 
   return { chr: `Chr${m[1].padStart(2, '0')}`, start: Math.min(a, b), end: Math.max(a, b) }
 }
 
-/** Convert positions and intervals between maize reference assemblies (B73 RefGen_v5, ZH13 v2 and B73 RefGen_v5). */
+/** Convert positions and intervals between maize reference assemblies. */
 export default function ConvertPage() {
   const [manifest, setManifest] = useState<LiftoverManifest | null | undefined>(undefined)
-  const [from, setFrom] = useState(() => new URLSearchParams(window.location.search).get('from') || 'B73 RefGen_v5')
+  const [from, setFrom] = useState(() => new URLSearchParams(window.location.search).get('from') || 'B73 RefGen_v4')
   const [to, setTo] = useState('B73 RefGen_v5')
   // A record card can hand us its interval: ?region=8:1600000-1700000&from=B73 RefGen_v5
   const [text, setText] = useState(() => {
     const q = new URLSearchParams(window.location.search).get('region')
-    return q || '8:1600000-1700000\n10:31-33 Mb\n8 8361000'
+    return q || '1:20-21 Mb\n8:125600000-125700000\n10 8361000'
   })
   const [rows, setRows] = useState<Out[]>([])
   const [busy, setBusy] = useState(false)
@@ -52,7 +52,7 @@ export default function ConvertPage() {
       <PageHero
         eyebrow="Tools"
         title="Assembly conversion"
-        subtitle="Convert maize positions and QTL intervals from B73 RefGen_v5 a2 or Zhonghuang 13 v2 to B73 RefGen_v5 a4 (and back), using blocks from a whole-chromosome alignment of the two assemblies, never a scaling of chromosome lengths."
+        subtitle="Convert maize positions and QTL intervals between B73 RefGen_v2, v3 or v4 and B73 RefGen_v5, in either direction, using the aligned blocks of the two assemblies, never a scaling of chromosome lengths."
         variant="side"
       />
       {manifest === null && (
@@ -108,11 +108,10 @@ export default function ConvertPage() {
           <section className="text-sm leading-relaxed text-wheat-700">
             <h2 className="mb-1 font-semibold text-wheat-900">Method</h2>
             <p>
-              Each chromosome of B73 RefGen_v5 and of ZH13 v2 was aligned to the same chromosome of B73 RefGen_v5 with minimap2 (asm5
-              preset for the two B73 RefGen_v5 versions, asm10 for Zhonghuang 13, a different cultivar). Primary alignments with MAPQ ≥ 5 and ≥ 10 kb were kept and made disjoint on both
-              assemblies, longest first. A position inside a block is placed proportionally (99.9% of SoySNP50K markers
-              lifted from a2 land within 100 bp of their a4 position); a position in a gap between blocks is <strong>not converted</strong>, because a gap is where the
-              assemblies disagree. An interval is converted end by end and flagged if its length changes by more than 20%.
+              The conversion tables are cut from the assembly chains published by Ensembl Plants (v2 and v3 reach v5 through v4). Aligned blocks on the
+              same chromosome are kept and neighbouring blocks are joined only where that moves no position by more than 5 bp. A position in a gap
+              between blocks is <strong>not converted</strong>, because a gap is where the assemblies disagree. An interval is
+              converted end by end and flagged if its length changes by more than 20%.
             </p>
             <p className="mt-2 text-xs text-wheat-600">
               Lowest block coverage of any chromosome:{' '}

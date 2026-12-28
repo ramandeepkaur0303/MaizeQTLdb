@@ -1,8 +1,8 @@
-import { ASSEMBLIES, Assembly, DEFAULT_ASSEMBLY, assemblyFor, lengthDelta } from './assemblies'
+import { ASSEMBLIES, Assembly, DEFAULT_ASSEMBLY, assemblyFor, chromKey, lengthDelta } from './assemblies'
 import { dataUrl } from './dataUrl'
 
 /**
- * Conversion of coordinates between maize reference assemblies (B73 RefGen_v5, ZH13 v2 -> B73 RefGen_v5).
+ * Conversion of coordinates between maize reference assemblies (B73 RefGen_v4, B73 RefGen_v3, B73 RefGen_v2 <-> B73 RefGen_v5).
  *
  * WHAT THIS DELIBERATELY DOES NOT DO
  * ----------------------------------
@@ -14,8 +14,8 @@ import { dataUrl } from './dataUrl'
  * restructured - the regions a QTL study is most likely to care about.
  *
  * A real conversion needs an alignment-derived correspondence between the two
- * assemblies: scripts/soy/build_liftover_chains.py writes it to public/data/liftover/
- * from whole-chromosome minimap2 alignments. Until one is present, `convert()` reports that conversion is unavailable
+ * assemblies: parity/build_liftover.py writes it to public/data/liftover/
+ * from the Ensembl Plants assembly chains. Until one is present, `convert()` reports that conversion is unavailable
  * rather than guessing.
  *
  * What the module DOES provide without a correspondence file:
@@ -116,7 +116,7 @@ export function convert(
   }
 
   // binary search for the segment containing `position`
-  const segs = chain.segments.filter((s) => s.chromosome === chromosome)
+  const segs = chain.segments.filter((s) => s.chromosome === chromKey(chromosome))
   let lo = 0, hi = segs.length - 1, hit: LiftoverSegment | null = null
   while (lo <= hi) {
     const mid = (lo + hi) >> 1
@@ -164,7 +164,7 @@ export function comparabilityWarning(
   }
   const pct = Math.abs(delta * 100)
   const mb = Math.abs(
-    ((ASSEMBLIES[b]?.lengths[chromosome] ?? 0) - (ASSEMBLIES[a]?.lengths[chromosome] ?? 0)) / 1e6
+    ((ASSEMBLIES[b]?.lengths[chromKey(chromosome)] ?? 0) - (ASSEMBLIES[a]?.lengths[chromKey(chromosome)] ?? 0)) / 1e6
   )
   return (
     `Positions are on different assemblies (${a} vs ${b}). ` +
@@ -233,4 +233,21 @@ export function convertInterval(chromosome: string, start: number, end: number, 
     ? `length changed from ${(before / 1e6).toFixed(2)} to ${(after / 1e6).toFixed(2)} Mb: the interval spans a rearrangement between the assemblies`
     : undefined
   return { ok: true, chromosome, start: s, end: e, note }
+}
+
+/**
+ * Convert a search region. An end that falls in a gap between blocks is moved inward in small
+ * steps, by at most a tenth of the region, until it lands on an aligned block; null if none does.
+ */
+export function convertRegion(chromosome: string, start: number, end: number, from: string, to: string): { start: number; end: number } | null {
+  const step = Math.max(1, (end - start) / 200)
+  const seek = (at: number, dir: number) => {
+    for (let i = 0; i <= 20; i++) {
+      const r = convert(chromosome, Math.max(0, Math.round(at + dir * i * step)), from, to)
+      if (r.ok) return r.position
+    }
+    return null
+  }
+  const a = seek(start, 1), b = seek(end, -1)
+  return a === null || b === null ? null : { start: Math.min(a, b), end: Math.max(a, b) }
 }

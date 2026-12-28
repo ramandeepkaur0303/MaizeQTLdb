@@ -9,7 +9,7 @@ export default function About() {
       <PageHero
         eyebrow="About"
         title="A curated QTL and GWAS database for maize"
-        subtitle="MaizeQTLdb brings published maize QTL, GWAS associations and meta-QTL onto one reference genome, B73 RefGen_v5 a4, and connects each interval to its genes, their expression and their synteny in PGDD 2.0."
+        subtitle="MaizeQTLdb brings published maize QTL, GWAS associations and meta-QTL onto one reference genome, B73 RefGen_v5, and connects each interval to its genes, their expression and their synteny in PGDD 2.0."
         image="maize-field.jpg"
         variant="side"
       />

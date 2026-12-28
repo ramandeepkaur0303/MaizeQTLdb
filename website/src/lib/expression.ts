@@ -3,11 +3,9 @@ import { dataUrl } from './dataUrl'
 import { SPECIES } from './species'
 
 /**
- * Gene expression across maize organs (scripts/soy/build_expression.py): B73 RefGen_v5 atlas, 29 tissues.
- *
- * Source: Sreedasyam et al. (2023) B73 RefGen_v5 expression atlas (LIS datastore), 199 samples of B73 RefGen_v5,
- * published TPM on B73 reference genome, Zm-B73-REFERENCE-NAM-5.0 (GCF_902167145.1) gene models. One file per chromosome is fetched only when a view needs it.
- * `grainPref` / `n_grain_preferential` hold the kernel-preferential call (field names shared with WheatQTLdb).
+ * Gene expression across tissues, B73 RefGen_v5 gene models: 6 tissues, EMBL-EBI Expression Atlas E-MTAB-3826.
+ * One file per chromosome is fetched only when a view needs it. `grainPref` / `n_grain_preferential`
+ * hold the tissue-preferential call (field names shared with WheatQTLdb).
  */
 
 export type ExprMeta = {
@@ -86,13 +84,30 @@ export function chrOfGene(id: string): string | null {
   return null
 }
 
+const CURRENT_ID = /^Zm00001eb\d{6}/i
+const OLDER_ID = /^(GRMZM\w*\d{4,}|Zm00001d\d{6}|A[CFY]\d{6}\.\d+_FG[PT]?\d+)/i
+/** True for a gene name the gene card can look up: a current id, or an older one with a conversion table. */
+export const hasGeneCard = (id: string) => CURRENT_ID.test(id.trim()) || OLDER_ID.test(id.trim())
+
+type GeneIds = { ids: Record<string, string>; symbols: Record<string, string> }
+/** Older gene names and symbols -> current gene model (parity/build_gene_ids.py). */
+const geneIds = () => getJSON<GeneIds>('gene_ids.json')
+const loose = (id: string) => id.replace(/_(T|P)\d+$/i, '').replace(/_FG[PT]/i, '_FG').replace(/(\d{5})\.\d+$/, '$1')
+
 export type GeneHit = { query: string; gene: GeneExpr | null; note?: string }
 
 /** Look up B73 RefGen_v5 gene ids (Zm00001eb020010, with or without a transcript suffix or the .B73 reference genome, Zm-B73-REFERENCE-NAM-5.0 (GCF_902167145.1) tag). */
 export async function findGenes(ids: string[]): Promise<GeneHit[]> {
   const out: GeneHit[] = []
   for (const raw of ids) {
-    const q = raw.trim().replace(/_T\d+$/, '').replace(/\.\d+(\.p)?$/, '')
+    let q = raw.trim().replace(/_T\d+$/, '').replace(/\.\d+(\.p)?$/, '')
+    let from: string | null = null
+    if (!CURRENT_ID.test(q)) {
+      const t = await geneIds().catch(() => null)
+      const name = raw.trim()
+      const to = t && (t.ids[name] ?? t.ids[loose(name)] ?? t.symbols[name.toUpperCase()])
+      if (to) { from = name; q = to }
+    }
     const chr = chrOfGene(q)
     const chrs = chr ? [chr] : Array.from({ length: 10 }, (_v, i) => `Chr${String(i + 1).padStart(2, '0')}`)
     let g: GeneExpr | null = null
@@ -101,7 +116,7 @@ export async function findGenes(ids: string[]): Promise<GeneHit[]> {
       const hit = genes.find((x) => x.id.toLowerCase() === q.toLowerCase())
       if (hit) { g = hit; break }
     }
-    out.push({ query: raw, gene: g, note: !g ? 'no gene with this id in the B73 RefGen_v5 expression atlas' : undefined })
+    out.push({ query: raw, gene: g, note: !g ? 'no gene with this id in the B73 RefGen_v5 expression atlas' : from ? `converted from ${from}` : undefined })
   }
   return out
 }

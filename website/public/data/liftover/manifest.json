@@ -1,5 +1,193 @@
 {
- "pairs": [],
- "method": "No alternative assembly is published for this crop yet; every position is on the reference assembly.",
- "stats": {}
+ "pairs": [
+  {
+   "from": "B73 RefGen_v4",
+   "to": "B73 RefGen_v5",
+   "file": "B73_RefGen_v4__B73_RefGen_v5.tsv"
+  },
+  {
+   "from": "B73 RefGen_v5",
+   "to": "B73 RefGen_v4",
+   "file": "B73_RefGen_v5__B73_RefGen_v4.tsv"
+  },
+  {
+   "from": "B73 RefGen_v3",
+   "to": "B73 RefGen_v5",
+   "file": "B73_RefGen_v3__B73_RefGen_v5.tsv"
+  },
+  {
+   "from": "B73 RefGen_v5",
+   "to": "B73 RefGen_v3",
+   "file": "B73_RefGen_v5__B73_RefGen_v3.tsv"
+  },
+  {
+   "from": "B73 RefGen_v2",
+   "to": "B73 RefGen_v5",
+   "file": "B73_RefGen_v2__B73_RefGen_v5.tsv"
+  },
+  {
+   "from": "B73 RefGen_v5",
+   "to": "B73 RefGen_v2",
+   "file": "B73_RefGen_v5__B73_RefGen_v2.tsv"
+  }
+ ],
+ "method": "Ensembl Plants assembly chains, same-chromosome aligned blocks",
+ "stats": {
+  "B73 RefGen_v4": {
+   "1": {
+    "blocks": 1947,
+    "cov_src": 0.9731,
+    "cov_dst": 0.9687
+   },
+   "2": {
+    "blocks": 1617,
+    "cov_src": 0.9683,
+    "cov_dst": 0.9714
+   },
+   "3": {
+    "blocks": 1564,
+    "cov_src": 0.9749,
+    "cov_dst": 0.9655
+   },
+   "4": {
+    "blocks": 1577,
+    "cov_src": 0.9698,
+    "cov_dst": 0.9569
+   },
+   "5": {
+    "blocks": 1454,
+    "cov_src": 0.97,
+    "cov_dst": 0.9596
+   },
+   "6": {
+    "blocks": 1099,
+    "cov_src": 0.9594,
+    "cov_dst": 0.9208
+   },
+   "7": {
+    "blocks": 1193,
+    "cov_src": 0.9719,
+    "cov_dst": 0.9541
+   },
+   "8": {
+    "blocks": 1160,
+    "cov_src": 0.9696,
+    "cov_dst": 0.9629
+   },
+   "9": {
+    "blocks": 976,
+    "cov_src": 0.9688,
+    "cov_dst": 0.9496
+   },
+   "10": {
+    "blocks": 960,
+    "cov_src": 0.9729,
+    "cov_dst": 0.9637
+   }
+  },
+  "B73 RefGen_v3": {
+   "1": {
+    "blocks": 19173,
+    "cov_src": 0.92,
+    "cov_dst": 0.8991
+   },
+   "2": {
+    "blocks": 15252,
+    "cov_src": 0.9202,
+    "cov_dst": 0.8984
+   },
+   "3": {
+    "blocks": 14870,
+    "cov_src": 0.9201,
+    "cov_dst": 0.8978
+   },
+   "4": {
+    "blocks": 14899,
+    "cov_src": 0.9133,
+    "cov_dst": 0.8831
+   },
+   "5": {
+    "blocks": 14263,
+    "cov_src": 0.9212,
+    "cov_dst": 0.887
+   },
+   "6": {
+    "blocks": 11675,
+    "cov_src": 0.895,
+    "cov_dst": 0.8359
+   },
+   "7": {
+    "blocks": 12271,
+    "cov_src": 0.9187,
+    "cov_dst": 0.8742
+   },
+   "8": {
+    "blocks": 12639,
+    "cov_src": 0.916,
+    "cov_dst": 0.8805
+   },
+   "9": {
+    "blocks": 10428,
+    "cov_src": 0.905,
+    "cov_dst": 0.8719
+   },
+   "10": {
+    "blocks": 10435,
+    "cov_src": 0.9025,
+    "cov_dst": 0.8858
+   }
+  },
+  "B73 RefGen_v2": {
+   "1": {
+    "blocks": 18231,
+    "cov_src": 0.9079,
+    "cov_dst": 0.887
+   },
+   "2": {
+    "blocks": 14472,
+    "cov_src": 0.9081,
+    "cov_dst": 0.8834
+   },
+   "3": {
+    "blocks": 14192,
+    "cov_src": 0.9084,
+    "cov_dst": 0.886
+   },
+   "4": {
+    "blocks": 14221,
+    "cov_src": 0.9032,
+    "cov_dst": 0.8713
+   },
+   "5": {
+    "blocks": 13579,
+    "cov_src": 0.9094,
+    "cov_dst": 0.8753
+   },
+   "6": {
+    "blocks": 11153,
+    "cov_src": 0.8827,
+    "cov_dst": 0.8234
+   },
+   "7": {
+    "blocks": 11714,
+    "cov_src": 0.9064,
+    "cov_dst": 0.8622
+   },
+   "8": {
+    "blocks": 12040,
+    "cov_src": 0.9012,
+    "cov_dst": 0.8683
+   },
+   "9": {
+    "blocks": 9876,
+    "cov_src": 0.893,
+    "cov_dst": 0.8588
+   },
+   "10": {
+    "blocks": 9950,
+    "cov_src": 0.886,
+    "cov_dst": 0.8729
+   }
+  }
+ }
 }
