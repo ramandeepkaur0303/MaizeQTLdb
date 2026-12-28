@@ -28,6 +28,7 @@ const NAV: { title: string; items: Item[] }[] = [
     { to: '/data/metaqtl', label: 'Meta-QTL', icon: Layers },
     { to: '/data/cloned-genes', label: 'Cloned genes', icon: Dna },
     { to: '/data/candidate-genes', label: 'Candidate genes', icon: Sprout },
+    { to: '/data/eqtl', label: 'Expression QTL', icon: Activity },
     { to: '/data/linkage-maps', label: 'Genetic maps', icon: Network },
     { to: '/publications', label: 'Publications', icon: FileText },
   ] },

@@ -18,6 +18,7 @@ import HotspotsPage from './pages/HotspotsPage'
 import Map from './pages/Map'
 import EpistaticPage from './pages/EpistaticPage'
 import CandidateGenesPage from './pages/CandidateGenesPage'
+import EqtlPage from './pages/EqtlPage'
 import ClonedGenesPage from './pages/ClonedGenesPage'
 import PangenomePage from './pages/PangenomePage'
 import PedigreePage from './pages/PedigreePage'
@@ -52,6 +53,7 @@ export default function App() {
         <Route path="/data/linkage-maps" element={<LinkageMapsPage />} />
         <Route path="/data/epistatic" element={<EpistaticPage />} />
         <Route path="/data/candidate-genes" element={<CandidateGenesPage />} />
+        <Route path="/data/eqtl" element={<EqtlPage />} />
         <Route path="/data/cloned-genes" element={<ClonedGenesPage />} />
         <Route path="/search" element={<AdvancedSearch />} />
         <Route path="/team" element={<Team />} />

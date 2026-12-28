@@ -22,7 +22,7 @@ type Rule = { tissues: string[]; keywords: RegExp; why: string }
 
 const DISEASE = /\b(NB-ARC|disease resistance|resistance protein|receptor-like (?:protein )?kinase|receptor kinase|wall-associated (?:receptor )?kinase|WRKY|pathogenesis-related|chitinase|beta-1,3-glucanase|glucan endo-1,3|thaumatin|defensin|MLO|pleiotropic drug resistance|START domain)/i
 
-// Soybean defaults. Tissue groups are those of the Wm82.a4 atlas (root, nodule, shoot, leaf, flower, seed);
+// Tissue groups are those of the expression set in public/data/expression/meta.json;
 // keywords are matched against the gene description and Arabidopsis best-hit symbol.
 export const TRAIT_RULES_EXPR: Partial<Record<TraitCategory, Rule>> = {
   'Yield': { tissues: ['grain', 'inflorescence', 'leaf'], keywords: /\b(cytokinin|gibberellin|auxin|brassinosteroid|MADS|AP2|SPL|squamosa|cell wall invertase|expansin|sucrose|SWEET|grain number|panicle|spike|tiller|Gn1a|IPA1|teosinte branched)/i, why: 'grain number is set in the inflorescence, grain filling in the grain' },
@@ -93,10 +93,10 @@ export function matchReported(reported: string, genes: GeneExpr[], annot: Map<st
   const out = new Map<string, string[]>()
   const text = reported.trim()
   if (!text) return out
-  const ids = new Set((text.match(/Glyma\.\d{2}G\d{6}/gi) ?? []).map((x) => x.toUpperCase()))
+  const ids = new Set((text.match(/Zm00001eb\d{6}/gi) ?? []).map((x) => x.toUpperCase()))
   genes.forEach((g) => { if (ids.has(g.id.toUpperCase())) out.set(g.id, ['gene id named by the study']) })
   const terms = text.split(/[;,|]|\band\b/i).map((t) => t.trim())
-    .filter((t) => t && !/^Glyma\./i.test(t)).map((t) => ({ t, w: words(t) })).filter((x) => x.w.length > 0)
+    .filter((t) => t && !/^Zm00001eb\d{6}/i.test(t)).map((t) => ({ t, w: words(t) })).filter((x) => x.w.length > 0)
   if (!terms.length) return out
   const hits = new Map<string, string[]>()
   genes.forEach((g) => {

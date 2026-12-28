@@ -20,7 +20,7 @@ import {
 // view; a functional description is not an identifier and gets no link.
 const SYMBOLIC = new Set(['Gene symbol'])
 const MODEL = new Set([
-  'Glyma (B73 RefGen_v5)', 'Other gene model',
+  'maize gene model', 'Other gene model',
 ])
 import { DEFAULT_ASSEMBLY } from '../lib/assemblies'
 import { Position } from '../lib/assemblyView'
@@ -56,14 +56,14 @@ export const columns: ColumnDef<CandidateGeneRecord, any>[] = [
     header: () => <GlossaryHeader label="Expression" term="gene_expression" />,
     cell: ({ row }) => {
       const r = row.original
-      const ids = (r.gene_type ?? '').startsWith('Glyma')
-        ? (String(r.gene).match(/Glyma\.\d{2}G\d{6}/g) ?? []).filter((x) => chrOfGene(x))
+      const ids = (r.gene_type ?? '').startsWith('maize')
+        ? (String(r.gene).match(/Zm00001eb\d{6}/g) ?? []).filter((x) => chrOfGene(x))
         : []
       if (ids.length === 1) return <GeneStrip id={ids[0]} />
       return ids.length ? (
         <Link to={`/expression?genes=${encodeURIComponent(ids.join(','))}`}
           className="inline-flex items-center gap-1 whitespace-nowrap rounded border border-wheat-200 px-1.5 py-0.5 text-xs text-wheat-700 hover:bg-wheat-100"
-          title="Expression across 29 maize tissues">
+          title="Expression across maize tissues">
           <BarChart3 className="h-3 w-3" /> Expression
         </Link>
       ) : <span className="text-wheat-300" aria-label="no B73 RefGen_v5 gene model">—</span>

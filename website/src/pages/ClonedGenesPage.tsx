@@ -92,14 +92,12 @@ export default function ClonedGenesPage() {
       <AsyncBoundary loading={loading} error={error}>
         {data && (
           <p className="mb-4 text-sm text-wheat-700">
-            {data.length.toLocaleString()} genes, {inLoci.toLocaleString()} of them inside at least one mapped QTL, GWAS or meta-QTL interval (intervals up to 10 Mb).
-            A cloned gene inside a QTL is a ready candidate for that QTL; the <em>Mapped loci here</em> count opens those records.
+            {data.length.toLocaleString()} genes{inLoci > 0 && <>, {inLoci.toLocaleString()} of them inside at least one mapped QTL, GWAS or meta-QTL interval (intervals up to 10 Mb)</>}.
           </p>
         )}
         <DataTable wrap data={data ?? []} columns={columns} filename={`${SPECIES.db.toLowerCase()}_cloned_genes.csv`} />
         <p className="mt-4 text-xs text-wheat-500">
-          Source: the curated gene-function collection of the Legume Information System (LIS datastore, <code>gene_functions</code>), in which curators record
-          each gene's symbol, gene model, trait ontology terms, an evidence summary and a confidence score from 1 to 5. Hover a synopsis to read the evidence.
+          Source: NCBI Gene, which fixes the identity and position of each named gene on the reference genome. This is a short list of well-known genes, not a complete catalogue.
         </p>
       </AsyncBoundary>
     </div>

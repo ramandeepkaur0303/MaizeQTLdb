@@ -1,26 +1,20 @@
-gene_symbol,gene_id,chromosome,start_bp,end_bp,strand,trait_category,function_summary,ensembl_desc
-tb1,Zm00001eb054440,Chr01,272330564,272332648,+,Plant Architecture & Height,Teosinte branched 1 (domestication / tillering),
-tga1,Zm00001eb175650,Chr04,51353869,51355054,+,Kernel & Ear Yield,Teosinte glume architecture 1 (naked kernel domestication),
-br2,Zm00001eb052390,Chr01,264756784,264757989,+,Plant Architecture & Height,"Brachytic2 (PGP1 auxin transporter, plant height)",
-D8,Zm00001eb056000,Chr01,278748357,278749207,-,Flowering & Maturity,"Dwarf8 (DELLA gibberellin signaling, height & flowering)",
-D9,Zm00001eb218530,Chr05,17038191,17042711,+,Plant Architecture & Height,"Dwarf9 (DELLA gibberellin signaling, plant height)",
-ZmCCT10,Zm00001eb418120,Chr10,92185805,92186299,-,Flowering & Maturity,Photoperiod sensitivity & flowering time (CCT domain),
-ZmCCT9,Zm00001eb376770,Chr09,20860721,20861289,+,Flowering & Maturity,Photoperiod flowering repressor (Harbinger TE insertion),
-ZCN8,Zm00001eb353250,Chr08,126678681,126680474,-,Flowering & Maturity,Maize FT florigen (flowering time & adaptation),
-ZmRap2.7,Zm00001eb355240,Chr08,135653903,135657778,+,Flowering & Maturity,Vgt1 flowering time AP2 transcription factor,
-wx1,Zm00001eb378140,Chr09,25126804,25130688,-,Kernel Quality & Nutrition,"Waxy1 (GBSSI, amylose / starch composition)",
-su1,Zm00001eb174590,Chr04,43430007,43438753,+,Kernel Quality & Nutrition,"Sugary1 (isoamylase, sweet corn starch)",
-o2,Zm00001eb301570,Chr07,10951791,10954652,+,Kernel Quality & Nutrition,"Opaque2 (bZIP, lysine & zein protein quality)",
-sh2,Zm00001eb159730,Chr03,223860269,223862646,+,Kernel Quality & Nutrition,"Shrunken2 (ADP-glucose pyrophosphorylase, kernel starch)",
-y1,Zm00001eb268900,Chr06,67748976,67754490,-,Kernel Quality & Nutrition,"Yellow1 (phytoene synthase, endosperm carotenoid)",
-crtRB1,Zm00001eb429470,Chr10,141490145,141490851,+,Kernel Quality & Nutrition,Beta-carotene hydroxylase (provitamin A biofortification),
-lcyE,Zm00001eb358210,Chr08,147330101,147334479,+,Kernel Quality & Nutrition,Lycopene epsilon cyclase (carotenoid pathway),
-lg1,Zm00001eb071750,Chr02,12528210,12531358,-,Leaf & Canopy Architecture,Liguleless1 (leaf angle & high-density planting),
-lg2,Zm00001eb146780,Chr03,180680107,180682865,-,Leaf & Canopy Architecture,"Liguleless2 (bZIP, leaf angle & tassel branching)",
-fea2,Zm00001eb176550,Chr04,59298316,59299272,+,Kernel & Ear Yield,"Fasciated ear2 (CLV2 receptor, kernel row number)",
-ub3,Zm00001eb177720,Chr04,69822105,69822692,+,Kernel & Ear Yield,"Unbranched3 (SBP-box, kernel row number / KRN4)",
-ra1,Zm00001eb312340,Chr07,114958643,114959398,+,Kernel & Ear Yield,"Ramosa1 (C2H2 zinc finger, inflorescence branching)",ramosa1
-Htn1,Zm00001eb345490,Chr08,80503261,80503923,+,Biotic Stress Resistance,ZmWAK-RLK1 (Northern corn leaf blight resistance),
-ZmVPP1,Zm00001eb395900,Chr09,140556380,140556958,-,Abiotic Stress Tolerance,Vacuolar H+-pyrophosphatase (seedling drought tolerance),
-ZmNAC111,Zm00001eb405590,Chr10,2223317,2225630,-,Abiotic Stress Tolerance,NAC transcription factor (water-use efficiency & drought),
-ZmDREB2.7,Zm00001eb036670,Chr01,198875670,198878267,+,Abiotic Stress Tolerance,DREB transcription factor (drought tolerance),
+id,symbol,name,gene,chromosome,position,start_bp,end_bp,strand,trait,trait_category,traits,synopsis,evidence,confidence,references,n_records,records,record_traits,source
+CG0001,tb1,teosinte branched1,Zm00001eb054440,Chr01,272330564-272332648,272330564,272332648,+,Plant Architecture & Height,Plant Architecture & Height,Plant Architecture & Height,Teosinte branched 1 (domestication / tillering),Gene identity from NCBI Gene 103643875,,,,,,NCBI Gene
+CG0002,tga1,teosinte glume architecture1,Zm00001eb175150,Chr04,46647932-46652896,46647932,46652896,+,Kernel & Ear Yield,Kernel & Ear Yield,Kernel & Ear Yield,Teosinte glume architecture 1 (naked kernel domestication),Gene identity from NCBI Gene 103653213,,,,,,NCBI Gene
+CG0003,br2,PGP1,Zm00001eb038710,Chr01,206626938-206634281,206626938,206634281,-,Plant Architecture & Height,Plant Architecture & Height,Plant Architecture & Height,"Brachytic2 (PGP1 auxin transporter, plant height)",Gene identity from NCBI Gene 100384057,,,,,,NCBI Gene
+CG0004,D8,DELLA protein DWARF8,Zm00001eb054480,Chr01,272695005-272697912,272695005,272697912,+,Flowering & Maturity,Flowering & Maturity,Flowering & Maturity,"Dwarf8 (DELLA gibberellin signaling, height & flowering)",Gene identity from NCBI Gene 100191728,,,,,,NCBI Gene
+CG0005,D9,DELLA protein DWARF8-like,Zm00001eb216610,Chr05,12392313-12395324,12392313,12395324,-,Plant Architecture & Height,Plant Architecture & Height,Plant Architecture & Height,"Dwarf9 (DELLA gibberellin signaling, plant height)",Gene identity from NCBI Gene 100127531,,,,,,NCBI Gene
+CG0006,ZCN8,ZCN8 protein,Zm00001eb353250,Chr08,126678681-126680474,126678681,126680474,-,Flowering & Maturity,Flowering & Maturity,Flowering & Maturity,Maize FT florigen (flowering time & adaptation),Gene identity from NCBI Gene 100127519,,,,,,NCBI Gene
+CG0007,ZmRap2.7,APETALA2-like protein 1,Zm00001eb355240,Chr08,135653903-135657778,135653903,135657778,+,Flowering & Maturity,Flowering & Maturity,Flowering & Maturity,Vgt1 flowering time AP2 transcription factor,Gene identity from NCBI Gene 103635944,,,,,,NCBI Gene
+CG0008,wx1,waxy 1,Zm00001eb378140,Chr09,25126804-25130688,25126804,25130688,-,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Kernel Quality & Nutrition,"Waxy1 (GBSSI, amylose / starch composition)",Gene identity from NCBI Gene 541854,,,,,,NCBI Gene
+CG0009,su1,sugary 1,Zm00001eb174590,Chr04,43430007-43438753,43430007,43438753,+,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Kernel Quality & Nutrition,"Sugary1 (isoamylase, sweet corn starch)",Gene identity from NCBI Gene 542318,,,,,,NCBI Gene
+CG0010,o2,opaque endosperm 2,Zm00001eb301570,Chr07,10951791-10954652,10951791,10954652,+,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Kernel Quality & Nutrition,"Opaque2 (bZIP, lysine & zein protein quality)",Gene identity from NCBI Gene 542375,,,,,,NCBI Gene
+CG0011,sh2,shrunken 2,Zm00001eb159060,Chr03,221891853-221903345,221891853,221903345,-,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Kernel Quality & Nutrition,"Shrunken2 (ADP-glucose pyrophosphorylase, kernel starch)",Gene identity from NCBI Gene 542761,,,,,,NCBI Gene
+CG0012,y1,yellow endosperm 1,Zm00001eb271860,Chr06,91643082-91646759,91643082,91646759,+,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Kernel Quality & Nutrition,"Yellow1 (phytoene synthase, endosperm carotenoid)",Gene identity from NCBI Gene 100136882,,,,,,NCBI Gene
+CG0013,crtRB1,beta-carotene hydroxylase,Zm00001eb428470,Chr10,138687404-138690534,138687404,138690534,-,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Beta-carotene hydroxylase (provitamin A biofortification),Gene identity from NCBI Gene 732825,,,,,,NCBI Gene
+CG0014,lcyE,uncharacterized LOC100280448,Zm00001eb357090,Chr08,142587452-142591626,142587452,142591626,+,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Kernel Quality & Nutrition,Lycopene epsilon cyclase (carotenoid pathway),Gene identity from NCBI Gene 100280448,,,,,,NCBI Gene
+CG0015,lg1,liguleless 1,Zm00001eb067740,Chr02,4493424-4497434,4493424,4497434,-,Leaf & Canopy Architecture,Leaf & Canopy Architecture,Leaf & Canopy Architecture,Liguleless1 (leaf angle & high-density planting),Gene identity from NCBI Gene 542528,,,,,,NCBI Gene
+CG0016,lg2,liguleless 2,Zm00001eb147220,Chr03,181612919-181621560,181612919,181621560,+,Leaf & Canopy Architecture,Leaf & Canopy Architecture,Leaf & Canopy Architecture,"Liguleless2 (bZIP, leaf angle & tassel branching)",Gene identity from NCBI Gene 541670,,,,,,NCBI Gene
+CG0017,fea2,fasciated ear2,Zm00001eb184050,Chr04,138680814-138683429,138680814,138683429,-,Kernel & Ear Yield,Kernel & Ear Yield,Kernel & Ear Yield,"Fasciated ear2 (CLV2 receptor, kernel row number)",Gene identity from NCBI Gene 542675,,,,,,NCBI Gene
+CG0018,ub3,unbranched 3,Zm00001eb199880,Chr04,205414194-205418840,205414194,205418840,-,Kernel & Ear Yield,Kernel & Ear Yield,Kernel & Ear Yield,"Unbranched3 (SBP-box, kernel row number / KRN4)",Gene identity from NCBI Gene 103654498,,,,,,NCBI Gene
+CG0019,ra1,ramosa1,Zm00001eb312340,Chr07,114958643-114959398,114958643,114959398,+,Kernel & Ear Yield,Kernel & Ear Yield,Kernel & Ear Yield,"Ramosa1 (C2H2 zinc finger, inflorescence branching)",Gene identity from NCBI Gene 100276104,,,,,,NCBI Gene

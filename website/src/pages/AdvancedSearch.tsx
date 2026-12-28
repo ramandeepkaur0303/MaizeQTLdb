@@ -171,7 +171,7 @@ export function parseLocus(raw: string): { region: Region; gene?: string } | nul
     const c = parseFloat(px[2]) * u(px[3], parseFloat(px[2])), w = parseFloat(px[4]) * u(px[5] || px[3], parseFloat(px[4]))
     return { region: { chr: `Gm${px[1].padStart(2, '0')}`, start: Math.max(0, Math.round(c - w)), end: Math.round(c + w) } }
   }
-  const g = s.replace(/^Glyma_/, '').replace(/\.\d+$/, '').match(/^Zm00001eb\\d{6}$/i)
+  const g = s.replace(/\.\d+$/, '').match(/^Zm00001eb\d{6}$/i)
   if (g) return { region: { chr: chrOfGene(g[0])!, start: 0, end: 0 }, gene: g[0] }
   const m = s.match(/^(?:chr|gm)?\s*(\d{1,2})\s*[: ]\s*([\d.]+)\s*(?:[-–]\s*([\d.]+))?\s*(mb|kb|bp)?$/i)
   if (!m || +m[1] < 1 || +m[1] > 20) return null
@@ -404,7 +404,7 @@ export default function AdvancedSearch() {
 
           <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
             <Field label="Free-text">
-              <input className="input" placeholder="QTL, trait, marker, Glyma gene ID, region (8:1.5-1.8 Mb or 8:1.65 ± 0.5 Mb)…" value={f.q} onChange={(e) => setF({ ...f, q: e.target.value })} />
+              <input className="input" placeholder="QTL, trait, marker, gene ID (Zm00001eb143080), region (8:1.5-1.8 Mb or 8:1.65 ± 0.5 Mb)…" value={f.q} onChange={(e) => setF({ ...f, q: e.target.value })} />
             </Field>
             <Field label="Trait class">
               <Select

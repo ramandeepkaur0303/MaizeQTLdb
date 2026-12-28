@@ -1,3 +1,4 @@
+import { SPECIES } from '../lib/species'
 import { FormEvent, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Loader2, Search } from 'lucide-react'
@@ -7,23 +8,16 @@ import { QTLRecord } from '../lib/types'
 import { findGenes, recordRegion, GeneExpr } from '../lib/expression'
 import { PGDD, pgddBlocks, PgddBlock } from '../lib/externalLinks'
 
-// Legume and other genomes in PGDD 2.0 with collinearity to B73 RefGen_v5; the code is PGDD's genome prefix.
-const GENOMES: [string, string, string][] = [
-  ['Pvu2', 'Common bean (Phaseolus vulgaris)', 'Pvu_PJY4_01G028780'],
-  ['Vun', 'Cowpea (Vigna unguiculata)', ''],
-  ['Medtr', 'Medicago truncatula', ''],
-  ['Ahy', 'Peanut (Arachis hypogaea)', ''],
-  ['Glyso', 'Wild maize (Glycine soja)', 'GlysoPI483463.18G020700'],
-  ['Ath', 'Arabidopsis thaliana', ''],
-  ['Glyma', 'Maize itself (find the duplicated copy)', 'Zm00001eb000010'],
-]
+// Genomes in PGDD 2.0 with collinearity to this one; the code is PGDD's genome prefix.
+const EXAMPLE: Record<string, string> = { Osat: 'Os01g0883800', Sbic: 'Sobic.001G268700' }
+const GENOMES: [string, string, string][] = SPECIES.pgdd.partners.map(([c, n]) => [c, n.charAt(0).toUpperCase() + n.slice(1), EXAMPLE[c] ?? ''])
 const FLANKS = [[250_000, '± 250 kb'], [500_000, '± 500 kb'], [1_000_000, '± 1 Mb'], [2_000_000, '± 2 Mb']] as const
 
 type Hit = { gene: GeneExpr | null; partner: string; block: PgddBlock; nQtl: number; traits: [string, number][]; region: string }
 
 export default function SyntenySearch() {
   const qtl = useCSV<QTLRecord>('qtl.csv')
-  const [code, setCode] = useState('Pvu2')
+  const [code, setCode] = useState<string>(GENOMES[0][0])
   const [gene, setGene] = useState('')
   const [flank, setFlank] = useState<number>(1_000_000)
   const [busy, setBusy] = useState(false)
@@ -41,13 +35,13 @@ export default function SyntenySearch() {
     setBusy(true); setErr(''); setHits(null); setAsked(`${c}_${g}`)
     try {
       let res: { blocks: PgddBlock[] } | null = null
-      for (const id of [`${c}_${g}`, `${c}_${g}.1`]) {
+      for (const id of [`${c}_${g}`, `${c}_${g}.1`, g]) {
         try { const r = await pgddBlocks(id); if (r.blocks?.length) { res = r; break } } catch { /* try next form */ }
       }
       if (!res) { setErr(`PGDD 2.0 has no collinear blocks for ${c}_${g}. Check the gene id (as PGDD writes it) or try another genome.`); return }
-      const soy = res.blocks.filter((b) => b.partner_species_code === 'Glyma' && b.partner_gene)
+      const soy = res.blocks.filter((b) => b.partner_species_code === SPECIES.pgdd.code && b.partner_gene)
       if (!soy.length) { setErr('The gene is in PGDD 2.0, but no collinear maize block contains it.'); return }
-      const genes = await findGenes(soy.map((b) => b.partner_gene!))
+      const genes = await findGenes(soy.map((b) => b.partner_gene!.replace(`${SPECIES.pgdd.code}_`, '')))
       setHits(soy.map((b, i) => {
         const gx = genes[i].gene
         let nQtl = 0
@@ -60,7 +54,7 @@ export default function SyntenySearch() {
             if (reg!.chr === gx.chr && reg!.start < z && reg!.end > a) { nQtl++; t.set(r.trait, (t.get(r.trait) ?? 0) + 1) }
           }
         }
-        return { gene: gx, partner: b.partner_gene!.replace(/^Glyma_/, '').replace(/\.\d+$/, ''), block: b, nQtl, region,
+        return { gene: gx, partner: b.partner_gene!.replace(`${SPECIES.pgdd.code}_`, '').replace(/\.\d+$/, ''), block: b, nQtl, region,
                  traits: [...t.entries()].sort((x, y) => y[1] - x[1]).slice(0, 6) }
       }))
     } catch {
@@ -71,7 +65,7 @@ export default function SyntenySearch() {
   return (
     <div>
       <PageHero eyebrow="Explore" title="Synteny search"
-        subtitle="Start from a gene in another legume (or Arabidopsis) and find the matching maize region through PGDD 2.0 collinearity, then the maize QTL around it. Because maize went through two whole-genome duplications, one gene usually leads to two maize regions." />
+        subtitle="Start from a gene of another plant and find the matching maize region through PGDD 2.0 collinearity, then the maize QTL around it." />
 
       <form onSubmit={run} className="card grid gap-4 lg:grid-cols-[minmax(0,18rem)_minmax(0,1fr)_auto_auto] lg:items-end">
         <label className="block">
@@ -112,7 +106,7 @@ export default function SyntenySearch() {
                   <div>
                     <div className="font-mono text-lg font-semibold text-wheat-900">{h.partner}</div>
                     <div className="text-sm text-wheat-500">
-                      {h.gene ? `${h.gene.chr}:${h.gene.start.toLocaleString()}-${h.gene.end.toLocaleString()}` : 'position not in the a4 annotation'}
+                      {h.gene ? `${h.gene.chr}:${h.gene.start.toLocaleString()}-${h.gene.end.toLocaleString()}` : 'position not in the annotation'}
                       {' · '}block of {h.block.anchors.toLocaleString()} collinear gene pairs
                     </div>
                   </div>

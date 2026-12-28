@@ -1,55 +1,216 @@
 {
  "crosses": {
+  "YML1218 \u00d7 Ye107": {
+   "parents": [
+    {
+     "name": "YML1218",
+     "node": "YML1218",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Ye107",
+     "node": "Ye107",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
   "Chang7-2 \u00d7 Ye107": {
    "parents": [
     {
      "name": "Chang7-2",
      "node": "Chang7-2",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Ye107",
-     "node": null,
-     "found": false
+     "node": "Ye107",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 4
+  },
+  "Q11 \u00d7 Ye107": {
+   "parents": [
+    {
+     "name": "Q11",
+     "node": "Q11",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Ye107",
+     "node": "Ye107",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "YML226 \u00d7 Ye107": {
+   "parents": [
+    {
+     "name": "YML226",
+     "node": "YML226",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Ye107",
+     "node": "Ye107",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
   },
   "DAN340/K22": {
    "parents": [
     {
      "name": "DAN340",
      "node": "Dan340",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "K22",
-     "node": null,
-     "found": false
+     "node": "K22",
+     "found": true,
+     "parentage_known": true
     }
    ],
-   "records": 47
+   "records": 83
+  },
+  "K22/CI7": {
+   "parents": [
+    {
+     "name": "K22",
+     "node": "K22",
+     "found": true,
+     "parentage_known": true
+    },
+    {
+     "name": "CI7",
+     "node": "CI7",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 86
+  },
+  "KUI3/B77": {
+   "parents": [
+    {
+     "name": "KUI3",
+     "node": "KUI3",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "B77",
+     "node": "B77",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 56
+  },
+  "BY815/KUI3": {
+   "parents": [
+    {
+     "name": "BY815",
+     "node": "BY815",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "KUI3",
+     "node": "KUI3",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 104
   },
   "DE3/BY815": {
    "parents": [
     {
      "name": "DE3",
      "node": "DE3",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "BY815",
-     "node": null,
-     "found": false
+     "node": "BY815",
+     "found": true,
+     "parentage_known": false
     }
    ],
-   "records": 59
+   "records": 107
+  },
+  "K22/BY815": {
+   "parents": [
+    {
+     "name": "K22",
+     "node": "K22",
+     "found": true,
+     "parentage_known": true
+    },
+    {
+     "name": "BY815",
+     "node": "BY815",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 88
+  },
+  "CIMBL83/GEMS41": {
+   "parents": [
+    {
+     "name": "CIMBL83",
+     "node": "CIMBL83",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "GEMS41",
+     "node": "GEMS41",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 20
+  },
+  "CML496/GEMS41": {
+   "parents": [
+    {
+     "name": "CML496",
+     "node": "CML496",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "GEMS41",
+     "node": "GEMS41",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 22
   }
  },
- "n_crosses_seen": 150,
- "n_crosses_linked": 3,
- "n_parents": 40,
- "n_resolved": 3,
- "coverage_percent": 7.5,
+ "n_crosses_seen": 84,
+ "n_crosses_linked": 12,
+ "n_parents": 24,
+ "n_resolved": 24,
+ "coverage_percent": 100.0,
+ "n_parentage_known": 6,
+ "parentage_known_percent": 25.0,
  "note": "a parent with found=false is not in this pedigree; the compilations cover their own breeding programmes and not the whole of the species"
 }

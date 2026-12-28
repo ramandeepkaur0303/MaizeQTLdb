@@ -13,26 +13,13 @@ export default function Credits() {
       <section className="space-y-3">
         <h2 className="text-xl font-semibold">Data sources</h2>
         <ul className="ml-6 list-disc space-y-2 text-sm text-wheat-800">
-          <li>
-            <strong>MaizeGDB</strong> QTL, GWAS, genetic maps and marker positions, from the LegumeInfo / MaizeGDB datastore
-            (<a className="underline" href="https://data.legumeinfo.org/Glycine/max/" target="_blank" rel="noreferrer">data.legumeinfo.org/Glycine/max</a>).
-            Each record links to its datastore collection.
-          </li>
-          <li>
-            <strong>SoyOmics</strong> QTL and GWAS records (Zhonghuang 13 coordinates).
-          </li>
-          <li>
-            <strong>Genome and annotation</strong>: B73 RefGen_v5 assembly 4 and the B73 reference genome, Zm-B73-REFERENCE-NAM-5.0 (GCF_902167145.1) gene models (GCA_000004515.5),
-            from the MaizeGDB; B73 RefGen_v5 and Zhonghuang 13 v2 for coordinate conversion.
-          </li>
-          <li>
-            <strong>Expression</strong>: the B73 RefGen_v5 gene expression atlas of Sreedasyam et al. (2023), as distributed by the
-            MaizeGDB.
-          </li>
-          <li>
-            <strong>Synteny</strong>: collinear blocks and microsynteny from{' '}
-            <a className="underline" href="https://chibba.agtec.uga.edu/" target="_blank" rel="noreferrer">PGDD 2.0</a>.
-          </li>
+          <li><strong>GWAS Atlas</strong>, association records curated from published maize studies.</li>
+          <li><strong>MaizeGDB / MaizeMine</strong>, association records of the maize nested association mapping population.</li>
+          <li><strong>Gramene QTL archive</strong>, linkage-mapping QTL on named genetic maps.</li>
+          <li><strong>Published papers</strong>, loci read from the tables and supplements of open-access studies.</li>
+          <li><strong>Genome and gene models</strong>: Zm-B73-REFERENCE-NAM-5.0 (B73 RefGen_v5), from Ensembl Plants. Positions published on earlier B73 assemblies (RefGen_v2, v3 and v4) are converted with the Ensembl Plants assembly chain files.</li>
+          <li><strong>Expression</strong>: the EMBL-EBI Expression Atlas experiment named on the Expression page.</li>
+          <li><strong>Synteny, duplication and pangenome</strong>: <a className="underline" href="https://chibba.agtec.uga.edu/" target="_blank" rel="noreferrer">PGDD 2.0</a>.</li>
         </ul>
       </section>
 
@@ -40,7 +27,7 @@ export default function Credits() {
         <h2 className="text-xl font-semibold">How to cite</h2>
         <p className="text-sm text-wheat-700">
           A paper describing MaizeQTLdb is in preparation. Until it appears, please cite the original publication of
-          each record you use and MaizeGDB, and refer to the site as: MaizeQTLdb v1.0, part of PlantQTLome on PGDD 2.0
+          each record you use, and refer to the site as: MaizeQTLdb v1.0, part of PlantQTLome on PGDD 2.0
           (https://chibba.agtec.uga.edu/).
         </p>
       </section>
@@ -48,8 +35,7 @@ export default function Credits() {
       <section className="mt-10 space-y-3">
         <h2 className="text-xl font-semibold">Imagery</h2>
         <p className="text-sm text-wheat-700">
-          Home-page photograph: "Maize field in Bavaria in Summer 2013.JPG" by High Contrast, Wikimedia Commons, released
-          under CC0 (<a className="underline" href="https://commons.wikimedia.org/wiki/File:Maize_field_north_of_Beech_Grove,_AR.jpg" target="_blank" rel="noreferrer">source</a>).
+          Home-page photograph: "Maize field in Bavaria in Summer 2013.JPG" by High Contrast, Wikimedia Commons, under CC BY 3.0 DE (<a className="underline" href="https://commons.wikimedia.org/wiki/File:Maize_field_in_Bavaria_in_Summer_2013.JPG" target="_blank" rel="noreferrer">source</a>).
         </p>
       </section>
 

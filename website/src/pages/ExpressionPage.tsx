@@ -114,7 +114,7 @@ export default function ExpressionPage() {
           <div className="relative min-w-[260px] flex-1">
             <Search className="pointer-events-none absolute left-2 top-1/2 h-4 w-4 -translate-y-1/2 text-wheat-500" />
             <input id="expr-q" className="input pl-8" value={text} onChange={(e) => setText(e.target.value)}
-              placeholder="Glyma.18G022500, Glyma.05G123400 …  or  Gm18:1.5-1.8 Mb" />
+              placeholder="Zm00001eb143080, Zm00001eb067740  or  Chr3:160-162 Mb" />
           </div>
           <button className="btn" type="submit">Show expression</button>
         </div>
@@ -182,10 +182,10 @@ export default function ExpressionPage() {
             {view === 'ranked'
               ? <GenePriorityTable key={`${region}|${geneParam}|${candTrait}|${traitParam}`} genes={genes} meta={meta} candidates={cidx?.genes}
                   trait={traitParam || undefined} reported={reportedCg} reportedLabel={label}
-                  filename={`soybeanqtldb_ranked_genes_${r ? regionText(r).replace(/[:]/g, '_') : candTrait ? candTrait.replace(/\W+/g, '_') : 'genes'}.csv`} />
+                  filename={`maizeqtldb_ranked_genes_${r ? regionText(r).replace(/[:]/g, '_') : candTrait ? candTrait.replace(/\W+/g, '_') : 'genes'}.csv`} />
               : <ExpressionHeatmap key={`${region}|${geneParam}|${candTrait}`} genes={genes} meta={meta} notes={notes}
                   candidates={cidx?.genes} initialShow={candTrait ? 'all' : 'expressed'}
-                  filename={`soybeanqtldb_expression_${r ? regionText(r).replace(/[:]/g, '_') : candTrait ? `candidates_${candTrait.replace(/\W+/g, '_')}` : 'genes'}.csv`} />}
+                  filename={`maizeqtldb_expression_${r ? regionText(r).replace(/[:]/g, '_') : candTrait ? `candidates_${candTrait.replace(/\W+/g, '_')}` : 'genes'}.csv`} />}
           </>
         ) : <p className="text-sm text-wheat-600">No gene found.</p>
       )}
@@ -194,25 +194,22 @@ export default function ExpressionPage() {
         <section className="mt-8 text-sm leading-relaxed text-wheat-700">
           <h2 className="mb-2 text-base font-semibold text-wheat-900">About these data</h2>
           <p>
-            Expression is the Williams 82 gene atlas of the JGI Plant Gene Atlas:{' '}
-            {meta.n_samples} RNA-seq samples, collapsed into {meta.tissues.length} tissues (root, nodule, shoot tip, stem, leaf,
-            flower and eight seed stages; the diurnal and nitrogen series are averaged within their tissue), published by{' '}
-            <a className="underline" href={meta.doi} target="_blank" rel="noreferrer">Sreedasyam et al. (2023) <em>Nucleic Acids Research</em> 51:8383</a>{' '}
-            and distributed by the <a className="underline" href="https://data.legumeinfo.org/Glycine/max/expression/" target="_blank" rel="noreferrer">LegumeInfo / SoyBase datastore</a>.
-            Values are the published TPM, not re-quantified, averaged over the replicates of each tissue (hover a column
-            name for its sample count). The atlas covers {meta.n_genes.toLocaleString()} of the B73 RefGen_v5 gene models;
-            {' '}{meta.n_expressed.toLocaleString()} reach 1 TPM in at least one tissue and {meta.n_grain_preferential.toLocaleString()} are
-            seed-preferential. The full table is on the <Link className="underline" to="/downloads">Downloads</Link> page.
+            Expression comes from the EMBL-EBI Expression Atlas experiment{' '}
+            <a className="underline" href={meta.doi} target="_blank" rel="noreferrer">{meta.accession}</a>, covering {meta.tissues.length} tissues
+            or stages: {meta.tissues.join(', ')}. Values are the published TPM, not re-quantified, with one value per tissue, so
+            small differences between tissues should not be over-read. The set covers {meta.n_genes.toLocaleString()} gene models;
+            {' '}{meta.n_expressed.toLocaleString()} reach 1 TPM in at least one tissue. The full table is on
+            the <Link className="underline" to="/downloads">Downloads</Link> page.
           </p>
           {cidx?.summary?.genes !== undefined && (
             <p className="mt-2">
               Reported candidate genes: {cidx.summary.genes.toLocaleString()} B73 RefGen_v5 gene models named by the studies are
-              marked. Candidates recorded only as a symbol, a function or an older (Wm82.a1) id are not placed on a gene model here.
+              marked. Candidates recorded only as a symbol, a function or an older gene id are not placed on a gene model here.
             </p>
           )}
         </section>
       )}
-      <div className="mt-6"><PgddPromo context="Found a candidate gene? See its WGD paralogue and its orthologues in other legumes:" /></div>
+      <div className="mt-6"><PgddPromo context="Found a candidate gene? See its duplicates and its orthologues in other plants:" /></div>
     </div>
   )
 }

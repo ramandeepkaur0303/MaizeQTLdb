@@ -1,3 +1,4 @@
+import { SPECIES } from '../lib/species'
 import { ExternalLink } from 'lucide-react'
 import { PGDD, pgddDotplotUrl, pgddRiparianUrl } from '../lib/externalLinks'
 
@@ -29,13 +30,11 @@ export default function PgddPromo({ variant = 'inline', context }: { variant?: '
           <h2 className="mt-1 text-2xl font-bold tracking-tight text-wheat-900">From QTL to synteny with PGDD 2.0</h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-wheat-700">
             Every maize gene in MaizeQTLdb links to its locus page in the <strong>Plant Genome Duplication Database</strong>:
-            duplication type, sequences, and collinear blocks with wild maize, common bean, cowpea, peanut, <i>Medicago</i>
-            and more than 2,300 plant genomes. Maize went through two whole-genome duplications (about 13 and 59 million
-            years ago), so most genes have a paralogue: use PGDD 2.0 to find it, see whether a QTL region is duplicated or
-            conserved in other legumes, and compare gene order around a candidate gene.
+            duplication type, sequences and related genes in other plants. Maize carries the genome duplication shared by all grasses and a later one of its own, so many genes have a second copy. Use PGDD 2.0 to find it and to
+            compare gene order around a candidate gene.
           </p>
           <div className="mt-3 flex flex-wrap gap-2 text-xs">
-            {[['Glyso', 'wild maize'], ['Pvu2', 'common bean'], ['Medtr', 'Medicago']].map(([c, n]) => (
+            {SPECIES.pgdd.partners.slice(0, 3).map(([c, n]) => (
               <span key={c} className="inline-flex items-center gap-1 rounded-full border border-green-200 bg-white px-2.5 py-1">
                 Maize vs {n}:
                 <a className="underline" href={pgddDotplotUrl(c)} target="_blank" rel="noreferrer">dot plot</a>

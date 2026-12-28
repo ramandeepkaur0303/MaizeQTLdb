@@ -22,6 +22,7 @@ export type ExprMeta = {
   assembly: string
   source: string
   doi: string
+  accession?: string
   project: string
 }
 
@@ -91,7 +92,7 @@ export type GeneHit = { query: string; gene: GeneExpr | null; note?: string }
 export async function findGenes(ids: string[]): Promise<GeneHit[]> {
   const out: GeneHit[] = []
   for (const raw of ids) {
-    const q = raw.trim().replace(/^Glyma_/, '').replace(/\.Wm82\.a4\.v1$/i, '').replace(/\.\d+(\.p)?$/, '')
+    const q = raw.trim().replace(/_T\d+$/, '').replace(/\.\d+(\.p)?$/, '')
     const chr = chrOfGene(q)
     const chrs = chr ? [chr] : Array.from({ length: 10 }, (_v, i) => `Chr${String(i + 1).padStart(2, '0')}`)
     let g: GeneExpr | null = null

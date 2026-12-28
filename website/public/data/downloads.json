@@ -48,7 +48,7 @@
    "description": "Every 1-Mb window with its study count and q value.",
    "rows": 2138,
    "columns": 8,
-   "bytes": 87193
+   "bytes": 87913
   },
   {
    "group": "Analyses",
@@ -58,7 +58,7 @@
    "description": "Regions where more independent studies map loci than chance gives.",
    "rows": 2,
    "columns": 15,
-   "bytes": 1960
+   "bytes": 1959
   },
   {
    "group": "Other",
@@ -97,8 +97,8 @@
    "file": "metaqtl.csv",
    "description": "Meta-QTL, each fitted from the loci of several studies.",
    "rows": 1918,
-   "columns": 16,
-   "bytes": 208903
+   "columns": 17,
+   "bytes": 228092
   },
   {
    "group": "Other",
@@ -107,8 +107,8 @@
    "file": "metaqtl_computed.csv",
    "description": "Metaqtl computed",
    "rows": 2178,
-   "columns": 21,
-   "bytes": 797049
+   "columns": 22,
+   "bytes": 818838
   },
   {
    "group": "Other",
@@ -146,9 +146,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 4425,
+   "rows": 4311,
    "columns": 11,
-   "bytes": 812741
+   "bytes": 778806
   },
   {
    "group": "Other",
@@ -166,9 +166,9 @@
    "path": "pedigree_conflicts.csv",
    "file": "pedigree_conflicts.csv",
    "description": "Pedigree conflicts",
-   "rows": 85,
+   "rows": 109,
    "columns": 4,
-   "bytes": 7386
+   "bytes": 9211
   },
   {
    "group": "Pedigree",
@@ -176,9 +176,9 @@
    "path": "pedigree_edges.csv",
    "file": "pedigree_edges.csv",
    "description": "Pedigree edges",
-   "rows": 999,
+   "rows": 3507,
    "columns": 4,
-   "bytes": 64813
+   "bytes": 230593
   },
   {
    "group": "Pedigree",
@@ -186,9 +186,9 @@
    "path": "pedigree_lines.csv",
    "file": "pedigree_lines.csv",
    "description": "Pedigree lines",
-   "rows": 1080,
+   "rows": 3873,
    "columns": 9,
-   "bytes": 86430
+   "bytes": 324347
   },
   {
    "group": "Pedigree",
@@ -216,9 +216,9 @@
    "path": "qtl.csv",
    "file": "qtl.csv",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 205539,
+   "rows": 216327,
    "columns": 31,
-   "bytes": 67188907
+   "bytes": 70580832
   },
   {
    "group": "Other",
@@ -248,7 +248,7 @@
    "description": "Cross links",
    "rows": null,
    "columns": null,
-   "bytes": 922
+   "bytes": 12209
   },
   {
    "group": "Other",
@@ -268,7 +268,7 @@
    "description": "Hotspots summary",
    "rows": null,
    "columns": null,
-   "bytes": 694
+   "bytes": 692
   },
   {
    "group": "Other",
@@ -298,7 +298,7 @@
    "description": "Pedigree graph",
    "rows": null,
    "columns": null,
-   "bytes": 77244
+   "bytes": 279869
   },
   {
    "group": "Pedigree",
@@ -308,7 +308,7 @@
    "description": "Pedigree summary",
    "rows": null,
    "columns": null,
-   "bytes": 3668
+   "bytes": 3977
   },
   {
    "group": "Other",
@@ -349,6 +349,15 @@
    "rows": null,
    "columns": null,
    "bytes": 68565
+  },
+  {
+   "group": "Other",
+   "title": "Expression QTL (eQTL)",
+   "path": "eqtl.csv",
+   "description": "Published expression QTL from 4 studies: the gene controlled, the position of the eQTL on B73 v5, cis or trans as stated by the study, statistics, and the meta-QTL that contain the gene.",
+   "rows": 40763,
+   "columns": 20,
+   "bytes": 8681236
   }
  ]
 }

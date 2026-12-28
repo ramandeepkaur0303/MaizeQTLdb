@@ -15,49 +15,56 @@ const resources: Resource[] = [
   {
     name: 'PGDD 2.0',
     url: 'https://chibba.agtec.uga.edu/',
-    desc: 'Plant Genome Duplication Database: synteny, whole-genome duplications and gene duplication types for 2,300+ plant genomes, including maize B73 RefGen_v5 (Glyma), about 70 other maize genomes, wild maize and other legumes. Gene cards here load its collinear blocks; PlantQTLome is hosted there.',
+    desc: 'Plant Genome Duplication Database: gene duplication, collinear blocks and pangenomes across plants. Every maize gene here links to its PGDD locus page, and PlantQTLome is hosted there.',
     logo: `${BASE}images/logos/pgdd.png`,
     category: 'Database'
   },
   {
     name: 'MaizeGDB',
-    url: 'https://www.soybase.org/',
-    desc: 'USDA-ARS maize genetics and genomics database: QTL and GWAS collections, genetic maps, markers, gene symbols, expression and genome browsers. The main source of the QTL here.',
+    url: 'https://www.maizegdb.org/',
+    desc: 'Maize Genetics and Genomics Database (USDA-ARS): gene pages, genome browsers, genetic maps, stocks and curated literature. Every maize gene here links to its MaizeGDB page.',
     logo: '',
     category: 'Database'
   },
   {
-    name: 'SSBP (NJAU)',
-    url: 'https://biotec2.njau.edu.cn/ssbp/',
-    desc: 'Maize smart breeding platform with a meta-GWAS-based, pleiotropy-aware QTL atlas of the USDA maize collection (Liu et al. 2026, Molecular Plant). Its lead SNPs and QTL regions are included here, converted to B73 RefGen_v5.',
+    name: 'MaizeMine',
+    url: 'https://maizemine.rnet.missouri.edu/maizemine/',
+    desc: 'Query tool over MaizeGDB data. The nested association mapping GWAS set used here was exported from it.',
     logo: '',
     category: 'Database'
   },
   {
-    name: 'LegumeInfo / LIS datastore',
-    url: 'https://data.legumeinfo.org/Glycine/max/',
-    desc: 'Open datastore of the Legume Information System and MaizeGDB: genomes, annotations, markers, QTL, GWAS, maps and expression for Zea mays, the files this database is built from.',
-    logo: '',
-    category: 'Portal'
-  },
-  {
-    name: 'MaizeGDB genome browser',
-    url: 'https://jbrowse.maizegdb.org/',
-    desc: 'JGI plant genomics portal: B73 RefGen_v5 a4 genome, gene reports and JBrowse. Gene and position links here open in it.',
+    name: 'Ensembl Plants: maize',
+    url: 'https://plants.ensembl.org/Zea_mays/Info/Index',
+    desc: 'Genome browser, gene trees, variation and assembly conversion files for B73.',
     logo: '',
     category: 'Browser'
   },
   {
-    name: 'SoyKB',
-    url: 'https://soykb.org/',
-    desc: 'Maize Knowledge Base: integrated maize genomics, germplasm resequencing and breeding tools.',
+    name: 'Gramene',
+    url: 'https://www.gramene.org/',
+    desc: 'Comparative genomics for grasses, and the source of the archived Gramene QTL records.',
+    logo: '',
+    category: 'Portal'
+  },
+  {
+    name: 'GWAS Atlas',
+    url: 'https://ngdc.cncb.ac.cn/gwas/',
+    desc: 'Curated genome-wide association results from published studies (National Genomics Data Center, China).',
     logo: '',
     category: 'Database'
   },
   {
     name: 'WheatQTLdb v3.0',
     url: 'https://wheatqtldbv3.org/',
-    desc: 'The wheat database this site is built from: the same QTL-to-gene-to-synteny workflow for bread wheat and its relatives.',
+    desc: 'The sister database for wheat.',
+    logo: '',
+    category: 'Database'
+  },
+  {
+    name: 'SoybeanQTLdb',
+    url: 'https://soybeanqtldb.org/',
+    desc: 'The sister database for soybean.',
     logo: '',
     category: 'Database'
   },
@@ -119,7 +126,7 @@ export default function UsefulLinks() {
       <PageHero
         eyebrow="Resources"
         title="Useful Links"
-        subtitle="Maize and legume genomics databases, genome browsers and the companion resources of PlantQTLome."
+        subtitle="Maize databases, genome browsers and the companion resources of PlantQTLome."
         variant="side"
       />
 

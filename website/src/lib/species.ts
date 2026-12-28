@@ -112,7 +112,7 @@ export const SPECIES = {
     "Other": "leaf"
   } as Record<string, string>,
   /** Gene models of the reference annotation. */
-  geneId: /^Zm00001eb\\d{6}$/,
+  geneId: /^Zm00001eb\d{6}$/,
   pgdd: {
     url: 'https://chibba.agtec.uga.edu',
     code: "ZmayB735",
@@ -132,11 +132,19 @@ export const SPECIES = {
   },
   links: {
     gene: (g: string) => `https://www.maizegdb.org/gene_center/gene/${g}`,
-    geneLabel: "MaizeGDB",
-    genomeBrowser: "https://jbrowse.maizegdb.org/",
+    geneLabel: 'MaizeGDB',
+    genomeBrowser: 'https://plants.ensembl.org/Zea_mays/Info/Index',
+    /** Other databases that hold a page for a gene of the reference annotation; shown beside every gene id. */
+    partners: [
+      { name: 'MaizeGDB', url: (g: string) => `https://www.maizegdb.org/gene_center/gene/${g}` },
+      { name: 'Ensembl', url: (g: string) => `https://plants.ensembl.org/Zea_mays/Gene/Summary?g=${g}` },
+    ] as { name: string; url: (g: string) => string }[],
     community: [
-      { name: "MaizeGDB", url: "https://www.maizegdb.org/" },
-      { name: "Gramene", url: "https://www.gramene.org/" },
+      { name: 'MaizeGDB', url: 'https://www.maizegdb.org/' },
+      { name: 'MaizeMine', url: 'https://maizemine.rnet.missouri.edu/maizemine/' },
+      { name: 'Ensembl Plants: maize', url: 'https://plants.ensembl.org/Zea_mays/Info/Index' },
+      { name: 'Gramene', url: 'https://www.gramene.org/' },
+      { name: 'GWAS Atlas', url: 'https://ngdc.cncb.ac.cn/gwas/' },
     ],
   },
   contactEmail: '',

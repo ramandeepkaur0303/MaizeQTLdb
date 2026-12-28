@@ -1,16 +1,24 @@
-import { useEffect, useState } from 'react'
-import { loadPgdd, pgddGeneUrl } from '../lib/externalLinks'
+import { pgddGeneUrl } from '../lib/externalLinks'
+import { SPECIES } from '../lib/species'
 
-/** Small "PGDD" badge beside a gene id: opens the gene's locus page in PGDD 2.0 (synteny, duplication type). */
-export default function PgddGeneBadge({ id }: { id: string }) {
-  const [ready, setReady] = useState(false)
-  useEffect(() => { let live = true; loadPgdd().then(() => live && setReady(true)); return () => { live = false } }, [])
-  const v11 = (id.trim().match(/Glyma\.\d{2}G\d{6}/i) ?? [''])[0]
-  const url = ready && v11 ? pgddGeneUrl(v11) : null
-  if (!url) return null
+const ID = new RegExp(SPECIES.geneId.source.replace(/^\^|\$$/g, ''), 'i')
+
+/** Links beside a gene id: its locus page in PGDD 2.0 and its page in the partner databases. */
+export default function PgddGeneBadge({ id, geneId }: { id?: string; geneId?: string }) {
+  const gene = ((id ?? geneId ?? '').trim().match(ID) ?? [''])[0]
+  if (!gene) return null
+  const pgdd = pgddGeneUrl(gene)
+  const cls = 'ml-1 inline-flex items-center rounded border px-1 font-sans text-[10px] font-semibold leading-4'
   return (
-    <a href={url} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}
-      className="ml-1 inline-flex items-center rounded border border-green-300 bg-green-50 px-1 font-sans text-[10px] font-semibold leading-4 text-green-800 hover:bg-green-100"
-      title={`Open ${v11} in PGDD 2.0: locus page, duplication type and synteny`}>PGDD</a>
+    <>
+      {pgdd && <a href={pgdd} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}
+        className={`${cls} border-green-300 bg-green-50 text-green-800 hover:bg-green-100`}
+        title={`Open ${gene} in PGDD 2.0: locus page, duplication type and synteny`}>PGDD</a>}
+      {SPECIES.links.partners.map((p) => (
+        <a key={p.name} href={p.url(gene)} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}
+          className={`${cls} border-sky-300 bg-sky-50 text-sky-800 hover:bg-sky-100`}
+          title={`Open ${gene} in ${p.name}`}>{p.name}</a>
+      ))}
+    </>
   )
 }
