@@ -163,8 +163,7 @@ export default function Layout({ children }: { children: ReactNode }) {
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
           <Link to="/" className="flex items-center gap-2.5" aria-label="MaizeQTLdb home">
-            <img src={`${BASE}images/logos/maizeqtldb-mark.svg`} alt="" className="h-10 w-10 rounded-card" onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }} />
-            <span className="text-xl font-extrabold tracking-tight text-wheat-900 sm:text-2xl">Maize<span className="text-green-600">QTL</span>db</span>
+            <img src={`${BASE}images/logos/maizeqtldb-logo.png`} alt="MaizeQTLdb" className="h-9 w-auto object-contain sm:h-12" />
           </Link>
           <nav className="ml-6 hidden min-w-0 flex-1 items-center gap-0.5 lg:flex">
             <TopNav />
