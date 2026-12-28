@@ -14,7 +14,7 @@ function parseLine(line: string): { chr: string; start: number; end: number } | 
   if (!m || +m[1] < 1 || +m[1] > 20) return null
   const f = /mb/i.test(m[4] || '') ? 1e6 : /kb/i.test(m[4] || '') ? 1e3 : 1
   const a = Math.round(parseFloat(m[2]) * f), b = m[3] ? Math.round(parseFloat(m[3]) * f) : a
-  return { chr: `Gm${m[1].padStart(2, '0')}`, start: Math.min(a, b), end: Math.max(a, b) }
+  return { chr: `Chr${m[1].padStart(2, '0')}`, start: Math.min(a, b), end: Math.max(a, b) }
 }
 
 /** Convert positions and intervals between maize reference assemblies (B73 RefGen_v5, ZH13 v2 and B73 RefGen_v5). */

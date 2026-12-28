@@ -8,7 +8,7 @@ let table: Table | null = null
 let pending: Promise<Table> | null = null
 export function loadPutative(): Promise<Table> {
   if (table) return Promise.resolve(table)
-  pending ??= fetch(dataUrl(`putative_candidates.json`)).then((r) => r.json()).then((j) => (table = j as Table))
+  pending ??= fetch(dataUrl(`putative_candidates.json`)).then((r) => (r.ok ? r.json() : { genes: [], names: [], records: {} })).then((j) => (table = j as Table))
   return pending
 }
 

@@ -16,7 +16,7 @@ export default function PgddPromo({ variant = 'inline', context }: { variant?: '
         <p className="min-w-[16rem] flex-1 text-wheat-800">
           {context ?? 'Follow a maize region or gene across related genomes:'} synteny and gene duplication of maize with wild maize, common bean, cowpea, peanut, <i>Medicago</i> and 2,300+ plant genomes in <strong>PGDD 2.0</strong>.
         </p>
-        <a className="btn px-2.5 py-1 text-xs" href={pgddDotplotUrl('Pvu2')} target="_blank" rel="noreferrer">Maize vs common bean dot plot <ExternalLink className="h-3 w-3" /></a>
+        <a className="btn px-2.5 py-1 text-xs" href={pgddDotplotUrl('Sbic')} target="_blank" rel="noreferrer">Maize vs sorghum dot plot <ExternalLink className="h-3 w-3" /></a>
         <a className="btn-primary px-2.5 py-1 text-xs" href={PGDD} target="_blank" rel="noreferrer">Open PGDD 2.0 <ExternalLink className="h-3 w-3" /></a>
       </aside>
     )

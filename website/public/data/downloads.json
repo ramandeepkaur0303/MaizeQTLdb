@@ -16,9 +16,9 @@
    "path": "cloned_genes.csv",
    "file": "cloned_genes.csv",
    "description": "Cloned genes",
-   "rows": 25,
+   "rows": 19,
    "columns": 9,
-   "bytes": 3261
+   "bytes": 5282
   },
   {
    "group": "Other",
@@ -26,7 +26,7 @@
    "path": "epistatic.csv",
    "file": "epistatic.csv",
    "description": "Epistatic",
-   "rows": null,
+   "rows": 0,
    "columns": 8,
    "bytes": 70
   },
@@ -58,7 +58,7 @@
    "description": "Regions where more independent studies map loci than chance gives.",
    "rows": 2,
    "columns": 15,
-   "bytes": 1959
+   "bytes": 2376
   },
   {
    "group": "Other",
@@ -146,9 +146,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 4311,
+   "rows": 2939,
    "columns": 11,
-   "bytes": 778806
+   "bytes": 777705
   },
   {
    "group": "Other",
@@ -176,9 +176,9 @@
    "path": "pedigree_edges.csv",
    "file": "pedigree_edges.csv",
    "description": "Pedigree edges",
-   "rows": 3507,
+   "rows": 3567,
    "columns": 4,
-   "bytes": 230593
+   "bytes": 234352
   },
   {
    "group": "Pedigree",
@@ -186,9 +186,9 @@
    "path": "pedigree_lines.csv",
    "file": "pedigree_lines.csv",
    "description": "Pedigree lines",
-   "rows": 3873,
+   "rows": 3923,
    "columns": 9,
-   "bytes": 324347
+   "bytes": 327940
   },
   {
    "group": "Pedigree",
@@ -216,9 +216,9 @@
    "path": "qtl.csv",
    "file": "qtl.csv",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 216327,
+   "rows": 200152,
    "columns": 31,
-   "bytes": 70580832
+   "bytes": 64850505
   },
   {
    "group": "Other",
@@ -357,7 +357,7 @@
    "description": "Published expression QTL from 4 studies: the gene controlled, the position of the eQTL on B73 v5, cis or trans as stated by the study, statistics, and the meta-QTL that contain the gene.",
    "rows": 40763,
    "columns": 20,
-   "bytes": 8681236
+   "bytes": 8689085
   }
  ]
 }

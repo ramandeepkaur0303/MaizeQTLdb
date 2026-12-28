@@ -152,10 +152,6 @@ export default function LinkageMapsPage() {
                 {stats.withLoci} of {stats.maps} maps have marker positions available to plot;
                 the rest are catalogued with a link to their full record.
               </span>
-              <a className="btn ml-auto text-xs" target="_blank" rel="noreferrer"
-                 href="https://data.legumeinfo.org/Glycine/max/maps/">
-                <ExternalLink className="h-3.5 w-3.5" /> MaizeGDB maps (LIS datastore)
-              </a>
             </div>
 
             <DataTable data={maps.data} columns={columns} filename="maizeqtldb_maps.csv" pageSize={25} />

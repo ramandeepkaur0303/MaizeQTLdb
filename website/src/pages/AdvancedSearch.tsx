@@ -169,7 +169,7 @@ export function parseLocus(raw: string): { region: Region; gene?: string } | nul
   if (px && +px[1] >= 1 && +px[1] <= 20) {
     const u = (x: string | undefined, v: number) => ((x || (v < 100 ? 'mb' : 'bp')).toLowerCase() === 'mb' ? 1e6 : (x || '').toLowerCase() === 'kb' ? 1e3 : (x ? 1 : v < 100 ? 1e6 : 1))
     const c = parseFloat(px[2]) * u(px[3], parseFloat(px[2])), w = parseFloat(px[4]) * u(px[5] || px[3], parseFloat(px[4]))
-    return { region: { chr: `Gm${px[1].padStart(2, '0')}`, start: Math.max(0, Math.round(c - w)), end: Math.round(c + w) } }
+    return { region: { chr: `Chr${px[1].padStart(2, '0')}`, start: Math.max(0, Math.round(c - w)), end: Math.round(c + w) } }
   }
   const g = s.replace(/\.\d+$/, '').match(/^Zm00001eb\d{6}$/i)
   if (g) return { region: { chr: chrOfGene(g[0])!, start: 0, end: 0 }, gene: g[0] }
@@ -180,7 +180,7 @@ export function parseLocus(raw: string): { region: Region; gene?: string } | nul
   const k = unit === 'mb' ? 1e6 : unit === 'kb' ? 1e3 : 1
   let a = Math.min(a0, b0) * k, b = Math.max(a0, b0) * k
   if (a === b) { a -= 1e6; b += 1e6 }
-  return { region: { chr: `Gm${m[1].padStart(2, '0')}`, start: Math.max(0, Math.round(a)), end: Math.round(b) } }
+  return { region: { chr: `Chr${m[1].padStart(2, '0')}`, start: Math.max(0, Math.round(a)), end: Math.round(b) } }
 }
 const overlaps = (r: Region | null, q: Region) => !!r && r.chr === q.chr && r.start < q.end && r.end > q.start
 

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { ColumnDef } from '@tanstack/react-table'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
@@ -121,6 +121,8 @@ export default function MultiTraitQTLPage() {
   }), [data])
   const within = useCSV<WithinStudyRecord>('multitrait_within_study.csv')
   const [tab, setTab] = useState<'curated' | 'within'>('curated')
+  // No curated multi-trait records for this crop: open on the loci computed within studies.
+  useEffect(() => { if (!loading && multiTrait.length === 0) setTab('within') }, [loading, multiTrait.length])
   const byCategory = useMemo(() => {
     const m = new Map<string, number>()
     multiTrait.forEach((r) => m.set(r.trait, (m.get(r.trait) ?? 0) + 1))

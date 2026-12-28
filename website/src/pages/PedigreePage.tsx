@@ -466,7 +466,8 @@ function Macro({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
   const s = ped.summary
   const [river, setRiver] = useState<DecRow[]>([])
   useEffect(() => {
-    fetch(dataUrl('pedigree_decades.csv')).then((r) => r.text()).then((t) => {
+    fetch(dataUrl('pedigree_decades.csv')).then((r) => (r.ok ? r.text() : '')).then((t) => {
+      if (!t.startsWith('decade')) return
       const [head, ...rows] = t.trim().split('\n')
       const cols = head.split(',')
       setRiver(rows.map((r) => Object.fromEntries(r.split(',').map((v, i) => [cols[i], v])) as DecRow))

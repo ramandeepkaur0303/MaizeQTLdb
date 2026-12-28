@@ -63,7 +63,7 @@ export default function ManhattanPage() {
     CHROMOSOMES.forEach((ch, i) => {
       const a = sx(offsets.o[ch]), b = sx(offsets.o[ch] + (lengths[ch] ?? 0))
       if (i % 2) { g.fillStyle = '#f5f7f9'; g.fillRect(a, T, b - a, H - T - B) }
-      g.fillStyle = '#4b5765'; g.textAlign = 'center'; g.fillText(ch.replace('Gm', ''), (a + b) / 2, H - B + 18); g.textAlign = 'left'
+      g.fillStyle = '#4b5765'; g.textAlign = 'center'; g.fillText(ch.replace(/^(Gm|Chr)0?/, ''), (a + b) / 2, H - B + 18); g.textAlign = 'left'
     })
     g.fillStyle = '#4b5765'; g.textAlign = 'center'; g.fillText('Chromosome (B73 RefGen_v5)', (L + w - R) / 2, H - 6); g.textAlign = 'left'
     pts.forEach((p) => {

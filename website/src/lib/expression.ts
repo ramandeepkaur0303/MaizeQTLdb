@@ -109,7 +109,7 @@ export async function findGenes(ids: string[]): Promise<GeneHit[]> {
 export type Region = { chr: string; start: number; end: number }
 
 export const MAX_REGION_BP = 30_000_000
-const lengthOf = (chr: string) => ASSEMBLIES[DEFAULT_ASSEMBLY]?.lengths[chr] ?? Infinity
+const lengthOf = (chr: string) => ASSEMBLIES[DEFAULT_ASSEMBLY]?.lengths[String(+chr.replace(/^\D+/, ''))] ?? Infinity
 
 /** "5:3600000-4800000", "Gm5:3.6-4.8 Mb", "chr05 3.6 Mb". */
 export function parseRegion(text: string): Region | null {
@@ -133,7 +133,7 @@ export function parseRegion(text: string): Region | null {
 export function recordRegion(chromosome?: string, ...fields: (string | undefined)[]): Region | null {
   const cm = String(chromosome ?? '').match(/(\d{1,2})\s*$/)
   if (!cm || +cm[1] < 1 || +cm[1] > 20) return null
-  const chr = `Gm${cm[1].padStart(2, '0')}`
+  const chr = `Chr${cm[1].padStart(2, '0')}`
   for (const raw of fields) {
     const s = String(raw ?? '').replace(/,/g, '').trim()
     if (!s) continue
