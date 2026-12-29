@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { ColumnDef } from '@tanstack/react-table'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
@@ -81,7 +81,19 @@ function CopyRow({ r }: { r: Marker }) {
 }
 
 export default function MarkersPage() {
-  const { data, loading, error } = useCSV<Marker>('markers.csv')
+  // Where the papers published whole genome-wide panels the full table runs to tens of megabytes, which no
+  // browser should parse before showing anything. For those crops the build keeps the tested assays in
+  // markers.csv and the complete set in markers_all.csv, which this page fetches when the reader asks.
+  const [all, setAll] = useState(false)
+  const [hasAll, setHasAll] = useState(false)
+  useEffect(() => {
+    let live = true
+    fetch(`${import.meta.env.BASE_URL}data/markers_all.csv`, { method: 'HEAD' })
+      .then((r) => { if (live && r.ok) setHasAll(true) })
+      .catch(() => undefined)
+    return () => { live = false }
+  }, [])
+  const { data, loading, error } = useCSV<Marker>(all ? 'markers_all.csv' : 'markers.csv')
   const [kind, setKind] = useState('all')
   const [only, setOnly] = useState(false)
   const kinds = useMemo(() => Array.from(new Set((data ?? []).map((r) => r.kind).filter(Boolean))).sort(), [data])
@@ -103,6 +115,12 @@ export default function MarkersPage() {
           </label>
           <label className="text-sm"><input type="checkbox" className="mr-2" checked={only} onChange={(e) => setOnly(e.target.checked)} />only assays the paper tested on plants</label>
           <span className="text-sm text-wheat-700">{rows.length.toLocaleString()} of {(data ?? []).length.toLocaleString()} shown</span>
+          {hasAll && !all && (
+            <button type="button" className="badge" title="Also load the assays designed from the genome but not tested in their paper"
+              onClick={() => setAll(true)}>
+              load every published marker
+            </button>
+          )}
           <button type="button" className="badge" title="Copy every marker shown, as a tab-separated table"
             onClick={() => copy(['marker\tassay\tstatus\tforward\treverse\tthird\tenzyme\tpaper\tdoi',
               ...rows.map((r) => [r.marker, r.kind, r.status, r.forward, r.reverse, r.extra_primer, r.enzyme, r.reference, r.doi].join('\t'))].join('\n'))}>
