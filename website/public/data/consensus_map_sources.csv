@@ -1,0 +1,5 @@
+map,role,groups,groups_used,markers,anchors,added,loo_median_cM,loo_p90_cM
+IBM 2002,framework,10,10,1280,,,,
+UMC 1998,projected,10,10,1563,199,975,5.32,15.84
+BNL 1996,projected,10,10,1123,220,506,6.71,19.92
+Cornell Wilson 1999,projected,10,6,536,95,141,7.51,19.46

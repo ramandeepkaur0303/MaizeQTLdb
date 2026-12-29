@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Download } from 'lucide-react'
 import { exportSVG, exportRaster } from '../lib/exportMap'
 
@@ -15,6 +15,8 @@ interface Props {
   /** Show every locus label for one group; otherwise bars only. */
   focusGroup?: string | null
   onFocusGroup?: (lg: string | null) => void
+  /** Marker to highlight when a group is opened from outside. */
+  highlight?: string
 }
 
 const COL = 62
@@ -22,7 +24,7 @@ const BAR = 15
 const TOP = 34
 const HEIGHT = 430
 const LABEL_GAP = 11
-const MAX_LABELS = 150
+const MAX_LABELS = 70
 
 const natural = (a: string, b: string) =>
   a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' })
@@ -68,9 +70,10 @@ function ramp(t: number): string {
  * so a bar that is uniformly coloured would hide the thing
  * a reader most needs to judge - whether a region is actually well covered.
  */
-export default function LinkageMapViewer({ loci, name, focusGroup, onFocusGroup }: Props) {
+export default function LinkageMapViewer({ loci, name, focusGroup, onFocusGroup, highlight }: Props) {
   const svgRef = useRef<SVGSVGElement>(null)
   const [query, setQuery] = useState('')
+  useEffect(() => { if (highlight) setQuery(highlight) }, [highlight])
   const [hover, setHover] = useState<{ x: number; y: number; text: string } | null>(null)
 
   const groups = useMemo(() => {
@@ -116,6 +119,26 @@ export default function LinkageMapViewer({ loci, name, focusGroup, onFocusGroup 
 
   const q = query.trim().toLowerCase()
 
+  // One label per stretch of the group; markers closer together than that share a label.
+  const labels = useMemo(() => {
+    if (!focus) return []
+    const step = focus.loci.length > MAX_LABELS ? (focus.max - focus.min) / MAX_LABELS : 0
+    const out: { cm: number; marker: string; more: number; names: string; hit: boolean }[] = []
+    let from = -Infinity
+    focus.loci.forEach((l) => {
+      const hit = !!q && l.marker.toLowerCase().includes(q)
+      const last = out[out.length - 1]
+      if (last && step > 0 && l.cm - from < step && !(hit && !last.hit)) {
+        last.more += 1
+        if (last.more < 25) last.names += `, ${l.marker}`
+        return
+      }
+      if (out.length < MAX_LABELS * 3) { out.push({ cm: l.cm, marker: l.marker, more: 0, names: l.marker, hit }); from = l.cm }
+    })
+    return out
+  }, [focus, q])
+  const focusH = Math.max(HEIGHT, TOP + 40 + labels.length * LABEL_GAP * 1.15)
+
   return (
     <div className="relative">
       <div className="mb-2 flex flex-wrap items-center gap-2">
@@ -147,7 +170,7 @@ export default function LinkageMapViewer({ loci, name, focusGroup, onFocusGroup 
       </div>
 
       <div className="overflow-x-auto">
-        <svg ref={svgRef} viewBox={`0 0 ${width} ${HEIGHT}`} style={{ minWidth: Math.min(width, 900) }}
+        <svg ref={svgRef} viewBox={`0 0 ${width} ${focus ? focusH : HEIGHT}`} style={focus ? { maxWidth: 640, margin: '0 auto', display: 'block' } : { minWidth: Math.min(width, 900) }}
           className="w-full" role="img" aria-label={`Linkage map ${name}`}>
           {!focus &&
             groups.map((g, i) => {
@@ -181,28 +204,30 @@ export default function LinkageMapViewer({ loci, name, focusGroup, onFocusGroup 
 
           {focus && (() => {
             const x = 150
-            const y0 = scale(focus.min, focus)
-            const y1 = scale(focus.max, focus)
-            const shown = focus.loci.length > MAX_LABELS
-              ? focus.loci.filter((_, i) => i % Math.ceil(focus.loci.length / MAX_LABELS) === 0)
-              : focus.loci
-            const ys = spread(shown.map((l) => scale(l.cm, focus)), LABEL_GAP, TOP, HEIGHT - 20)
+            const bot = focusH - 24
+            const yOf = (cm: number) => TOP + ((cm - focus.min) / Math.max(focus.max - focus.min, 1e-6)) * (bot - TOP)
+            const ys = spread(labels.map((l) => yOf(l.cm)), LABEL_GAP, TOP, bot)
+            const bins = densityBins(focus.cms, focus.min, focus.max, 60)
+            const maxD = Math.max(...bins, 1e-9)
             return (
               <g>
-                <rect x={x} y={y0} width={BAR} height={Math.max(2, y1 - y0)} rx={3}
-                  fill="#eef1ee" stroke="#9aa0a6" strokeWidth={0.8} />
-                {shown.map((l, i) => {
+                {bins.map((d, b) => (
+                  <rect key={b} x={x} y={TOP + (b / bins.length) * (bot - TOP)} width={BAR} height={(bot - TOP) / bins.length + 0.5} fill={ramp(d / maxD)} />
+                ))}
+                <rect x={x} y={TOP} width={BAR} height={bot - TOP} rx={3} fill="none" stroke="#9aa0a6" strokeWidth={0.8} />
+                {labels.map((l, i) => {
                   const ly = ys[i]
-                  const ty = scale(l.cm, focus)
-                  const hit = q && l.marker.toLowerCase().includes(q)
+                  const ty = yOf(l.cm)
                   return (
                     <g key={`${l.marker}-${i}`}>
                       <line x1={x} x2={x + BAR} y1={ty} y2={ty}
-                        stroke={hit ? '#c62828' : '#5fa177'} strokeWidth={hit ? 1.6 : 0.7} />
+                        stroke={l.hit ? '#c62828' : '#5fa177'} strokeWidth={l.hit ? 1.6 : 0.7} />
                       <line x1={x + BAR} x2={x + BAR + 14} y1={ty} y2={ly}
                         stroke="#c9c9cf" strokeWidth={0.5} />
-                      <text x={x + BAR + 17} y={ly + 3} style={{ fontSize: 9, fontWeight: hit ? 700 : 400 }}
-                        className={hit ? 'fill-red-700' : 'fill-wheat-700'}>{l.marker}</text>
+                      <text x={x + BAR + 17} y={ly + 3} style={{ fontSize: 9, fontWeight: l.hit ? 700 : 400 }}
+                        className={l.hit ? 'fill-red-700' : 'fill-wheat-700'}>
+                        {l.marker}{l.more > 0 ? `  +${l.more} more` : ''}<title>{l.names}</title>
+                      </text>
                       <line x1={x - 14} x2={x} y1={ly} y2={ty} stroke="#c9c9cf" strokeWidth={0.5} />
                       <text x={x - 17} y={ly + 3} textAnchor="end" style={{ fontSize: 9 }}
                         className="fill-wheat-500">{l.cm.toFixed(1)}</text>
@@ -211,12 +236,8 @@ export default function LinkageMapViewer({ loci, name, focusGroup, onFocusGroup 
                 })}
                 <text x={x + BAR / 2} y={TOP - 14} textAnchor="middle"
                   style={{ fontSize: 12, fontWeight: 700 }} className="fill-wheat-900">{focus.lg}</text>
-                {focus.loci.length > MAX_LABELS && (
-                  <text x={x + BAR / 2} y={HEIGHT - 4} textAnchor="middle" style={{ fontSize: 9 }}
-                    className="fill-wheat-500">
-                    showing {shown.length} of {focus.loci.length} loci
-                  </text>
-                )}
+                <text x={x + BAR / 2} y={focusH - 6} textAnchor="middle" style={{ fontSize: 9 }}
+                  className="fill-wheat-500">{focus.loci.length.toLocaleString()} loci, {(focus.max - focus.min).toFixed(1)} cM</text>
               </g>
             )
           })()}

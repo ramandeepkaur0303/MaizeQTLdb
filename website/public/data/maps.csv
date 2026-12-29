@@ -1,5 +1,5 @@
-map,n_linkage_groups,n_markers,total_cm,source,url
-BNL 1996,10,1183,1884.8,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
-Cornell Wilson 1999,10,546,2066.7,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
-IBM 2002,10,1352,6246.0,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
-UMC 1998,10,1593,1749.5,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+map_id,name,source,species,population,n_linkage_groups,n_loci,length_cm,marker_types,year,reference,doi,url
+BNL 1996,BNL 1996,"Gramene comparative maps, release 5",Zea mays,BNL,10,1183,1884.8,,1996,,,https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+Cornell Wilson 1999,Cornell Wilson 1999,"Gramene comparative maps, release 5",Zea mays,Cornell Wilson,10,546,2066.7,,1999,,,https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+IBM 2002,IBM 2002,"Gramene comparative maps, release 5",Zea mays,IBM,10,1352,6246.0,,2002,,,https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+UMC 1998,UMC 1998,"Gramene comparative maps, release 5",Zea mays,UMC,10,1593,1749.5,,1998,,,https://ftp.gramene.org/archives/PAST_RELEASES/release5/

@@ -91,6 +91,26 @@
    "bytes": 542
   },
   {
+   "group": "Other",
+   "title": "Maize consensus genetic map",
+   "path": "consensus_map.csv",
+   "file": "consensus_map.csv",
+   "description": "Chromosome and cM of every marker, the number of maps that place it and which ones.",
+   "rows": 2963,
+   "columns": 7,
+   "bytes": 126854
+  },
+  {
+   "group": "Other",
+   "title": "Maps in the consensus",
+   "path": "consensus_map_sources.csv",
+   "file": "consensus_map_sources.csv",
+   "description": "Each published map, how it was used, the markers it shares and its typical error in cM.",
+   "rows": 4,
+   "columns": 9,
+   "bytes": 269
+  },
+  {
    "group": "Records",
    "title": "Metaqtl",
    "path": "metaqtl.csv",

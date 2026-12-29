@@ -4,6 +4,7 @@ import { GitBranch, Info, ExternalLink } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
 import AsyncBoundary from '../components/AsyncBoundary'
+import ConsensusMap from '../components/ConsensusMap'
 import LinkageMapViewer, { MapLocus } from '../components/LinkageMapViewer'
 import { useCSV } from '../lib/useCSV'
 import { doiUrl } from '../lib/externalLinks'
@@ -47,7 +48,7 @@ const columns: ColumnDef<MapRecord, any>[] = [
       if (!u) return <span className="text-wheat-400">—</span>
       return (
         <a className="inline-flex items-center gap-1 underline" href={u} target="_blank" rel="noreferrer">
-          {r.doi ? 'paper' : 'LIS datastore'} <ExternalLink className="h-3 w-3" />
+          {r.doi ? 'paper' : 'source'} <ExternalLink className="h-3 w-3" />
         </a>
       )
     },
@@ -87,9 +88,11 @@ export default function LinkageMapsPage() {
       <PageHero
         eyebrow="Data"
         title="Genetic & linkage maps"
-        subtitle="The genetic maps behind the mapped QTL, with every marker position: the consensus maps (GmComposite1999, GmComposite2003) and the population maps of individual studies. QTL given only in cM were placed on B73 RefGen_v5 through these maps."
+        subtitle="Published maize genetic maps with every marker position, and one consensus map that joins them."
         variant="side"
       />
+
+      <ConsensusMap species="Maize" />
 
       <AsyncBoundary loading={maps.loading || loci.loading} error={maps.error ?? loci.error}>
         {maps.data.length === 0 ? (
