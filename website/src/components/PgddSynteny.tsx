@@ -82,7 +82,7 @@ export default function PgddSynteny({ gene }: { gene: string }) {
             <table className="text-[11px]">
               <tbody>
                 <tr>
-                  <td className="pr-2 text-wheat-600"><i>T. aestivum</i></td>
+                  <td className="pr-2 text-wheat-600"><i>Z. mays</i></td>
                   {m.window.map((w, i) => (
                     <td key={w.gene} className="px-px" title={`${shortId(w.gene)}: kept in ${Math.round((m.retention[i] ?? 0) * 100)}% of genomes`}>
                       <span className={`block h-3 w-5 rounded-sm ${i === m.centre ? 'ring-2 ring-red-600' : ''}`} style={{ background: '#a16207', opacity: 0.25 + 0.75 * (m.retention[i] ?? 0) }} />

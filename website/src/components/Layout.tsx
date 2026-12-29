@@ -12,7 +12,7 @@ const BASE = import.meta.env.BASE_URL
 const NAV: { title: string; items: [string, string][] }[] = [
   { title: "Genome", items: [["/map", "Genome map"], ["/hotspots", "QTL hotspots"], ["/manhattan", "Manhattan plot"], ["/expression", "Genes & expression"], ["/pangenome", "Pangenome"], ["/synteny", "Synteny search"]] },
   { title: "Loci", items: [["/search", "Search all"], ["/data/qtl", "QTL & GWAS"], ["/data/metaqtl", "Meta-QTL"], ["/data/multi-trait", "Multi-trait loci"], ["/data/cloned-genes", "Cloned genes"], ["/data/candidate-genes", "Candidate genes"], ["/data/eqtl", "Expression QTL"]] },
-  { title: "Breeding", items: [["/pedigree", "Pedigree"], ["/data/linkage-maps", "Genetic maps"], ["/publications", "Publications"]] },
+  { title: "Breeding", items: [["/pedigree", "Pedigree"], ["/data/linkage-maps", "Genetic maps"], ["/data/markers", "PCR markers"], ["/publications", "Publications"]] },
   { title: "Tools", items: [["/convert", "Assembly conversion"], ["/downloads", "Downloads"], ["/statistics", "Statistics"]] },
   { title: "Help", items: [["/tutorial", "Tutorial"], ["/faq", "Methods"], ["/about", "About"], ["/team", "Team"], ["/news", "News"], ["/links", "Related resources"], ["/credits", "How to cite"], ["/contact", "Contact"]] },
 ]

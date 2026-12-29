@@ -28,6 +28,7 @@ import ManhattanPage from './pages/ManhattanPage'
 import Credits from './pages/Credits'
 import PublicationsPage from './pages/PublicationsPage'
 import LinkageMapsPage from './pages/LinkageMapsPage'
+import MarkersPage from './pages/MarkersPage'
 import ConvertPage from './pages/ConvertPage'
 import NewsPage from './pages/NewsPage'
 import NotFound from './pages/NotFound'
@@ -55,6 +56,7 @@ export default function App() {
         <Route path="/convert" element={<ConvertPage />} />
         <Route path="/map" element={<Map />} />
         <Route path="/data/linkage-maps" element={<LinkageMapsPage />} />
+        <Route path="/data/markers" element={<MarkersPage />} />
         <Route path="/data/epistatic" element={<EpistaticPage />} />
         <Route path="/data/candidate-genes" element={<CandidateGenesPage />} />
         <Route path="/data/eqtl" element={<EqtlPage />} />
