@@ -524,8 +524,7 @@ function Macro({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
           ['Lines', fmt(s.n_lines), `${fmt(s.n_edges)} parent links`],
           ['Founders', fmt(s.n_founders_labelled), `${fmt(s.n_unresolved)} lines have no ancestry on record`],
           ['Deepest pedigree', String(s.max_generations), `${s.mean_generations} generations on average`],
-          ['Checked', `${Math.round(s.check_terminal_nodes.recall * 100)}%`,
-            `of the ancestors the source lists for ${s.check_terminal_nodes.n_lines} lines are recovered here`],
+          ['Parents known', fmt(s.n_lines - s.n_unresolved), 'lines with at least one recorded parent'],
         ].map(([k, v, sub]) => (
           <div key={k} className="card">
             <div className="text-xs uppercase tracking-wide text-wheat-500">{k}</div>
