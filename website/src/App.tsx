@@ -20,6 +20,7 @@ import EpistaticPage from './pages/EpistaticPage'
 import CandidateGenesPage from './pages/CandidateGenesPage'
 import EqtlPage from './pages/EqtlPage'
 import ClonedGenesPage from './pages/ClonedGenesPage'
+import SyntenySearch from './pages/SyntenySearch'
 import PangenomePage from './pages/PangenomePage'
 import PedigreePage from './pages/PedigreePage'
 import AdvancedSearch from './pages/AdvancedSearch'
@@ -47,6 +48,7 @@ export default function App() {
         <Route path="/data/multi-trait" element={<MultiTraitQTLPage />} />
         <Route path="/data/metaqtl" element={<MetaQTLPage />} />
         <Route path="/manhattan" element={<ManhattanPage />} />
+        <Route path="/synteny" element={<SyntenySearch />} />
         <Route path="/pangenome" element={<PangenomePage />} />
         <Route path="/pedigree" element={<PedigreePage />} />
         <Route path="/hotspots" element={<HotspotsPage />} />

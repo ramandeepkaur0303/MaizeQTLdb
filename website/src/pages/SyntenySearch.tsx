@@ -6,11 +6,12 @@ import PageHero from '../components/PageHero'
 import { useCSV } from '../lib/useCSV'
 import { QTLRecord } from '../lib/types'
 import { findGenes, recordRegion, GeneExpr } from '../lib/expression'
-import { PGDD, pgddBlocks, PgddBlock } from '../lib/externalLinks'
+import { PGDD, PgddBlock, fromPgdd, loadPgdd, pgddBlocks } from '../lib/externalLinks'
+import { pairBlocks } from '../lib/syntenyPairs'
 
 // Genomes in PGDD 2.0 with collinearity to this one; the code is PGDD's genome prefix.
-const EXAMPLE: Record<string, string> = { Osat: 'Os01g0883800', Sbic: 'Sobic.001G268700' }
-const GENOMES: [string, string, string][] = SPECIES.pgdd.partners.map(([c, n]) => [c, n.charAt(0).toUpperCase() + n.slice(1), EXAMPLE[c] ?? ''])
+const EXAMPLE: Record<string, string> = Object.fromEntries(SPECIES.pgdd.syntenyGenomes.map(([c, , g]) => [c, g]))
+const GENOMES: [string, string, string][] = SPECIES.pgdd.syntenyGenomes.map(([c, n]) => [c, n.charAt(0).toUpperCase() + n.slice(1), EXAMPLE[c] ?? ''])
 const FLANKS = [[250_000, '± 250 kb'], [500_000, '± 500 kb'], [1_000_000, '± 1 Mb'], [2_000_000, '± 2 Mb']] as const
 
 type Hit = { gene: GeneExpr | null; partner: string; block: PgddBlock; nQtl: number; traits: [string, number][]; region: string }
@@ -35,14 +36,20 @@ export default function SyntenySearch() {
     setBusy(true); setErr(''); setHits(null); setAsked(`${c}_${g}`)
     try {
       let res: { blocks: PgddBlock[] } | null = null
-      for (const id of [`${c}_${g}`, `${c}_${g}.1`, g]) {
-        try { const r = await pgddBlocks(id); if (r.blocks?.length) { res = r; break } } catch { /* try next form */ }
+      if (SPECIES.pgdd.pairTables) {
+        const blocks = await pairBlocks(c, g)
+        if (blocks.length) res = { blocks }
+      } else for (const id of [`${c}_${g}`, `${c}_${g}.1`, `${c}_${g}.2`, `${c}_${g}.1.v3.1`, `${c}_${g}.1.v1.2`, g]) {
+        try { const r = await pgddBlocks(id); if (r.blocks?.some((b) => b.partner_species_code === SPECIES.pgdd.code)) { res = r; break } if (r.blocks?.length) res = r } catch { /* try next form */ }
       }
       if (!res) { setErr(`PGDD 2.0 has no collinear blocks for ${c}_${g}. Check the gene id (as PGDD writes it) or try another genome.`); return }
-      const soy = res.blocks.filter((b) => b.partner_species_code === SPECIES.pgdd.code && b.partner_gene)
-      if (!soy.length) { setErr('The gene is in PGDD 2.0, but no collinear maize block contains it.'); return }
-      const genes = await findGenes(soy.map((b) => b.partner_gene!.replace(`${SPECIES.pgdd.code}_`, '')))
-      setHits(soy.map((b, i) => {
+      await loadPgdd()
+      const codes: string[] = [SPECIES.pgdd.code]
+      const seen = new Set<string>()
+      const here = res.blocks.filter((b) => codes.includes(b.partner_species_code) && b.partner_gene && !seen.has(fromPgdd(b.partner_gene)) && seen.add(fromPgdd(b.partner_gene)))
+      if (!here.length) { setErr('The gene is in PGDD 2.0, but no collinear maize block contains it.'); return }
+      const genes = await findGenes(here.map((b) => fromPgdd(b.partner_gene!)))
+      setHits(here.map((b, i) => {
         const gx = genes[i].gene
         let nQtl = 0
         const t = new Map<string, number>()
@@ -54,7 +61,7 @@ export default function SyntenySearch() {
             if (reg!.chr === gx.chr && reg!.start < z && reg!.end > a) { nQtl++; t.set(r.trait, (t.get(r.trait) ?? 0) + 1) }
           }
         }
-        return { gene: gx, partner: b.partner_gene!.replace(`${SPECIES.pgdd.code}_`, '').replace(/\.\d+$/, ''), block: b, nQtl, region,
+        return { gene: gx, partner: fromPgdd(b.partner_gene!), block: b, nQtl, region,
                  traits: [...t.entries()].sort((x, y) => y[1] - x[1]).slice(0, 6) }
       }))
     } catch {

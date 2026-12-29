@@ -10,7 +10,7 @@ const BASE = import.meta.env.BASE_URL
 
 // Sections as tabs; every page of the open section stands in the row under them.
 const NAV: { title: string; items: [string, string][] }[] = [
-  { title: "Genome", items: [["/map", "Genome map"], ["/hotspots", "QTL hotspots"], ["/manhattan", "Manhattan plot"], ["/expression", "Genes & expression"], ["/pangenome", "Pangenome"]] },
+  { title: "Genome", items: [["/map", "Genome map"], ["/hotspots", "QTL hotspots"], ["/manhattan", "Manhattan plot"], ["/expression", "Genes & expression"], ["/pangenome", "Pangenome"], ["/synteny", "Synteny search"]] },
   { title: "Loci", items: [["/search", "Search all"], ["/data/qtl", "QTL & GWAS"], ["/data/metaqtl", "Meta-QTL"], ["/data/multi-trait", "Multi-trait loci"], ["/data/cloned-genes", "Cloned genes"], ["/data/candidate-genes", "Candidate genes"], ["/data/eqtl", "Expression QTL"]] },
   { title: "Breeding", items: [["/pedigree", "Pedigree"], ["/data/linkage-maps", "Genetic maps"], ["/publications", "Publications"]] },
   { title: "Tools", items: [["/convert", "Assembly conversion"], ["/downloads", "Downloads"], ["/statistics", "Statistics"]] },

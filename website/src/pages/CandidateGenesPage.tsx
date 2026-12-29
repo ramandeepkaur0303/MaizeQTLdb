@@ -46,7 +46,7 @@ export const columns: ColumnDef<CandidateGeneRecord, any>[] = [
               <ExternalLink className="h-3 w-3" />
             </a>
           )}
-          {MODEL.has(kind) && <PgddGeneBadge id={g} />}
+          {!SYMBOLIC.has(kind) && <PgddGeneBadge id={g} />}
         </span>
       )
     },

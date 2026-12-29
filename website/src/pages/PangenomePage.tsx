@@ -346,7 +346,7 @@ export default function PangenomePage() {
                   allele may be absent, not merely non-significant.
                 </li>
                 <li>
-                  <strong className="font-semibold text-wheat-900">Carry a locus to another legume.</strong> Presence
+                  <strong className="font-semibold text-wheat-900">Carry a locus to another crop.</strong> Presence
                   across maize genomes is one question; the same block in common bean, cowpea or peanut is another.{' '}
                   <Link className="underline" to="/synteny">Synteny search</Link>
                 </li>

@@ -38,7 +38,7 @@ export default function CandidateGeneCell({ value }: { value?: string | null }) 
                 <BarChart3 className="h-3 w-3" />
               </button>
             )}
-            {kind === 'model' && <PgddGeneBadge id={bare} />}
+            {(kind === 'model' || hasGeneCard(bare)) && <PgddGeneBadge id={bare} />}
           </span>
         )
       })}

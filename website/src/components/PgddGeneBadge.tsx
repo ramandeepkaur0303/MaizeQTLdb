@@ -1,3 +1,5 @@
+import { useEffect, useState } from 'react'
+import { currentId, hasGeneCard } from '../lib/expression'
 import { pgddGeneUrl } from '../lib/externalLinks'
 import { SPECIES } from '../lib/species'
 
@@ -5,7 +7,16 @@ const ID = new RegExp(SPECIES.geneId.source.replace(/^\^|\$$/g, ''), 'i')
 
 /** Links beside a gene id: its locus page in PGDD 2.0 and its page in the partner databases. */
 export default function PgddGeneBadge({ id, geneId }: { id?: string; geneId?: string }) {
-  const gene = ((id ?? geneId ?? '').trim().match(ID) ?? [''])[0]
+  const raw = (id ?? geneId ?? '').trim()
+  const own = (raw.match(ID) ?? [''])[0]
+  const [now, setNow] = useState('')
+  useEffect(() => {
+    let live = true
+    setNow('')
+    if (!own && hasGeneCard(raw)) currentId(raw).then((g) => { if (live && g) setNow(g) })
+    return () => { live = false }
+  }, [raw, own])
+  const gene = own || now
   if (!gene) return null
   const pgdd = pgddGeneUrl(gene)
   const cls = 'ml-1 inline-flex items-center rounded border px-1 font-sans text-[10px] font-semibold leading-4'

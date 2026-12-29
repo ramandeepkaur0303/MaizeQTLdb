@@ -114,6 +114,10 @@ export const SPECIES = {
   /** Gene models of the reference annotation. */
   geneId: /^Zm00001eb\d{6}$/,
   pgdd: {
+    /** Genomes offered in synteny search, each with an example gene that has a match. */
+    syntenyGenomes: [["Sbic", "Sorghum", "Sbi_BTx623_03G000660"], ["Osat", "Rice", "Os03g0215200"], ["Sita", "Foxtail millet", "Seita.3G221100"], ["Bdis", "Brachypodium distachyon", "Bradi2g02730"], ["Triae", "Wheat", "TraesCS3A02G328200"]] as [string, string, string][],
+    /** True when the gene pairs are tables on this site (public/data/synteny) instead of live PGDD queries. */
+    pairTables: true,
     url: 'https://chibba.agtec.uga.edu',
     code: "ZmayB735",
     /** PGDD 2.0 locus id of a gene of the reference annotation. */
@@ -121,7 +125,7 @@ export const SPECIES = {
     partners: [
       ["Sbic", "sorghum"],
       ["Osat", "rice"],
-      ["Hvul", "barley"],
+      ["Horvu", "barley"],
       ["Bdis", "Brachypodium distachyon"],
       ["Sita", "foxtail millet"],
     ] as [string, string][],

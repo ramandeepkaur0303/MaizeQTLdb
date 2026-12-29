@@ -271,9 +271,14 @@ function pgddJson<T>(path: string): Promise<T> {
   return pgddCache.get(path) as Promise<T>
 }
 export const pgddBlocks = (pgddId: string) =>
-  pgddJson<{ blocks: PgddBlock[]; n_genomes: number }>(`/api/locus/blocks?gene=${encodeURIComponent(pgddId)}&per_page=200`)
+  pgddJson<{ blocks: PgddBlock[]; n_genomes: number }>(`/api/locus/blocks?gene=${encodeURIComponent(pgddId)}&all=1`)
 export const pgddMicrosynteny = (pgddId: string, flank = 5) =>
   pgddJson<PgddMicro>(`/api/locus/microsynteny?gene=${encodeURIComponent(pgddId)}&flank=${flank}&max=20`)
 
 export const pgddDotplotUrl = (partner: string) => `${PGDD}/dotplot-app/?sp1=${PGDD_CODE}&sp2=${partner}`
 export const pgddRiparianUrl = (partner: string) => `${PGDD}/riparian-app/?sp1=${PGDD_CODE}&sp2=${partner}`
+
+/** This site's gene id for a PGDD gene id of the same genome. */
+export function fromPgdd(id: string): string {
+  return id.replace(new RegExp(`^${PGDD_CODE}_`), '').replace(/^arahy\.Tifrunner\.gnm2\.ann2\./, '').replace(/\.\d+$/, '')
+}

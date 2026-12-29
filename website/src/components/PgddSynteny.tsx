@@ -10,7 +10,7 @@ const mb = (bp: number) => (bp / 1e6).toFixed(2)
 type Row = { code: string; species: string; relation: string; copies: number; best: PgddBlock }
 
 /**
- * Synteny of one maize gene in other legume genomes, read live from PGDD 2.0 (Plant Genome Duplication
+ * Synteny of one maize gene in other plant genomes, read live from PGDD 2.0 (Plant Genome Duplication
  * Database): the collinear blocks that contain it, one row per genome, and the microsynteny of its
  * neighbourhood. PGDD's API allows cross-origin reads, so nothing is copied into this site.
  */
@@ -41,7 +41,7 @@ export default function PgddSynteny({ gene }: { gene: string }) {
   if (!state.id) return null
   const head = (
     <div className="mb-1 flex flex-wrap items-baseline justify-between gap-2">
-      <h4 className="text-sm font-semibold text-wheat-900">Synteny in other legume genomes <span className="font-normal text-wheat-600">· from PGDD 2.0</span></h4>
+      <h4 className="text-sm font-semibold text-wheat-900">Synteny in other plant genomes <span className="font-normal text-wheat-600">· from PGDD 2.0</span></h4>
       <a className="text-xs underline" href={pgddLocusUrl(state.id)} target="_blank" rel="noreferrer">Full locus page in PGDD 2.0 <ExternalLink className="inline h-3 w-3" /></a>
     </div>
   )
