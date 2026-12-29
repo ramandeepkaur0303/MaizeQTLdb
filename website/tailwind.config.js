@@ -41,7 +41,7 @@ export default {
       },
       fontFamily: {
         sans: ['"Outfit"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        serif: ['"Outfit"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        serif: ['"Archivo"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
       borderRadius: { card: '0.5rem' },

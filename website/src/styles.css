@@ -67,3 +67,13 @@ h1, h2, h3 { letter-spacing: -0.015em; }
 .hero-drift { animation: hero-drift 9s cubic-bezier(.2, .7, .3, 1) both; }
 .hero-rise { animation: hero-rise .7s cubic-bezier(.2, .8, .3, 1) both; }
 @media (prefers-reduced-motion: reduce) { .hero-drift, .hero-rise { animation: none; } }
+
+/* Home: the crop's own scene. */
+@media (min-width: 1024px) { .crop-hero { background: linear-gradient(#ffd34d 0 670px, #8a5a1c 670px 674px, #2b1c08 674px); } h1, h2 { font-stretch: 85%; } }
+@keyframes sway { from { transform: rotate(-.7deg); } to { transform: rotate(.7deg); } }
+.plant-sway { transform-origin: 390px 500px; animation: sway 5s ease-in-out infinite alternate; }
+.rice-sway { animation: sway 4s ease-in-out infinite alternate; }
+@keyframes ripple { from { transform: translateX(-14px); } to { transform: translateX(14px); } }
+.ripple { animation: ripple 4s ease-in-out infinite alternate; }
+.fibre { animation: ripple 6s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .plant-sway, .rice-sway, .ripple, .fibre { animation: none; } }
