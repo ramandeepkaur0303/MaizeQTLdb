@@ -243,11 +243,19 @@ function fields(record: { trait?: string; parameter?: string }): [string, string
 
 const CATEGORY_SET = new Set<string>(TRAIT_CATEGORIES)
 
+// each distinct wording is classified once
+const categoryOf = new Map<string, TraitCategory>()
+
 export function normalizeTrait(record: { trait?: string; parameter?: string }): TraitCategory {
   if (record.trait && CATEGORY_SET.has(record.trait)) return record.trait as TraitCategory
+  const key = `${record.trait ?? ''}|${record.parameter ?? ''}`
+  const known = categoryOf.get(key)
+  if (known) return known
   const [c, t, p] = fields(record)
-  for (const [category, matches] of TRAIT_RULES) if (matches(c, t, p)) return category
-  return 'Other'
+  let found: TraitCategory = 'Other'
+  for (const [category, matches] of TRAIT_RULES) if (matches(c, t, p)) { found = category; break }
+  categoryOf.set(key, found)
+  return found
 }
 
 /**

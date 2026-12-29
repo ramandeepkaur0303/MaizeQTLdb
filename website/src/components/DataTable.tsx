@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import {
   ColumnDef,
@@ -61,15 +61,19 @@ export default function DataTable<T extends object>({
   }, [colMenu])
 
   // Every word must appear somewhere in the row ("drought 2B" = drought records on 2B), in any field.
+  const find = useDeferredValue(globalFilter)
+  const texts = useMemo(() => new WeakMap<T, string>(), [searchableKeys])
   const filtered = useMemo(() => {
-    const words = globalFilter.toLowerCase().split(/\s+/).filter(Boolean)
+    const words = find.toLowerCase().split(/\s+/).filter(Boolean)
     if (!words.length) return data
     const keys = searchableKeys ?? (Object.keys(data[0] ?? {}) as (keyof T)[])
     return data.filter((row) => {
-      const blob = keys.map((k) => String((row as any)[k] ?? '')).join(' ').toLowerCase()
-      return words.every((w) => blob.includes(w))
+      let blob = texts.get(row)
+      if (blob === undefined) { blob = keys.map((k) => String((row as any)[k] ?? '')).join(' ').toLowerCase(); texts.set(row, blob) }
+      const t = blob
+      return words.every((w) => t.includes(w))
     })
-  }, [data, globalFilter, searchableKeys])
+  }, [data, find, searchableKeys, texts])
 
   const table = useReactTable({
     data: filtered,

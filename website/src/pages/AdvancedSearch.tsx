@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useDeferredValue, useMemo, useState } from 'react'
 import PutativeCell from '../components/PutativeCell'
 import { useSearchParams } from 'react-router-dom'
 import { ColumnDef } from '@tanstack/react-table'
@@ -154,6 +154,13 @@ function parseQuery(raw: string): Intent {
   return { text: pair ? '' : q, epistatic, gene, pair }
 }
 
+// the searchable text of a record is built once, so later keystrokes only compare strings
+const textOf = new WeakMap<object, string>()
+function searchText(r: Row): string {
+  let t = textOf.get(r)
+  if (t === undefined) { t = blobOf(r.qtl_name, r.category, r.trait, r.parameter, r.associated_markers, r.candidate_gene, r.reference, r.cross, r.population); textOf.set(r, t) }
+  return t
+}
 const blobOf = (...xs: unknown[]) => xs.map((x) => String(x ?? '').toLowerCase()).join(' ')
 
 type Tab = 'qtl' | 'epistatic' | 'metaqtl' | 'genes'
@@ -260,10 +267,12 @@ export default function AdvancedSearch() {
     if (Object.keys(stale).length) setF((prev) => ({ ...prev, ...stale }))
   }, [data.length, f, majorOpts, traitOpts, subTraitOpts, speciesOpts, chrOpts])
 
-  const intent = useMemo(() => parseQuery(f.q), [f.q])
+  const typed = f.q
+  const q0 = useDeferredValue(typed)
+  const intent = useMemo(() => parseQuery(q0), [q0])
   // Region / gene queries: resolve the gene's position, and load the table of usable intervals (records
   // whose numbers are marker IDs for their study are absent from it).
-  const locus0 = useMemo(() => parseLocus(f.q), [f.q])
+  const locus0 = useMemo(() => parseLocus(q0), [q0])
   const [locus, setLocus] = useState<{ region: Region; gene?: string; found?: boolean } | null>(null)
   const [valid, setValid] = useState<Record<string, unknown> | null>(null)
   const { assembly } = useAssemblyView()
@@ -296,12 +305,14 @@ export default function AdvancedSearch() {
   const inLocus = (id: string, chr?: string, ...fields: (string | undefined)[]) =>
     !!locus && !!valid && id in valid && overlaps(recordRegion(chr, ...fields), locus.region)
 
+  // every filter except the text, so a keystroke alone does not refilter the table
+  const picks = JSON.stringify({ ...f, q: '' })
   const filtered = useMemo(() => {
     // An interaction query ("epistasis", "QTL x QTL") has no single-locus answer.
     // "A x B" may also be a cross ("Zinc-Shakti x Kachu"), so it is still looked
     // up literally among QTL records.
     if (intent.epistatic && !intent.pair) return [] as Row[]
-    const q = intent.pair ? f.q.trim().toLowerCase() : intent.text
+    const q = intent.pair ? q0.trim().toLowerCase() : intent.text
     const pveActive = f.pveMin !== '' || f.pveMax !== ''
     const pMin = f.pveMin !== '' ? Number(f.pveMin) : -Infinity
     const pMax = f.pveMax !== '' ? Number(f.pveMax) : Infinity
@@ -330,14 +341,12 @@ export default function AdvancedSearch() {
         const named = locus0.gene && String(r.candidate_gene ?? '').toLowerCase().includes(locus0.gene.toLowerCase())
         if (!named && !inLocus(r.id, r.chromosome, r.position_interval, r.associated_markers)) return false
       } else if (q) {
-        const blob = [r.qtl_name, r.category, r.trait, r.parameter, r.associated_markers, r.candidate_gene, r.reference, r.cross, r.population]
-          .map((x) => String(x ?? '').toLowerCase()).join(' ')
-        if (!blob.includes(q)) return false
+        if (!searchText(r).includes(q)) return false
       }
       return true
     })
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, f, intent, locus, valid])
+  }, [data, picks, intent, locus, valid])
 
   // The same free text and chromosome, applied to the other datasets.
   const chrOk = (c?: string) =>
@@ -367,7 +376,7 @@ export default function AdvancedSearch() {
       return !intent.text || blobOf(r.qtl1, r.qtl2, r.markers1, r.markers2, r.trait, r.parameter, r.reference, r.cross, r.population).includes(intent.text)
     })
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [epi.data, f, intent])
+  }, [epi.data, picks, intent])
 
   const metaRows = useMemo(() => {
     if (intent.epistatic || intent.gene) return [] as MetaQTLRecord[]
@@ -376,14 +385,14 @@ export default function AdvancedSearch() {
         || (!!locus0.gene && String(r.candidate_gene ?? '').toLowerCase().includes(locus0.gene.toLowerCase()))
         : !intent.text || blobOf(r.mqtl_name, r.trait, r.parameter, r.associated_markers, r.candidate_gene, r.reference).includes(intent.text)))
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [meta.data, f, intent, locus, valid])
+  }, [meta.data, picks, intent, locus, valid])
 
   const geneRows = useMemo(() => {
     if (intent.epistatic) return [] as CandidateGeneRecord[]
     return genes.data.filter((r) => chrOk(r.chromosome) && traitOk(r) &&
       (!intent.text || blobOf(r.gene, r.trait, r.qtl_name, r.reference).includes(intent.text)))
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [genes.data, f, intent])
+  }, [genes.data, picks, intent])
 
   // Open the tab the query is about: an interaction query lands on the epistatic
   // pairs, "QTL x gene" on candidate genes, anything else on QTL/MTA.
