@@ -27,7 +27,7 @@ export default function Credits() {
         <h2 className="text-xl font-semibold">How to cite</h2>
         <p className="text-sm text-wheat-700">
           A paper describing MaizeQTLdb is in preparation. Until it appears, please cite the original publication of
-          each record you use, and refer to the site as: MaizeQTLdb v1.0, part of PlantQTLome on PGDD 2.0
+          each record you use, and refer to the site as: MaizeQTLdb v1.0, part of the PlantQTLdb consortium
           (https://chibba.agtec.uga.edu/).
         </p>
       </section>

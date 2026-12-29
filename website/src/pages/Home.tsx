@@ -1,11 +1,11 @@
-import { FormEvent, useEffect, useMemo, useState } from 'react'
+import { FormEvent, useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { ArrowRight, BarChart3, Check, Copy, Dna, Flame, GitBranch, Map as MapIcon, Search, Sprout } from 'lucide-react'
-import { useCSV } from '../lib/useCSV'
-import { QTLRecord, MetaQTLRecord } from '../lib/types'
+import { dataUrl } from '../lib/dataUrl'
+import CountUp from '../components/CountUp'
 import NewsList from '../components/NewsList'
 import { useNews } from '../lib/news'
-import { normalizeTrait, TRAIT_COLORS } from '../lib/map'
+import { TRAIT_COLORS } from '../lib/map'
 
 const BASE = import.meta.env.BASE_URL
 
@@ -21,37 +21,24 @@ const TASKS = [
 
 const EXAMPLES = ["Plant height", "Days to silk", "Tassel length", "Zm00001eb000010", "1:34.6-40.2 Mb"]
 
-const CITATION = 'MaizeQTLdb v1.0: a curated database of maize QTL, GWAS associations and meta-QTL on the B73 RefGen_v5 genome, part of PlantQTLome on PGDD 2.0. https://chibba.agtec.uga.edu/ (manuscript in preparation; until it appears, please cite the original studies and MaizeGDB).'
+const CITATION = 'MaizeQTLdb v1.0: a curated database of maize QTL, GWAS associations and meta-QTL on the B73 RefGen_v5 genome, part of the PlantQTLdb consortium. https://chibba.agtec.uga.edu/PlantQTLdb (manuscript in preparation; until it appears, please cite the original studies and MaizeGDB).'
+
+type Stats = { qtl: number; gwas: number; mqtl: number; placed: number; studies: number; traits: [string, number][]; cloned: number; pubs: number }
+const EMPTY: Stats = { qtl: 0, gwas: 0, mqtl: 0, placed: 0, studies: 0, traits: [], cloned: 0, pubs: 0 }
 
 export default function Home() {
   const news = useNews()
-  const qtl = useCSV<QTLRecord>('qtl.csv')
-  const mqtl = useCSV<MetaQTLRecord>('metaqtl.csv')
+  const [loaded, setStats] = useState<Stats | null>(null)
+  const stats = loaded ?? EMPTY
   const navigate = useNavigate()
   const [q, setQ] = useState('')
   const [copied, setCopied] = useState(false)
   const [hs, setHs] = useState<{ n_hotspots: number; by_chromosome: Record<string, number> } | null>(null)
   const [ped, setPed] = useState<{ n_lines: number; n_edges: number; n_founders_labelled: number;
     max_generations: number; top_founders: { founder: string; lines: number }[] } | null>(null)
-  const cloned = useCSV<{ id: string }>('cloned_genes.csv')
-  const pubs = useCSV<{ id: string; records: string }>('publications.csv')
+  useEffect(() => { fetch(dataUrl('home_stats.json')).then((r) => r.json()).then(setStats).catch(() => {}) }, [])
   useEffect(() => { fetch(`${BASE}data/hotspots_summary.json`).then((r) => r.json()).then(setHs).catch(() => {}) }, [])
   useEffect(() => { fetch(`${BASE}data/pedigree_summary.json`).then((r) => r.json()).then(setPed).catch(() => {}) }, [])
-
-  const stats = useMemo(() => {
-    const traits = new Map<string, number>()
-    let gwas = 0, placed = 0
-    qtl.data.forEach((r) => {
-      const t = normalizeTrait(r); traits.set(t, (traits.get(t) ?? 0) + 1)
-      if ((r as QTLRecord & { record_type?: string }).record_type === 'GWAS') gwas++
-      if (r.chromosome && r.position_interval) placed++
-    })
-    return {
-      qtl: qtl.data.length - gwas, gwas, mqtl: mqtl.data.length, placed,
-      studies: new Set([...qtl.data, ...mqtl.data].map((r) => (r.doi || r.reference || '').toLowerCase()).filter(Boolean)).size,
-      traits: [...traits.entries()].filter(([t]) => t !== 'Other').sort((a, b) => b[1] - a[1]),
-    }
-  }, [qtl.data, mqtl.data])
 
   const onSearch = (e: FormEvent) => {
     e.preventDefault()
@@ -60,18 +47,18 @@ export default function Home() {
   const copyCitation = async () => {
     try { await navigator.clipboard.writeText(CITATION); setCopied(true); setTimeout(() => setCopied(false), 1800) } catch {}
   }
-  const n = (v: number) => (qtl.loading ? '…' : v.toLocaleString())
+  const n = (v: number) => (!loaded ? '…' : v.toLocaleString())
 
   return (
     <div className="space-y-14">
       {/* SEARCH FIRST */}
       <section className="relative overflow-hidden rounded-2xl px-4 shadow-sm sm:px-6">
-        <img src={`${BASE}images/maize-hero.jpg`} alt="A maize field in Bavaria" className="absolute inset-0 h-full w-full object-cover object-bottom" />
+        <img src={`${BASE}images/maize-hero.jpg`} alt="A maize field in Bavaria" className="hero-drift absolute inset-0 h-full w-full object-cover object-bottom" />
         <div className="absolute inset-0 bg-gradient-to-b from-wheat-900/75 via-wheat-800/60 to-wheat-900/80" />
         <a href="https://commons.wikimedia.org/wiki/File:Maize_field_in_Bavaria_in_Summer_2013.JPG" target="_blank" rel="noreferrer"
           className="absolute bottom-2 right-3 z-10 text-[11px] text-white/70 hover:text-white">Photo: High Contrast, Wikimedia Commons (CC BY 3.0 de)</a>
         <div className="relative mx-auto max-w-4xl py-14 text-center sm:py-20 2xl:py-24">
-          <h1 className="text-4xl font-extrabold tracking-tight text-white drop-shadow sm:text-5xl xl:text-6xl">
+          <h1 className="hero-rise text-4xl font-extrabold tracking-tight text-white drop-shadow sm:text-5xl xl:text-6xl">
             Ear, tassel and flowering: <span className="text-green-300">the maize loci on B73</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-white/90">
@@ -101,12 +88,12 @@ export default function Home() {
           ['GWAS associations', stats.gwas, '/search?type=GWAS'],
           ['Meta-QTL', stats.mqtl, '/data/metaqtl'],
           ['QTL hotspots', hs?.n_hotspots ?? 0, '/hotspots'],
-          ['Cloned genes', cloned.data.length, '/data/cloned-genes'],
-          ['Publications with records', pubs.data.filter((r) => +r.records > 0).length, '/publications'],
+          ['Cloned genes', stats.cloned, '/data/cloned-genes'],
+          ['Publications with records', stats.pubs, '/publications'],
           ['Pedigree lines', ped?.n_lines ?? 0, '/pedigree'],
-        ] as [string, number, string][]).filter(([, v]) => qtl.loading || v > 0).map(([label, v, to]) => (
+        ] as [string, number, string][]).filter(([, v]) => !loaded || v > 0).map(([label, v, to]) => (
           <Link key={label} to={to} className="card card-hover p-4 text-center">
-            <div className="text-3xl font-extrabold tabular-nums text-wheat-900">{n(v)}</div>
+            <div className="text-3xl font-extrabold tabular-nums text-wheat-900">{!loaded ? '…' : <CountUp value={v} />}</div>
             <div className="mt-0.5 text-sm text-wheat-500">{label}</div>
           </Link>
         ))}
@@ -155,7 +142,7 @@ export default function Home() {
         </div>
         <div className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {([
-            ['Mapped loci', `${n(stats.qtl + stats.gwas)} QTL and GWAS associations from ${n(pubs.data.filter((r) => +r.records > 0).length)} publications, each with its trait as published, population, method, and interval on B73 RefGen_v5`, '/data/qtl'],
+            ['Mapped loci', `${n(stats.qtl + stats.gwas)} QTL and GWAS associations from ${n(stats.pubs)} publications, each with its trait as published, population, method, and interval on B73 RefGen_v5`, '/data/qtl'],
             ['Meta-QTL', `${n(stats.mqtl)} loci agreed on by several independent studies, fitted from the records themselves, with the genes inside each one`, '/data/metaqtl'],
             ['Hotspots', `${hs ? n(hs.n_hotspots) : '—'} regions carrying more independent studies than chance allows, tested by permutation`, '/hotspots'],
             ['Pedigree', ped && ped.n_lines > 0

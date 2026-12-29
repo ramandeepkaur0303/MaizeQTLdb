@@ -60,7 +60,7 @@ export default function About() {
             <p className="mt-2 text-sm leading-relaxed">
               Every table is plain CSV on the <Link className="underline" to="/downloads">Downloads</Link> page, and
               every record names its source, so it can be checked against the original study and reused without
-              this site. MaizeQTLdb is part of PlantQTLome on PGDD 2.0, alongside WheatQTLdb and the databases
+              this site. MaizeQTLdb is part of the PlantQTLdb consortium, alongside WheatQTLdb and the databases
               for other crops.
             </p>
           </section>

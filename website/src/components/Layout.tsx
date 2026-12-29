@@ -8,6 +8,7 @@ import { GitBranch,
 import { ExprDialogHost } from './ExprProfile'
 import { LocusDialogHost } from './LocusCard'
 import { AssemblySelect } from '../lib/assemblyView'
+import Consortium from './Consortium'
 
 const BASE = import.meta.env.BASE_URL
 
@@ -86,10 +87,10 @@ function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
           </ul>
         </div>
       ))}
-      <a href="https://chibba.agtec.uga.edu/" target="_blank" rel="noreferrer"
+      <a href="https://chibba.agtec.uga.edu/PlantQTLdb" target="_blank" rel="noopener"
         className="mt-auto flex items-center gap-2 rounded-lg border border-wheat-200 bg-white p-2.5 text-xs text-wheat-600 hover:border-green-400">
-        <img src={`${BASE}images/logos/pgdd.png`} alt="" className="h-6 w-auto" loading="lazy" />
-        <span>Part of <b className="text-wheat-800">PlantQTLome</b> on PGDD 2.0</span>
+        <img src={`${BASE}images/logos/plantqtldb-mark.png`} alt="" className="h-6 w-auto" loading="lazy" />
+        <span>Member of the <b className="text-wheat-800">PlantQTLdb</b> consortium</span>
       </a>
     </nav>
   )
@@ -182,9 +183,25 @@ export default function Layout({ children }: { children: ReactNode }) {
 
         <div className="flex min-w-0 flex-1 flex-col">
           <main className="mx-auto w-full max-w-[1800px] flex-1 px-4 py-6 sm:px-6 lg:px-10 lg:py-8">{children}</main>
-          <footer className="border-t border-wheat-200 px-4 py-5 text-center text-xs text-wheat-500 sm:px-8">
-            MaizeQTLdb ·{' '}
-            <Link to="/credits" className="underline hover:text-green-700">How to cite</Link> · © {new Date().getFullYear()} Ankush Sharma
+          <Consortium />
+          <footer className="bg-wheat-900 px-4 py-10 text-sm text-wheat-200 sm:px-6 lg:px-10">
+            <div className="mx-auto grid max-w-7xl gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div>
+                <p className="text-lg font-extrabold text-white">MaizeQTLdb</p>
+                <p className="mt-2 max-w-xs">Please cite the original studies along with this database.</p>
+              </div>
+              {([
+                ['Explore', [['/search', 'Search'], ['/map', 'Genome map'], ['/hotspots', 'QTL hotspots'], ['/expression', 'Genes and expression']]],
+                ['Data', [['/data/qtl', 'QTL and GWAS'], ['/data/metaqtl', 'Meta-QTL'], ['/publications', 'Publications'], ['/downloads', 'Downloads']]],
+                ['Help', [['/tutorial', 'Tutorial'], ['/faq', 'Methods'], ['/credits', 'How to cite'], ['/contact', 'Contact']]],
+              ] as [string, [string, string][]][]).map(([t, l]) => (
+                <div key={t}>
+                  <p className="font-bold text-white">{t}</p>
+                  <ul className="mt-2">{l.map(([to, label]) => <li key={to}><Link to={to} className="inline-block py-1 underline-offset-4 hover:text-white hover:underline">{label}</Link></li>)}</ul>
+                </div>
+              ))}
+            </div>
+            <p className="mx-auto mt-8 max-w-7xl text-wheat-300">© {new Date().getFullYear()} Ankush Sharma</p>
           </footer>
         </div>
       </div>

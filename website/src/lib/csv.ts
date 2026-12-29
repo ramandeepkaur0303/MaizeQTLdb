@@ -2,6 +2,32 @@ import Papa from 'papaparse'
 import { dataUrl } from './dataUrl'
 
 const cache = new Map<string, unknown[]>()
+const SLICE = 600_000 // characters read before the page gets a turn to respond
+
+/** Parse a CSV in slices cut at row ends (never inside quotes), so large tables do not freeze the page. */
+export async function parseInSlices<T>(text: string, path = ''): Promise<T[]> {
+  const first = text.indexOf('\n')
+  const header = first < 0 ? text : text.slice(0, first + 1)
+  const rows: T[] = []
+  let from = first < 0 ? text.length : first + 1
+  while (from < text.length) {
+    let quoted = false
+    let to = from
+    for (; to < text.length; to++) {
+      const c = text.charCodeAt(to)
+      if (c === 34) quoted = !quoted
+      else if (c === 10 && !quoted && to - from >= SLICE) { to++; break }
+    }
+    const parsed = Papa.parse<T>(header + text.slice(from, to), {
+      header: true, skipEmptyLines: true, dynamicTyping: false, delimiter: ',', transformHeader: (h) => h.trim(),
+    })
+    if (parsed.errors.length) console.warn(`CSV parse warnings for ${path}:`, parsed.errors.slice(0, 3))
+    for (const r of parsed.data) if (r) rows.push(r)
+    from = to
+    if (from < text.length) await new Promise((done) => setTimeout(done, 0))
+  }
+  return rows
+}
 
 export async function loadCSV<T>(path: string): Promise<T[]> {
   if (cache.has(path)) return cache.get(path) as T[]
@@ -29,16 +55,7 @@ export async function loadCSV<T>(path: string): Promise<T[]> {
   }
   if (!res.ok) throw new Error(`Failed to load ${url}: ${res.status}`)
   const text = await res.text()
-  const parsed = Papa.parse<T>(text, {
-    header: true,
-    skipEmptyLines: true,
-    dynamicTyping: false,
-    transformHeader: (h) => h.trim(),
-  })
-  if (parsed.errors.length) {
-    console.warn(`CSV parse warnings for ${path}:`, parsed.errors.slice(0, 3))
-  }
-  const rows = (parsed.data as T[]).filter(Boolean)
+  const rows = await parseInSlices<T>(text, path)
   cache.set(path, rows as unknown[])
   return rows
 }

@@ -6,7 +6,7 @@
   "description": "RiceQTLdb — Curated Oryza sativa QTL, GWAS, Physical Meta-QTL, FunRiceGenes, Expression, Circos & PGDD 2.0 Atlas",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && node scripts/home_stats.mjs && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
