@@ -5,6 +5,7 @@ const MEMBERS: [string, string][] = [
   ['Cotton', 'https://cottonqtlome.org/'],
   ['Soybean', 'https://soybeanqtldb.org/'],
   ['Rice', 'https://ank-man.github.io/RiceQTLdb/'],
+  ['Peanut', 'https://gautamsaripalli.github.io/PeanutQTLdb/'],
 ]
 
 /** States that this database belongs to the PlantQTLdb consortium, with links to the other members. */
