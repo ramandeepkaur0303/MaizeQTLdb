@@ -152,6 +152,30 @@ export default function HotspotsPage() {
         subtitle="Regions of the maize genome where more independent studies map QTL than chance would give: candidates for loci that control several traits or that recur across populations and environments." />
       <AsyncBoundary loading={hs.loading || win.loading} error={hs.error || win.error}>
         <div className="space-y-6">
+          {s && !s.records_placed && (
+            <section className="rounded-lg border border-wheat-200 bg-wheat-50 p-4 text-sm text-wheat-800">
+              <h2 className="mb-1 font-semibold text-wheat-900">No hotspots can be tested for this species yet</h2>
+              <p>
+                The test needs records placed on the genome, and none of this species' records carry a physical position on
+                the current assembly: most were published as a marker name or a map distance, and we do not convert those to
+                base pairs unless the paper's own markers can be placed. Nothing below is therefore drawn from data.
+              </p>
+              <p className="mt-2">
+                This resolves as the records gain positions &mdash; through the marker and linkage-map work, and through
+                papers that report coordinates directly. The QTL and GWAS tables themselves are unaffected and complete.
+              </p>
+            </section>
+          )}
+          {s && !!s.records_placed && !s.n_hotspots && (
+            <section className="rounded-lg border border-wheat-200 bg-wheat-50 p-4 text-sm text-wheat-800">
+              <h2 className="mb-1 font-semibold text-wheat-900">No window clears the test in this species</h2>
+              <p>
+                {s.records_placed.toLocaleString()} records are placed, but no {s.window_mb}-Mb window carries enough
+                independent studies to beat the null model at q &lt; {s.fdr}. The window profile below still shows where the
+                placed studies fall, as description rather than as a tested claim.
+              </p>
+            </section>
+          )}
           {s && (
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               {[

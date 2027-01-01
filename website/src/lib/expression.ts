@@ -3,7 +3,8 @@ import { dataUrl } from './dataUrl'
 import { SPECIES } from './species'
 
 /**
- * Gene expression across tissues, B73 RefGen_v5 gene models: 6 tissues, EMBL-EBI Expression Atlas E-MTAB-3826.
+ * Gene expression across tissues, B73 RefGen_v5 gene models: 92 tissue x stage groups from
+ * EMBL-EBI Expression Atlas E-MTAB-4342 (Stelpflug et al. 2016, 270 RNA-seq assays of B73).
  * One file per chromosome is fetched only when a view needs it. `grainPref` / `n_grain_preferential`
  * hold the tissue-preferential call (field names shared with WheatQTLdb).
  */
@@ -60,15 +61,24 @@ export const exprMeta = () => getJSON<ExprMeta>('meta.json')
 // a hard-coded maize list, which every ported site then showed as its own.
 export const CHROMOSOMES = SPECIES.chromosomes.map(String)
 
+/**
+ * The spelling the expression files are named by. The rest of the site calls maize chromosomes
+ * "1" to "10" (SPECIES.chromosomes, the QTL tables, the landscape), while the expression and
+ * annotation files are written "Chr01" to "Chr10". Without this the gene views asked for
+ * 1.json and got a 404, so every chromosome-driven view came up empty.
+ */
+export const chromFile = (chr: string) =>
+  /^\d+$/.test(String(chr)) ? `Chr${String(chr).padStart(2, '0')}` : String(chr)
+
 export async function genesOn(chr: string): Promise<GeneExpr[]> {
-  const [rows, meta] = await Promise.all([getJSON<Row[]>(`${chr}.json`), exprMeta()])
+  const [rows, meta] = await Promise.all([getJSON<Row[]>(`${chromFile(chr)}.json`), exprMeta()])
   return rows.map(([id, start, end, strand, tau, peak, gp, ...tpm]) => ({
     id, chr, start, end, strand,
     tau: tau < 0 ? null : tau / 100,
     peak: peak < 0 ? null : meta.groups[peak],
     grainPref: gp === 1,
     tpm,
-    max: Math.max(...tpm),
+    max: tpm.length ? Math.max(...tpm) : 0,
   }))
 }
 
@@ -190,10 +200,19 @@ export async function candidateGenes(trait?: string): Promise<GeneExpr[]> {
   const ids = Object.entries(idx.genes)
     .filter(([, es]) => !trait || es.some((e) => e[0].split(/;\s*/).includes(trait)))
     .map(([id]) => id)
+  // A B73 RefGen_v5 id carries no chromosome, so chrOfGene returns null here and every
+  // chromosome has to be read. Grouping by chromosome first (as the soybean original did)
+  // left this list empty on maize.
   const byChr = new Map<string, Set<string>>()
+  const unplaced = new Set<string>()
   ids.forEach((id) => {
     const c = chrOfGene(id)
     if (c) { if (!byChr.has(c)) byChr.set(c, new Set()); byChr.get(c)!.add(id) }
+    else unplaced.add(id)
+  })
+  if (unplaced.size) CHROMOSOMES.forEach((c) => {
+    if (!byChr.has(c)) byChr.set(c, new Set())
+    unplaced.forEach((id) => byChr.get(c)!.add(id))
   })
   const parts = await Promise.all(Array.from(byChr.entries()).map(async ([c, set]) =>
     (await genesOn(c)).filter((g) => set.has(g.id))))
@@ -213,7 +232,7 @@ export function candidateTraits(idx: CandidateIndex): [string, number][] {
 
 /** UniProt-based annotation of the genes on one chromosome (scripts/build_gene_annotation.py). */
 export async function annotationOn(chr: string): Promise<Map<string, import('./prioritize').Annotation>> {
-  const rows = await getJSON<Record<string, [string, string, string, string, number, string]>>(`annot/${chr}.json`)
+  const rows = await getJSON<Record<string, [string, string, string, string, number, string]>>(`annot/${chromFile(chr)}.json`).catch(() => ({} as Record<string, [string, string, string, string, number, string]>))
   return new Map(Object.entries(rows).map(([id, [name, symbol, domains, go, rev, acc]]) =>
     [id, { name, symbol, domains, go, reviewed: rev === 1, acc }]))
 }

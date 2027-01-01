@@ -4,13 +4,15 @@
  "ld_sd_bp": 1000000,
  "sd_floor_bp": 250000,
  "min_studies": 2,
- "n_meta_qtl": 2178,
- "n_trait_groups_tested": 2099,
- "n_trait_groups_with_meta_qtl": 62,
- "n_member_records": 12365,
+ "n_meta_qtl": 2375,
+ "n_trait_groups_tested": 6324,
+ "n_trait_groups_with_meta_qtl": 97,
+ "n_member_records": 13216,
  "records_excluded_not_on_assembly": 0,
  "position_provenance": {
-  "as the study published it": 40615
+  "placed through its markers": 2079,
+  "lifted from another assembly": 44147,
+  "as the study published it": 56799
  },
  "conversion_sd_bp": {
   "gene-anchor interpolation": 500000,
@@ -18,6 +20,7 @@
   "placed through its markers": 100000
  },
  "assembly": "B73 RefGen_v5",
- "median_ci_kb": 950.7,
+ "unit": "kb",
+ "median_ci_kb": 1012.1,
  "median_input_kb": 2940.0
 }

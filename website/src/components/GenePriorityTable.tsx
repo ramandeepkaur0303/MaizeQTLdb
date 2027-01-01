@@ -110,7 +110,7 @@ export default function GenePriorityTable({ genes, meta, candidates, trait: init
           <thead className="sticky top-0 bg-wheat-100 text-left text-wheat-800">
             <tr>
               <th className="px-2 py-1.5">#</th><th className="px-2">Gene</th><th className="px-2">Score</th><th className="px-2">Evidence</th>
-              <th className="px-2" title="TPM in 6 tissues, root → kernel; click for the gene card">Profile</th><th className="px-2 text-right">TPM in trait tissues</th><th className="px-2">Peak</th><th className="px-2">Protein / domains (UniProt, InterPro)</th><th className="px-2">GO process</th>
+              <th className="px-2" title="TPM in 92 tissue and stage groups, root → endosperm and embryo; click for the gene card">Profile</th><th className="px-2 text-right">TPM in trait tissues</th><th className="px-2">Peak</th><th className="px-2">Protein / domains (UniProt, InterPro)</th><th className="px-2">GO process</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-wheat-100 bg-white">

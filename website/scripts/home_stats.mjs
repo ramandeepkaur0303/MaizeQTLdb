@@ -19,9 +19,10 @@ for (const r of qtl) {
   if (r.record_type === 'GWAS') gwas++
   if (r.chromosome && r.position_interval) placed++
 }
+// a table compiled from earlier papers adds loci, not a study of its own
 const stats = {
   qtl: qtl.length - gwas, gwas, mqtl: mqtl.length, placed,
-  studies: new Set([...qtl, ...mqtl].map((r) => (r.doi || r.reference || '').toLowerCase()).filter(Boolean)).size,
+  studies: new Set([...qtl.filter((r) => !/compiled from earlier/.test(r.evidence || '')), ...mqtl].map((r) => (r.doi || r.reference || '').toLowerCase()).filter(Boolean)).size,
   traits: [...traits].filter(([t]) => t !== 'Other').sort((a, b) => b[1] - a[1]),
   cloned: read('cloned_genes.csv').length,
   pubs: read('publications.csv').filter((r) => +r.records > 0).length,

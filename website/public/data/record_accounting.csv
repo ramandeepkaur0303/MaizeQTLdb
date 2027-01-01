@@ -1,5 +1,5 @@
 state,records,percent,commonest_note
-chromosome only,97176,62.4,not placed
-placed,40615,26.1,as published
-other assembly,16291,10.5,"position recovered from the marker name, but the paper did n"
-no position,1747,1.1,not placed
+chromosome only,120056,39.5,not placed
+placed,108228,35.6,as published
+other assembly,73666,24.3,position reported on another assembly
+no position,1747,0.6,not placed

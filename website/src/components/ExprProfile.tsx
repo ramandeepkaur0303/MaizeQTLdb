@@ -11,7 +11,7 @@ import PgddSynteny from './PgddSynteny'
 
 /** One colour per tissue group (root, nodule, shoot, leaf, flower, kernel), as in the heatmap. */
 export const GROUP_COLOR: Record<string, string> = { root: '#8d6e4a', nodule: '#b5651d', shoot: '#6b8e23', leaf: '#2e8b57', flower: '#9b59b6', kernel: '#c2410c' }
-const SOURCE = 'Zea mays (B73 RefGen_v5): 6 tissues from EMBL-EBI Expression Atlas experiment E-MTAB-3826; TPM per tissue.'
+const SOURCE = 'Zea mays (B73 RefGen_v5): 92 tissue and stage groups from EMBL-EBI Expression Atlas experiment E-MTAB-4342 (Stelpflug et al. 2016); median TPM per group.'
 
 /**
  * Compact profile for gene lists: 6 cells, one per tissue, coloured by tissue group with opacity
@@ -32,7 +32,7 @@ export function ExprStrip({ g, meta, onClick }: { g: GeneExpr; meta: ExprMeta; o
   )
 }
 
-/** One gene's TPM in the 6 tissues, grouped, with peak group, tissue specificity and kernel preference. */
+/** One gene's TPM in the 92 tissue and stage groups, grouped, with peak group, tissue specificity and kernel preference. */
 export function GeneProfilePanel({ g, meta }: { g: GeneExpr; meta: ExprMeta }) {
   const max = Math.max(1, g.max)
   return (

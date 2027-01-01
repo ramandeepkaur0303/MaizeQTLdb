@@ -4,3 +4,5 @@ data/raw/
 data/literature/xml/
 *.sqlite
 *.tsbuildinfo
+# 126 MB unpacked; the repository and the site carry qtl.csv.gz (website/scripts/pack_qtl.mjs)
+website/public/data/qtl.csv

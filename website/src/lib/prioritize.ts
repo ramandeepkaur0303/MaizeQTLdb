@@ -25,11 +25,11 @@ const DISEASE = /\b(NB-ARC|disease resistance|resistance protein|receptor-like (
 // Tissue groups are those of the expression set in public/data/expression/meta.json;
 // keywords are matched against the gene description and Arabidopsis best-hit symbol.
 export const TRAIT_RULES_EXPR: Record<string, Rule> = {
-  'Yield': { tissues: ['Kernel', 'Ear'], keywords: /\b(cytokinin|gibberellin|auxin|brassinosteroid|MADS|AP2|SPL|squamosa|cell wall invertase|expansin|sucrose|SWEET|grain number|panicle|spike|tiller|Gn1a|IPA1|teosinte branched)/i, why: 'grain number is set in the inflorescence, grain filling in the grain' },
-  'Grain size and weight': { tissues: ['Kernel', 'Ear'], keywords: /\b(expansin|cytokinin|brassinosteroid|auxin|PP2C|ubiquitin ligase|grain size|grain weight|GS3|GW2|GW5|TGW6|cell number regulator|starch synthase|sucrose synthase)/i, why: 'grain size and weight are set during grain filling' },
-  'Grain composition and quality': { tissues: ['Kernel'], keywords: /\b(starch|amylose|waxy|granule-bound|glucan|beta-glucan|cellulose synthase-like|CslF|CslH|prolamin|hordein|avenin|zein|glutelin|storage protein|cupin|globulin|phytase|inositol|lipoxygenase|lipid|oleosin|fatty acid|desaturase|tocopherol|avenanthramide|mineral|zinc|iron|ferritin|nicotianamine)/i, why: 'starch, storage protein and minerals accumulate in the grain' },
+  'Yield': { tissues: ['Seed', 'Pericarp', 'Endosperm', 'Embryo', 'Ear and silk'], keywords: /\b(cytokinin|gibberellin|auxin|brassinosteroid|MADS|AP2|SPL|squamosa|cell wall invertase|expansin|sucrose|SWEET|grain number|panicle|spike|tiller|Gn1a|IPA1|teosinte branched)/i, why: 'grain number is set in the inflorescence, grain filling in the grain' },
+  'Grain size and weight': { tissues: ['Seed', 'Pericarp', 'Endosperm', 'Embryo', 'Ear and silk'], keywords: /\b(expansin|cytokinin|brassinosteroid|auxin|PP2C|ubiquitin ligase|grain size|grain weight|GS3|GW2|GW5|TGW6|cell number regulator|starch synthase|sucrose synthase)/i, why: 'grain size and weight are set during grain filling' },
+  'Grain composition and quality': { tissues: ['Seed', 'Pericarp', 'Endosperm', 'Embryo'], keywords: /\b(starch|amylose|waxy|granule-bound|glucan|beta-glucan|cellulose synthase-like|CslF|CslH|prolamin|hordein|avenin|zein|glutelin|storage protein|cupin|globulin|phytase|inositol|lipoxygenase|lipid|oleosin|fatty acid|desaturase|tocopherol|avenanthramide|mineral|zinc|iron|ferritin|nicotianamine)/i, why: 'starch, storage protein and minerals accumulate in the grain' },
   'Plant morphology': { tissues: [], keywords: /\b(gibberellin|DELLA|Rht|sd1|brassinosteroid|auxin|strigolactone|TCP|teosinte branched|height|internode|cellulose|lignin|branch|tiller|leaf angle|liguleless)/i, why: 'height, tillering and leaf angle form in the shoot' },
-  'Phenology and flowering': { tissues: ['Ear'], keywords: /\b(phytochrome|PHY|FT\b|flowering locus|Hd1|Hd3a|Ehd1|CONSTANS|VRN|FRIGIDA|GIGANTEA|pseudo-response|PRR|EARLY FLOWERING|ELF3|LUX|circadian|MADS|AP1|SOC1|dormancy|Vp1|ABA insensitive)/i, why: 'photoperiod is sensed in leaves; flowering at the shoot apex' },
+  'Phenology and flowering': { tissues: ['Ear and silk'], keywords: /\b(phytochrome|PHY|FT\b|flowering locus|Hd1|Hd3a|Ehd1|CONSTANS|VRN|FRIGIDA|GIGANTEA|pseudo-response|PRR|EARLY FLOWERING|ELF3|LUX|circadian|MADS|AP1|SOC1|dormancy|Vp1|ABA insensitive)/i, why: 'photoperiod is sensed in leaves; flowering at the shoot apex' },
   'Root architecture': { tissues: ['Root'], keywords: /\b(root|auxin|PIN|LBD|crown root|lateral root|root hair|aquaporin|nitrate transporter|NRT|phosphate transporter|PHT|DRO1|deeper rooting)/i, why: 'root growth, angle and nutrient uptake' },
   'Fungal disease resistance': { tissues: ['Root'], keywords: DISEASE, why: 'rusts, blights, mildews and blotches infect leaves; root and crown rots the root' },
   'Viral and bacterial resistance': { tissues: [], keywords: DISEASE, why: 'infection of leaves' },
@@ -38,7 +38,7 @@ export const TRAIT_RULES_EXPR: Record<string, Rule> = {
   'Physiology': { tissues: [], keywords: /\b(chlorophyll|photosystem|rubisco|light-harvesting|carbonic anhydrase|stomat|senescence|stay-green|chloroplast|nitrogen assimilation|glutamine synthetase)/i, why: 'photosynthesis, water use and senescence in leaves' },
 }
 
-export const DEFAULT_RULE: Rule = { tissues: ['Kernel'], keywords: /a^/, why: 'no trait-specific tissues defined' }
+export const DEFAULT_RULE: Rule = { tissues: ['Seed', 'Pericarp', 'Endosperm', 'Embryo'], keywords: /a^/, why: 'no trait-specific tissues defined' }
 
 export function ruleFor(category?: string): Rule {
   return (category && TRAIT_RULES_EXPR[category]) || DEFAULT_RULE

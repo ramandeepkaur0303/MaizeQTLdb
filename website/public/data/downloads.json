@@ -6,9 +6,9 @@
    "path": "candidate_genes.csv",
    "file": "candidate_genes.csv",
    "description": "Genes the studies name as candidates.",
-   "rows": 4706,
+   "rows": 18013,
    "columns": 13,
-   "bytes": 804556
+   "bytes": 4055928
   },
   {
    "group": "Other",
@@ -21,14 +21,44 @@
    "bytes": 5282
   },
   {
+   "group": "Maps",
+   "title": "Consensus map",
+   "path": "consensus_map.csv",
+   "file": "consensus_map.csv",
+   "description": "Consensus map",
+   "rows": 2963,
+   "columns": 7,
+   "bytes": 126854
+  },
+  {
+   "group": "Maps",
+   "title": "Consensus map sources",
+   "path": "consensus_map_sources.csv",
+   "file": "consensus_map_sources.csv",
+   "description": "Consensus map sources",
+   "rows": 4,
+   "columns": 9,
+   "bytes": 269
+  },
+  {
    "group": "Other",
    "title": "Epistatic",
    "path": "epistatic.csv",
    "file": "epistatic.csv",
    "description": "Epistatic",
-   "rows": 0,
+   "rows": null,
    "columns": 8,
    "bytes": 70
+  },
+  {
+   "group": "Other",
+   "title": "Eqtl",
+   "path": "eqtl.csv",
+   "file": "eqtl.csv",
+   "description": "Eqtl",
+   "rows": 191294,
+   "columns": 24,
+   "bytes": 70237639
   },
   {
    "group": "Other",
@@ -48,7 +78,7 @@
    "description": "Every 1-Mb window with its study count and q value.",
    "rows": 2138,
    "columns": 8,
-   "bytes": 87913
+   "bytes": 88781
   },
   {
    "group": "Analyses",
@@ -56,9 +86,9 @@
    "path": "hotspots.csv",
    "file": "hotspots.csv",
    "description": "Regions where more independent studies map loci than chance gives.",
-   "rows": 2,
-   "columns": 22,
-   "bytes": 2376
+   "rows": 4,
+   "columns": 15,
+   "bytes": 7021
   },
   {
    "group": "Other",
@@ -66,49 +96,49 @@
    "path": "literature.csv",
    "file": "literature.csv",
    "description": "Literature",
-   "rows": 1134,
+   "rows": 1439,
    "columns": 9,
-   "bytes": 215720
+   "bytes": 273932
   },
   {
-   "group": "Other",
+   "group": "Maps",
    "title": "Map loci",
    "path": "map_loci.csv",
    "file": "map_loci.csv",
-   "description": "Map loci",
-   "rows": 4674,
+   "description": "Marker positions on those maps, in centimorgans.",
+   "rows": 145212,
    "columns": 7,
-   "bytes": 345790
+   "bytes": 14023210
   },
   {
-   "group": "Other",
+   "group": "Maps",
    "title": "Maps",
    "path": "maps.csv",
    "file": "maps.csv",
-   "description": "Maps",
-   "rows": 4,
-   "columns": 6,
-   "bytes": 542
+   "description": "The published linkage maps, with their populations and sources.",
+   "rows": 48,
+   "columns": 13,
+   "bytes": 19850
   },
   {
-   "group": "Other",
-   "title": "Maize consensus genetic map",
-   "path": "consensus_map.csv",
-   "file": "consensus_map.csv",
-   "description": "Chromosome and cM of every marker, the number of maps that place it and which ones.",
-   "rows": 2963,
-   "columns": 7,
-   "bytes": 126854
+   "group": "Maps",
+   "title": "Markers",
+   "path": "markers.csv",
+   "file": "markers.csv",
+   "description": "Markers",
+   "rows": 2136,
+   "columns": 14,
+   "bytes": 674135
   },
   {
-   "group": "Other",
-   "title": "Maps in the consensus",
-   "path": "consensus_map_sources.csv",
-   "file": "consensus_map_sources.csv",
-   "description": "Each published map, how it was used, the markers it shares and its typical error in cM.",
-   "rows": 4,
-   "columns": 9,
-   "bytes": 269
+   "group": "Maps",
+   "title": "Markers all",
+   "path": "markers_all.csv",
+   "file": "markers_all.csv",
+   "description": "Markers all",
+   "rows": 75649,
+   "columns": 14,
+   "bytes": 29150671
   },
   {
    "group": "Records",
@@ -116,39 +146,39 @@
    "path": "metaqtl.csv",
    "file": "metaqtl.csv",
    "description": "Meta-QTL, each fitted from the loci of several studies.",
-   "rows": 1918,
-   "columns": 17,
-   "bytes": 228092
+   "rows": 3011,
+   "columns": 23,
+   "bytes": 1205535
   },
   {
-   "group": "Other",
+   "group": "Analyses",
    "title": "Metaqtl computed",
    "path": "metaqtl_computed.csv",
    "file": "metaqtl_computed.csv",
    "description": "Metaqtl computed",
-   "rows": 2178,
-   "columns": 22,
-   "bytes": 818838
+   "rows": 2375,
+   "columns": 21,
+   "bytes": 879203
   },
   {
-   "group": "Other",
+   "group": "Analyses",
    "title": "Metaqtl computed coverage",
    "path": "metaqtl_computed_coverage.csv",
    "file": "metaqtl_computed_coverage.csv",
-   "description": "Metaqtl computed coverage",
-   "rows": 6414,
+   "description": "Every trait tested for meta-QTL, and why some have none.",
+   "rows": 5797,
    "columns": 7,
-   "bytes": 411309
+   "bytes": 375624
   },
   {
-   "group": "Other",
+   "group": "Analyses",
    "title": "Metaqtl computed members",
    "path": "metaqtl_computed_members.csv",
    "file": "metaqtl_computed_members.csv",
-   "description": "Metaqtl computed members",
-   "rows": 12365,
+   "description": "Which published locus went into which meta-QTL.",
+   "rows": 13216,
    "columns": 10,
-   "bytes": 1386503
+   "bytes": 1530785
   },
   {
    "group": "Other",
@@ -166,9 +196,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 2967,
+   "rows": 7552,
    "columns": 15,
-   "bytes": 796247
+   "bytes": 2029443
   },
   {
    "group": "Other",
@@ -176,9 +206,9 @@
    "path": "news.csv",
    "file": "news.csv",
    "description": "What changed in the database, newest first.",
-   "rows": 1,
+   "rows": 2,
    "columns": 3,
-   "bytes": 342
+   "bytes": 350
   },
   {
    "group": "Pedigree",
@@ -186,9 +216,19 @@
    "path": "pedigree_conflicts.csv",
    "file": "pedigree_conflicts.csv",
    "description": "Pedigree conflicts",
-   "rows": 109,
+   "rows": 117,
    "columns": 4,
-   "bytes": 9211
+   "bytes": 9718
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree decades",
+   "path": "pedigree_decades.csv",
+   "file": "pedigree_decades.csv",
+   "description": "Pedigree decades",
+   "rows": null,
+   "columns": 4,
+   "bytes": 34
   },
   {
    "group": "Pedigree",
@@ -196,9 +236,9 @@
    "path": "pedigree_edges.csv",
    "file": "pedigree_edges.csv",
    "description": "Pedigree edges",
-   "rows": 3567,
+   "rows": 2602,
    "columns": 4,
-   "bytes": 234352
+   "bytes": 177186
   },
   {
    "group": "Pedigree",
@@ -206,9 +246,9 @@
    "path": "pedigree_lines.csv",
    "file": "pedigree_lines.csv",
    "description": "Pedigree lines",
-   "rows": 3923,
+   "rows": 2750,
    "columns": 9,
-   "bytes": 327940
+   "bytes": 252081
   },
   {
    "group": "Pedigree",
@@ -226,19 +266,19 @@
    "path": "publications.csv",
    "file": "publications.csv",
    "description": "The studies behind the records.",
-   "rows": 1125,
+   "rows": 1436,
    "columns": 14,
-   "bytes": 261461
+   "bytes": 353287
   },
   {
    "group": "Records",
    "title": "Qtl",
-   "path": "qtl.csv",
-   "file": "qtl.csv",
+   "path": "qtl.csv.gz",
+   "file": "qtl.csv.gz",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 208502,
+   "rows": 303697,
    "columns": 31,
-   "bytes": 68342699
+   "bytes": 7293863
   },
   {
    "group": "Other",
@@ -248,7 +288,7 @@
    "description": "Record accounting",
    "rows": 4,
    "columns": 4,
-   "bytes": 232
+   "bytes": 209
   },
   {
    "group": "Other",
@@ -262,13 +302,43 @@
   },
   {
    "group": "Other",
+   "title": "Bad dois",
+   "path": "bad_dois.json",
+   "file": "bad_dois.json",
+   "description": "Bad dois",
+   "rows": null,
+   "columns": null,
+   "bytes": 3
+  },
+  {
+   "group": "Other",
    "title": "Cross links",
    "path": "cross_links.json",
    "file": "cross_links.json",
    "description": "Cross links",
    "rows": null,
    "columns": null,
-   "bytes": 12209
+   "bytes": 3660
+  },
+  {
+   "group": "Other",
+   "title": "Home profile",
+   "path": "home_profile.json",
+   "file": "home_profile.json",
+   "description": "Home profile",
+   "rows": null,
+   "columns": null,
+   "bytes": 1833
+  },
+  {
+   "group": "Other",
+   "title": "Home stats",
+   "path": "home_stats.json",
+   "file": "home_stats.json",
+   "description": "Home stats",
+   "rows": null,
+   "columns": null,
+   "bytes": 608
   },
   {
    "group": "Other",
@@ -288,7 +358,7 @@
    "description": "Hotspots summary",
    "rows": null,
    "columns": null,
-   "bytes": 692
+   "bytes": 783
   },
   {
    "group": "Other",
@@ -298,17 +368,27 @@
    "description": "Landscape",
    "rows": null,
    "columns": null,
-   "bytes": 133369
+   "bytes": 135256
   },
   {
-   "group": "Other",
+   "group": "Analyses",
    "title": "Metaqtl computed summary",
    "path": "metaqtl_computed_summary.json",
    "file": "metaqtl_computed_summary.json",
    "description": "Metaqtl computed summary",
    "rows": null,
    "columns": null,
-   "bytes": 712
+   "bytes": 807
+  },
+  {
+   "group": "Other",
+   "title": "Ncbi marker accessions",
+   "path": "ncbi_marker_accessions.json",
+   "file": "ncbi_marker_accessions.json",
+   "description": "Ncbi marker accessions",
+   "rows": null,
+   "columns": null,
+   "bytes": 3
   },
   {
    "group": "Pedigree",
@@ -318,7 +398,7 @@
    "description": "Pedigree graph",
    "rows": null,
    "columns": null,
-   "bytes": 279869
+   "bytes": 202962
   },
   {
    "group": "Pedigree",
@@ -328,7 +408,7 @@
    "description": "Pedigree summary",
    "rows": null,
    "columns": null,
-   "bytes": 3977
+   "bytes": 4352
   },
   {
    "group": "Other",
@@ -348,7 +428,17 @@
    "description": "Pleiotropy chr",
    "rows": null,
    "columns": null,
-   "bytes": 888
+   "bytes": 1501
+  },
+  {
+   "group": "Other",
+   "title": "Putative candidates",
+   "path": "putative_candidates.json",
+   "file": "putative_candidates.json",
+   "description": "Putative candidates",
+   "rows": null,
+   "columns": null,
+   "bytes": 4234598
   },
   {
    "group": "Other",
@@ -358,7 +448,7 @@
    "description": "Summary",
    "rows": null,
    "columns": null,
-   "bytes": 3248
+   "bytes": 3593
   },
   {
    "group": "Other",
@@ -369,15 +459,6 @@
    "rows": null,
    "columns": null,
    "bytes": 68565
-  },
-  {
-   "group": "Other",
-   "title": "Expression QTL (eQTL)",
-   "path": "eqtl.csv",
-   "description": "Published expression QTL from 4 studies: the gene controlled, the position of the eQTL on B73 v5, cis or trans as stated by the study, statistics, and the meta-QTL that contain the gene.",
-   "rows": 40763,
-   "columns": 20,
-   "bytes": 8689085
   }
  ]
 }

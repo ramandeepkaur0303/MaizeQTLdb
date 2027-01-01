@@ -9,7 +9,7 @@ const items = [
   { to: '/hotspots', icon: Flame, title: 'QTL hotspots', desc: '1-Mb windows where more independent studies map QTL than chance would give, with the genes inside.' },
   { to: '/data/candidate-genes', icon: Dna, title: 'Candidate Genes', desc: 'Genes underlying QTL regions.' },
   { to: '/data/eqtl', icon: Dna, title: 'Expression QTL', desc: 'Loci that control gene expression, with the meta-QTL that contain each gene.' },
-  { to: '/expression', icon: BarChart3, title: 'Gene expression', desc: 'Expression of maize genes in 6 tissues (root, flower, ear, kernel), by gene or for the genes in a QTL interval.' },
+  { to: '/expression', icon: BarChart3, title: 'Gene expression', desc: 'Expression of maize genes in 92 tissue and stage groups (root to endosperm and embryo), by gene or for the genes in a QTL interval.' },
   { to: '/convert', icon: ArrowRightLeft, title: 'Assembly conversion', desc: 'Convert positions and QTL intervals between B73 RefGen_v2, v3 or v4 and B73 RefGen_v5.' },
   { to: '/map', icon: MapIcon, title: 'Genome Map', desc: 'Ideogram, circos and linkage (cM) views of QTLs and MetaQTLs.' },
   { to: '/data/linkage-maps', icon: GitBranch, title: 'Linkage maps', desc: 'Marker-order genetic maps from the published literature.' },

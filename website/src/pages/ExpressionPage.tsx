@@ -104,7 +104,7 @@ export default function ExpressionPage() {
       <PageHero
         eyebrow="Data"
         title="Gene expression"
-        subtitle="Where and how strongly Zea mays genes are expressed: 6 tissues grouped as root, flower, ear and kernel. Look up genes by ID, or list every gene inside a QTL or MetaQTL interval."
+        subtitle="Where and how strongly Zea mays genes are expressed: 92 tissue and stage groups from the B73 developmental atlas, grouped as root, leaf and shoot, internode, tassel and anther, ear and silk, seed, pericarp, endosperm and embryo. Look up genes by ID, or list every gene inside a QTL or MetaQTL interval."
         variant="side"
       />
 
@@ -170,7 +170,23 @@ export default function ExpressionPage() {
       )}
       {error && <p className="mb-3 rounded border border-red-200 bg-red-50 p-3 text-sm text-red-800">{error}</p>}
       {loading && <p className="text-sm text-wheat-600">Loading expression data…</p>}
-      {genes && meta && !loading && (
+      {meta && !meta.n_genes && !loading && (
+        <section className="rounded border border-wheat-200 bg-wheat-50 p-4 text-sm text-wheat-700">
+          <h2 className="mb-1 text-base font-semibold text-wheat-900">No expression atlas yet for this species</h2>
+          <p>
+            Nothing is shown here because no published expression matrix has been compiled for{' '}
+            {meta.assembly ? <>the {meta.assembly} gene models</> : <>this genome</>} yet. The page will fill as soon as one is:
+            we take per-gene expression from published atlases (EBI Expression Atlas, GEO/ArrayExpress and the crop's own
+            database) rather than estimating it, so a species with no deposited matrix stays empty rather than showing a
+            figure that is not backed by data.
+          </p>
+          <p className="mt-2">
+            If you know of a published expression atlas for this species, please{' '}
+            <a className="underline" href="mailto:plantgenomemapping@gmail.com?subject=Expression%20data">tell us</a> and we will add it.
+          </p>
+        </section>
+      )}
+      {genes && meta && !!meta.n_genes && !loading && (
         genes.length ? (
           <>
             <div className="mb-3 inline-flex rounded border border-wheat-200 bg-wheat-100 p-1">
@@ -190,7 +206,7 @@ export default function ExpressionPage() {
         ) : <p className="text-sm text-wheat-600">No gene found.</p>
       )}
 
-      {meta && (
+      {meta && !!meta.n_genes && (
         <section className="mt-8 text-sm leading-relaxed text-wheat-700">
           <h2 className="mb-2 text-base font-semibold text-wheat-900">About these data</h2>
           <p>

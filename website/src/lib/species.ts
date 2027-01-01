@@ -115,7 +115,7 @@ export const SPECIES = {
   geneId: /^Zm00001eb\d{6}$/,
   pgdd: {
     /** Genomes offered in synteny search, each with an example gene that has a match. */
-    syntenyGenomes: [["Sbic", "Sorghum", "Sbi_BTx623_03G000660"], ["Osat", "Rice", "Os03g0215200"], ["Sita", "Foxtail millet", "Seita.3G221100"], ["Bdis", "Brachypodium distachyon", "Bradi2g02730"], ["Triae", "Wheat", "TraesCS3A02G328200"]] as [string, string, string][],
+    syntenyGenomes: [["Sbic", "Sorghum", "Sbi_BTx623_01G000010"], ["Osat", "Rice", "Os01g0753100"], ["Sita", "Foxtail millet", "Seita.1G234400.1"], ["Bdis", "Brachypodium distachyon", "Bradi1g21490.1"], ["Triae", "Wheat", "TraesCS1A02G356800.1"]] as [string, string, string][],
     /** True when the gene pairs are tables on this site (public/data/synteny) instead of live PGDD queries. */
     pairTables: true,
     url: 'https://chibba.agtec.uga.edu',

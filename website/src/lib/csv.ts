@@ -2,7 +2,17 @@ import Papa from 'papaparse'
 import { dataUrl } from './dataUrl'
 
 const cache = new Map<string, unknown[]>()
+// tables served compressed: the plain file is over the 100 MB a repository accepts (scripts/pack_qtl.mjs)
+const PACKED = new Set(['qtl.csv'])
 const SLICE = 600_000 // characters read before the page gets a turn to respond
+
+/** Text of a response whose body may be gzipped; some servers unpack it themselves, so look at the bytes. */
+async function textOf(res: Response): Promise<string> {
+  const body = await res.arrayBuffer()
+  const b = new Uint8Array(body, 0, Math.min(2, body.byteLength))
+  if (b[0] !== 0x1f || b[1] !== 0x8b) return new TextDecoder().decode(body)
+  return new Response(new Blob([body]).stream().pipeThrough(new DecompressionStream('gzip'))).text()
+}
 
 /** Parse a CSV in slices cut at row ends (never inside quotes), so large tables do not freeze the page. */
 export async function parseInSlices<T>(text: string, path = ''): Promise<T[]> {
@@ -31,7 +41,7 @@ export async function parseInSlices<T>(text: string, path = ''): Promise<T[]> {
 
 export async function loadCSV<T>(path: string): Promise<T[]> {
   if (cache.has(path)) return cache.get(path) as T[]
-  const url = dataUrl(path)
+  const url = dataUrl(PACKED.has(path) ? `${path}.gz` : path)
 
   // Opening the built index.html straight from disk is the one failure mode
   // that looks like broken data but is not: on file:// every fetch of a
@@ -54,7 +64,7 @@ export async function loadCSV<T>(path: string): Promise<T[]> {
     throw new Error(`Could not reach ${url} (${e instanceof Error ? e.message : String(e)})`)
   }
   if (!res.ok) throw new Error(`Failed to load ${url}: ${res.status}`)
-  const text = await res.text()
+  const text = await textOf(res)
   const rows = await parseInSlices<T>(text, path)
   cache.set(path, rows as unknown[])
   return rows

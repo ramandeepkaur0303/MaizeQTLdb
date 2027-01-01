@@ -34,7 +34,7 @@ export default function CandidateGeneCell({ value }: { value?: string | null }) 
             {link}
             {hasGeneCard(bare) && (
               <button type="button" onClick={() => openGene(bare)} className="text-wheat-500 hover:text-wheat-800"
-                title={`Gene card: expression of ${bare} in 6 tissues`} aria-label={`Expression of ${bare}`}>
+                title={`Gene card: expression of ${bare} in 92 tissue and stage groups`} aria-label={`Expression of ${bare}`}>
                 <BarChart3 className="h-3 w-3" />
               </button>
             )}
