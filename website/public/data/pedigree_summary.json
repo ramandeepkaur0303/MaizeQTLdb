@@ -1,34 +1,34 @@
 {
- "n_edges": 2602,
- "n_rows_source": 1371,
+ "n_edges": 3553,
+ "n_rows_source": 1801,
  "resolved": {
+  "open-access literature (PMC10359401)": 502,
   "Ex-PVP and public founder inbreds (PMC5728570)": 287,
   "open-access literature (PMC6357476)": 147,
   "open-access literature (PMC8284423)": 119,
   "open-access literature (PMC8855575)": 110,
   "open-access literature (PMC12807035)": 104,
   "open-access literature (PMC11300288)": 73,
-  "open-access literature (PMC12810056)": 69,
-  "open-access literature (PMC5074786)": 64
+  "open-access literature (PMC5074786)": 69
  },
- "n_reported_both": 1325,
- "n_unresolved": 1425,
- "n_founders_labelled": 1425,
+ "n_reported_both": 1801,
+ "n_unresolved": 1445,
+ "n_founders_labelled": 1445,
  "max_generations": 4,
- "mean_generations": 0.62,
+ "mean_generations": 0.69,
  "n_genotyped": 0,
  "groups": [
   [
    "Cultivar or line",
-   2704
+   3232
   ],
   [
    "Named as a parent only",
-   31
+   0
   ],
   [
    "Unnamed cross inside a pedigree",
-   15
+   14
   ]
  ],
  "decades": [],
@@ -37,187 +37,187 @@
    "founder": "B73",
    "summed": 34.25,
    "lines": 75,
-   "mean": 0.0125
+   "mean": 0.0106
+  },
+  {
+   "founder": "TZMI214xA619LPAxTZMI214",
+   "summed": 33.0,
+   "lines": 66,
+   "mean": 0.0102
+  },
+  {
+   "founder": "LaPostaSeqC7-F102",
+   "summed": 32.0,
+   "lines": 64,
+   "mean": 0.0099
+  },
+  {
+   "founder": "TZMI407-SxMO17LPA",
+   "summed": 32.0,
+   "lines": 64,
+   "mean": 0.0099
+  },
+  {
+   "founder": "KU1409/DE3/KU1409",
+   "summed": 25.0,
+   "lines": 50,
+   "mean": 0.0077
+  },
+  {
+   "founder": "POOL15QPMSR",
+   "summed": 21.5,
+   "lines": 43,
+   "mean": 0.0066
+  },
+  {
+   "founder": "TZMSR-WIPTTS3-205-1-2-1-B*9",
+   "summed": 20.5,
+   "lines": 41,
+   "mean": 0.0063
   },
   {
    "founder": "LA POSTA SEQ. C7 F64-2-6-2-2-B-B-B",
    "summed": 18.5,
    "lines": 37,
-   "mean": 0.0067
+   "mean": 0.0057
+  },
+  {
+   "founder": "B37",
+   "summed": 16.62,
+   "lines": 53,
+   "mean": 0.0051
   },
   {
    "founder": "MGU-102-wx1",
    "summed": 15.0,
    "lines": 30,
-   "mean": 0.0055
-  },
-  {
-   "founder": "B37",
-   "summed": 13.25,
-   "lines": 53,
-   "mean": 0.0048
+   "mean": 0.0046
   },
   {
    "founder": "IL00'E-9-1-1-1-1-1",
    "summed": 13.0,
    "lines": 26,
-   "mean": 0.0047
+   "mean": 0.004
   },
   {
    "founder": "C103",
    "summed": 12.94,
    "lines": 46,
-   "mean": 0.0047
+   "mean": 0.004
   },
   {
    "founder": "B14",
    "summed": 12.88,
    "lines": 44,
-   "mean": 0.0047
+   "mean": 0.004
+  },
+  {
+   "founder": "89302xZ28",
+   "summed": 12.5,
+   "lines": 25,
+   "mean": 0.0039
+  },
+  {
+   "founder": "(ZDiploBC4-19-4-1-#-3-1-1-BxPioneerIRxZDiploBC4-19-4-1-#-3-1-1-B)-4-2-1-4-BBB",
+   "summed": 12.0,
+   "lines": 24,
+   "mean": 0.0037
+  },
+  {
+   "founder": "TZMSR-WIPTTS3-205-1-2-1-B*13",
+   "summed": 12.0,
+   "lines": 24,
+   "mean": 0.0037
+  },
+  {
+   "founder": "9071x4058",
+   "summed": 12.0,
+   "lines": 24,
+   "mean": 0.0037
+  },
+  {
+   "founder": "POP43-SR-S5-3-1-1-1-1-1-B*7",
+   "summed": 11.5,
+   "lines": 23,
+   "mean": 0.0035
+  },
+  {
+   "founder": "TZMI407-S",
+   "summed": 11.5,
+   "lines": 23,
+   "mean": 0.0035
   },
   {
    "founder": "(Florida A plus syn-FS2-2-1-B-B/(KU1409/DE3/KU1409)S2-18-2-B)-B-4(MAS:L4H1)-2-B-B-B",
    "summed": 10.5,
    "lines": 21,
-   "mean": 0.0038
+   "mean": 0.0032
+  },
+  {
+   "founder": "TZMI407-SxMO17LPA-31-2-B*6",
+   "summed": 10.0,
+   "lines": 20,
+   "mean": 0.0031
   },
   {
    "founder": "NPH-28",
    "summed": 9.75,
    "lines": 38,
-   "mean": 0.0035
+   "mean": 0.003
   },
   {
    "founder": "PNVABCO(S/D)",
    "summed": 9.75,
    "lines": 38,
-   "mean": 0.0035
+   "mean": 0.003
   },
   {
-   "founder": "DT",
-   "summed": 9.0,
-   "lines": 18,
-   "mean": 0.0033
-  },
-  {
-   "founder": "LN/EM-46-3-1xCML311-2-1-3",
-   "summed": 9.0,
-   "lines": 18,
-   "mean": 0.0033
-  },
-  {
-   "founder": "C.l.187-2",
-   "summed": 8.69,
-   "lines": 36,
-   "mean": 0.0032
-  },
-  {
-   "founder": "(KUI carotenoid syn-FS17-3-2-B-B-B/(KU1409/DE3/KU1409)S2-18-2-B)-B-1(MAS:L4H1)-5-B-B-B",
-   "summed": 8.0,
-   "lines": 16,
-   "mean": 0.0029
-  },
-  {
-   "founder": "(KUI carotenoid syn-FS3-3-2-B-B-B(KU1409/DE3/KU1409)S2-18-2-B)-B-4(MAS:L4H1)-2-B-B-B",
-   "summed": 6.5,
-   "lines": 13,
-   "mean": 0.0024
-  },
-  {
-   "founder": "CML161",
-   "summed": 6.5,
-   "lines": 13,
-   "mean": 0.0024
+   "founder": "TZSR",
+   "summed": 9.12,
+   "lines": 31,
+   "mean": 0.0028
   },
   {
    "founder": "CML144",
-   "summed": 6.5,
-   "lines": 13,
-   "mean": 0.0024
-  },
-  {
-   "founder": "CL G2309",
-   "summed": 5.5,
-   "lines": 11,
-   "mean": 0.002
-  },
-  {
-   "founder": "([(P390BCOC3 F191-1-1-1-4-BBBB) x (P73TLC3#-96-3-4-#)]-2-2-3)",
-   "summed": 5.5,
-   "lines": 11,
-   "mean": 0.002
-  },
-  {
-   "founder": "KU1409",
-   "summed": 5.5,
-   "lines": 11,
-   "mean": 0.002
-  },
-  {
-   "founder": "F7",
-   "summed": 5.12,
-   "lines": 11,
-   "mean": 0.0019
-  },
-  {
-   "founder": "BETASYN",
-   "summed": 5.0,
-   "lines": 10,
-   "mean": 0.0018
-  },
-  {
-   "founder": "PHG3BD2",
-   "summed": 4.81,
-   "lines": 23,
-   "mean": 0.0018
-  },
-  {
-   "founder": "GE440",
-   "summed": 4.62,
-   "lines": 22,
-   "mean": 0.0017
-  },
-  {
-   "founder": "A632Ht",
-   "summed": 4.5,
-   "lines": 8,
-   "mean": 0.0016
+   "summed": 9.0,
+   "lines": 18,
+   "mean": 0.0028
   }
  ],
  "check_terminal_nodes": {
-  "n_lines": 2750,
+  "n_lines": 3246,
   "recall": 1.0,
-  "n_complete": 1325,
+  "n_complete": 1801,
   "note": "every name mentioned as a parent is also listed as a line"
  },
  "river_founders": [
   "B73",
+  "TZMI214xA619LPAxTZMI214",
+  "LaPostaSeqC7-F102",
+  "TZMI407-SxMO17LPA",
+  "KU1409/DE3/KU1409",
+  "POOL15QPMSR",
+  "TZMSR-WIPTTS3-205-1-2-1-B*9",
   "LA POSTA SEQ. C7 F64-2-6-2-2-B-B-B",
-  "MGU-102-wx1",
   "B37",
-  "IL00'E-9-1-1-1-1-1",
-  "C103",
-  "B14",
-  "(Florida A plus syn-FS2-2-1-B-B/(KU1409/DE3/KU1409)S2-18-2-B)-B-4(MAS:L4H1)-2-B-B-B",
-  "NPH-28",
-  "PNVABCO(S/D)"
+  "MGU-102-wx1"
  ],
  "genotyped_by_decade": [],
- "n_conflicting_rows": 117,
+ "n_conflicting_rows": 116,
  "n_cycles_dropped": 0,
  "n_aliases": 0,
- "n_lines": 2750,
- "n_with_both_parents": 1325,
- "n_founders": 1425,
+ "n_lines": 3246,
+ "n_with_both_parents": 1801,
+ "n_founders": 1445,
  "deepest_generation": 4,
- "n_conflicts": 117,
+ "n_conflicts": 116,
  "n_in_cycle": 0,
  "lines_in_cycle": [],
  "by_source": {
   "Ex-PVP and public founder inbreds (PMC5728570)": 287,
-  "open-access literature": 1038,
-  "mapping parents in QTL records": 46
+  "open-access literature": 1514,
+  "mapping parents in QTL records": 0
  },
- "provenance": "Ex-PVP and public founder inbreds (PMC5728570) \u00b7 open-access literature \u00b7 mapping parents in QTL records",
- "source": "Ex-PVP and public founder inbreds (PMC5728570) \u00b7 open-access literature \u00b7 mapping parents in QTL records"
+ "provenance": "Ex-PVP and public founder inbreds (PMC5728570) · open-access literature · mapping parents in QTL records",
+ "source": "Ex-PVP and public founder inbreds (PMC5728570) · open-access literature · mapping parents in QTL records"
 }

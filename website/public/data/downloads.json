@@ -96,9 +96,9 @@
    "path": "literature.csv",
    "file": "literature.csv",
    "description": "Literature",
-   "rows": 1439,
+   "rows": 1417,
    "columns": 9,
-   "bytes": 273932
+   "bytes": 269212
   },
   {
    "group": "Maps",
@@ -126,9 +126,9 @@
    "path": "markers.csv",
    "file": "markers.csv",
    "description": "Markers",
-   "rows": 2136,
+   "rows": 2109,
    "columns": 14,
-   "bytes": 674135
+   "bytes": 667110
   },
   {
    "group": "Maps",
@@ -136,9 +136,9 @@
    "path": "markers_all.csv",
    "file": "markers_all.csv",
    "description": "Markers all",
-   "rows": 75649,
+   "rows": 75622,
    "columns": 14,
-   "bytes": 29150671
+   "bytes": 29143646
   },
   {
    "group": "Records",
@@ -166,9 +166,9 @@
    "path": "metaqtl_computed_coverage.csv",
    "file": "metaqtl_computed_coverage.csv",
    "description": "Every trait tested for meta-QTL, and why some have none.",
-   "rows": 5797,
+   "rows": 5222,
    "columns": 7,
-   "bytes": 375624
+   "bytes": 338885
   },
   {
    "group": "Analyses",
@@ -196,9 +196,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 7552,
+   "rows": 7029,
    "columns": 15,
-   "bytes": 2029443
+   "bytes": 1784050
   },
   {
    "group": "Other",
@@ -216,9 +216,9 @@
    "path": "pedigree_conflicts.csv",
    "file": "pedigree_conflicts.csv",
    "description": "Pedigree conflicts",
-   "rows": 117,
+   "rows": 116,
    "columns": 4,
-   "bytes": 9718
+   "bytes": 9651
   },
   {
    "group": "Pedigree",
@@ -236,9 +236,9 @@
    "path": "pedigree_edges.csv",
    "file": "pedigree_edges.csv",
    "description": "Pedigree edges",
-   "rows": 2602,
+   "rows": 3553,
    "columns": 4,
-   "bytes": 177186
+   "bytes": 252786
   },
   {
    "group": "Pedigree",
@@ -246,9 +246,9 @@
    "path": "pedigree_lines.csv",
    "file": "pedigree_lines.csv",
    "description": "Pedigree lines",
-   "rows": 2750,
+   "rows": 3246,
    "columns": 9,
-   "bytes": 252081
+   "bytes": 330426
   },
   {
    "group": "Pedigree",
@@ -266,9 +266,9 @@
    "path": "publications.csv",
    "file": "publications.csv",
    "description": "The studies behind the records.",
-   "rows": 1436,
+   "rows": 1414,
    "columns": 14,
-   "bytes": 353287
+   "bytes": 346659
   },
   {
    "group": "Records",
@@ -276,9 +276,9 @@
    "path": "qtl.csv.gz",
    "file": "qtl.csv.gz",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 303697,
+   "rows": 290189,
    "columns": 31,
-   "bytes": 7293863
+   "bytes": 6707630
   },
   {
    "group": "Other",
@@ -328,7 +328,7 @@
    "description": "Home profile",
    "rows": null,
    "columns": null,
-   "bytes": 1833
+   "bytes": 1832
   },
   {
    "group": "Other",
@@ -398,7 +398,7 @@
    "description": "Pedigree graph",
    "rows": null,
    "columns": null,
-   "bytes": 202962
+   "bytes": 247287
   },
   {
    "group": "Pedigree",
@@ -408,7 +408,7 @@
    "description": "Pedigree summary",
    "rows": null,
    "columns": null,
-   "bytes": 4352
+   "bytes": 4317
   },
   {
    "group": "Other",
@@ -428,7 +428,7 @@
    "description": "Pleiotropy chr",
    "rows": null,
    "columns": null,
-   "bytes": 1501
+   "bytes": 1500
   },
   {
    "group": "Other",
@@ -438,7 +438,7 @@
    "description": "Putative candidates",
    "rows": null,
    "columns": null,
-   "bytes": 4234598
+   "bytes": 4154900
   },
   {
    "group": "Other",
@@ -448,7 +448,7 @@
    "description": "Summary",
    "rows": null,
    "columns": null,
-   "bytes": 3593
+   "bytes": 3592
   },
   {
    "group": "Other",

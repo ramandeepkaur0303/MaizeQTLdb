@@ -1,5 +1,5 @@
 trait,trait_ontology,records,studies,observations_placed,meta_qtl,reason_if_none
-plant height,TO:0000207,11408,117,1036,272,
+plant height,TO:0000207,11299,114,1036,272,
 ear infructescence position,TO:0000683,9127,21,635,208,
 days to flowering trait,TO:0000344,6864,27,898,276,
 cd,,5804,3,39,1,
@@ -12,8 +12,8 @@ days to silk,TO:0000658,3644,21,600,180,
 ear to tassel distance,,3325,1,0,0,only 1 study has records for this trait
 Tassel length,,3267,16,586,181,
 node count,,3245,2,240,0,the studies do not map this trait to the same place
-leaf length,TO:0000135,3176,19,449,127,
-leaf width,TO:0000370,2817,23,465,128,
+leaf length,TO:0000135,3162,15,449,127,
+leaf width,TO:0000370,2782,19,465,128,
 Raffinose,,2667,2,31,0,the studies do not map this trait to the same place
 Anthesis-silking interval,TO:0000463,2264,42,421,120,
 cob diameter,TO:0000678,2148,12,363,92,
@@ -34,16 +34,16 @@ Average internode length (below ear),,1380,1,226,0,only 1 study has records for 
 ratio_root_IAA_mock,,1358,1,0,0,only 1 study has records for this trait
 B_1,,1334,1,0,0,only 1 study has records for this trait
 βcaro_B,,1322,1,90,0,only 1 study has records for this trait
-Thousand-grain weight,,1281,3,0,0,no record of this trait has a physical position
+Thousand-grain weight,,1260,1,0,0,only 1 study has records for this trait
 Nodes per plant,,1244,1,216,0,only 1 study has records for this trait
 ear length,TO:0000431,1238,35,169,31,
 kernel row number per ear,TO:0000687,1225,15,302,80,
-seed diameter,,1191,6,0,0,no record of this trait has a physical position
 Average internode length (whole plant),,1189,1,212,0,only 1 study has records for this trait
+seed diameter,,1170,5,0,0,no record of this trait has a physical position
 βcryp_A,,1156,1,90,0,only 1 study has records for this trait
 Level_1,,1148,1,0,0,only 1 study has records for this trait
 RDW,,1141,6,123,5,
-grain yield,,1116,37,29,0,the studies do not map this trait to the same place
+grain yield,,1109,36,29,0,the studies do not map this trait to the same place
 Nodes to ear,,1092,1,199,0,only 1 study has records for this trait
 Southern leaf blight,,1067,1,221,0,only 1 study has records for this trait
 RPR,,1065,3,49,1,
@@ -84,7 +84,6 @@ Lutein_A,,671,1,81,0,only 1 study has records for this trait
 ear diameter,TO:0000433,655,25,52,4,
 Photoperiod growing-degree days to anthesis,,655,1,158,0,only 1 study has records for this trait
 stem and flag leaf height,,651,1,0,0,only 1 study has records for this trait
-seed weight,TO:0000181,649,16,0,0,no record of this trait has a physical position
 ULL,,646,1,3,0,only 1 study has records for this trait
 Photoperiod Growing-degree days to silk,,632,1,141,0,only 1 study has records for this trait
 hundred kernel weight,,631,9,0,0,no record of this trait has a physical position
@@ -92,10 +91,9 @@ Upper Leaf Angle,,627,4,147,19,
 kernel weight,,619,15,0,0,no record of this trait has a physical position
 DTT,,617,10,94,5,
 Grain yield under water logging,,612,1,0,0,only 1 study has records for this trait
-leaf area,,608,14,0,0,no record of this trait has a physical position
 root tip number,,607,3,118,0,the studies do not map this trait to the same place
 AD.DHS,,604,1,0,0,only 1 study has records for this trait
-nitrate content,TO:0020094,587,2,96,0,the studies do not map this trait to the same place
+leaf area,,588,12,0,0,no record of this trait has a physical position
 βcryp_B,,587,1,65,0,only 1 study has records for this trait
 TRT,,585,1,119,0,only 1 study has records for this trait
 ATI,,579,1,0,0,only 1 study has records for this trait
@@ -105,13 +103,12 @@ Total amino acids,,564,1,127,0,only 1 study has records for this trait
 shoot dry weight,TO:0000552,543,17,85,3,
 CDR,,542,1,8,0,only 1 study has records for this trait
 DLL,,540,1,4,0,only 1 study has records for this trait
-Days to 50% flowering,,540,1,0,0,only 1 study has records for this trait
-glucose content,TO:0000300,538,4,106,1,
-harvest index,TO:0000128,534,7,0,0,no record of this trait has a physical position
-leaf number,TO:0000241,534,14,117,13,
+glucose content,TO:0000300,534,3,106,1,
 Crossings,,534,2,224,0,the studies do not map this trait to the same place
 PCA of metabolites: PC2,,532,1,120,0,only 1 study has records for this trait
-Phenothermal index for flower initiation,,522,1,0,0,only 1 study has records for this trait
+nitrate content,TO:0020094,528,1,96,0,only 1 study has records for this trait
+harvest index,TO:0000128,518,5,0,0,no record of this trait has a physical position
+leaf number,TO:0000241,518,13,117,13,
 quantum efficiency of photosystem II,,499,4,84,4,
 GCR,,497,1,8,0,only 1 study has records for this trait
 Mean_Root_Length_mock,,497,1,0,0,only 1 study has records for this trait
@@ -129,7 +126,6 @@ root volume,TO:0000233,432,11,128,10,
 TVA,,429,1,0,0,only 1 study has records for this trait
 D13 transcript abundance,,428,1,0,0,only 1 study has records for this trait
 days to tassel,TO:0000629,422,7,129,14,
-Phenothermal index for 50% flowering,,417,1,0,0,only 1 study has records for this trait
 GY.WW,,411,4,9,0,the studies do not map this trait to the same place
 TC,,410,2,21,0,the studies do not map this trait to the same place
 RF,,408,2,83,0,the studies do not map this trait to the same place
@@ -138,8 +134,6 @@ HKW,,403,10,129,2,
 Lutein_B,,399,1,48,0,only 1 study has records for this trait
 BC,,398,1,0,0,only 1 study has records for this trait
 TRL_SS,,396,1,0,0,only 1 study has records for this trait
-Specific leaf weight (g cm-2),,396,1,0,0,only 1 study has records for this trait
-Shell weight (g plant-1),,393,1,0,0,only 1 study has records for this trait
 AC α-Amyrin,,390,1,1,0,only 1 study has records for this trait
 EW,,378,10,4,0,the studies do not map this trait to the same place
 total biomass yield,,376,6,89,3,
@@ -151,34 +145,29 @@ Mean_Root_Length_IAA,,364,1,0,0,only 1 study has records for this trait
 Corn Earworm Resistance,,358,2,134,0,the studies do not map this trait to the same place
 Silking,,358,5,5,0,the studies do not map this trait to the same place
 R/S,,358,4,3,0,the studies do not map this trait to the same place
-Growing degree of days for Days to 50% flowering,,354,1,0,0,only 1 study has records for this trait
-Chlorophyll A,,352,2,97,0,the studies do not map this trait to the same place
 R_1,,352,1,0,0,only 1 study has records for this trait
 KNPR,,351,7,26,0,the studies do not map this trait to the same place
-Chlorophyll B,,347,2,95,0,the studies do not map this trait to the same place
+seed weight,TO:0000181,350,14,0,0,no record of this trait has a physical position
 number of root forks,,346,4,83,1,
+Chlorophyll A,,346,1,97,0,only 1 study has records for this trait
 days to germinate,TO:0006061,339,6,88,5,
+Chlorophyll B,,339,1,95,0,only 1 study has records for this trait
 AD,,338,6,46,6,
 root to shoot ratio,,337,10,83,2,
 Gray_2,,333,1,0,0,only 1 study has records for this trait
 TRL,,331,6,57,0,the studies do not map this trait to the same place
 CRN,,327,4,16,0,the studies do not map this trait to the same place
 Volume,,324,2,0,0,no record of this trait has a physical position
-gLTG5.2,,320,1,0,0,only 1 study has records for this trait
-protein content,TO:0000598,317,15,20,0,the studies do not map this trait to the same place
 B73 reference genome,,317,1,134,0,only 1 study has records for this trait
 HN_BAN,,312,1,0,0,only 1 study has records for this trait
 leaf area trait,TO:0000540,311,2,88,0,the studies do not map this trait to the same place
-Shelling percentage,,306,1,0,0,only 1 study has records for this trait
-Sound mature kernel percentage,,306,1,0,0,only 1 study has records for this trait
 Sucrose,,304,2,71,1,
-Canopy temperature (oC),,303,1,0,0,only 1 study has records for this trait
+protein content,TO:0000598,303,13,20,0,the studies do not map this trait to the same place
 TDW,,302,2,77,0,the studies do not map this trait to the same place
 EPH,,300,1,4,0,only 1 study has records for this trait
 GY.HS,,300,1,0,0,only 1 study has records for this trait
 CRA,,296,1,10,0,only 1 study has records for this trait
 RGB_1,,289,1,0,0,only 1 study has records for this trait
-Protein,,288,7,75,2,
 BCRY,,287,2,0,0,no record of this trait has a physical position
 lead SNPs,,287,1,0,0,only 1 study has records for this trait
 Crossings_PR,,283,1,163,0,only 1 study has records for this trait
@@ -187,10 +176,11 @@ LUT,,282,2,0,0,no record of this trait has a physical position
 Anthesis,,282,3,6,0,the studies do not map this trait to the same place
 grain yield trait,TO:0000396,281,15,103,6,
 ZEA,,280,3,12,0,the studies do not map this trait to the same place
+Protein,,279,6,75,2,
 SDW,,276,4,75,0,the studies do not map this trait to the same place
-root length,TO:0000227,271,16,62,3,
 Leaf number above ear,,269,5,35,0,the studies do not map this trait to the same place
 cob weight,TO:0000922,268,7,82,5,
+root length,TO:0000227,262,13,62,3,
 100-grain weight,TO:0000269,262,7,130,9,
 ear weight,TO:0000923,262,10,112,17,
 SBS30_20,,257,1,9,0,only 1 study has records for this trait
@@ -209,18 +199,14 @@ RSR,,227,1,69,0,only 1 study has records for this trait
 FF_TC,,225,1,86,0,only 1 study has records for this trait
 ASI.DS,,220,2,0,0,no record of this trait has a physical position
 the coefficients of variation of days to silking,,219,1,138,0,only 1 study has records for this trait
-salt tolerance,TO:0006001,216,5,44,0,the studies do not map this trait to the same place
-DF,,216,2,0,0,no record of this trait has a physical position
 PIP1;3,,215,1,41,0,only 1 study has records for this trait
 Glutamate,,214,1,43,0,only 1 study has records for this trait
 MF_TC,,210,1,84,0,only 1 study has records for this trait
 LNBE,,210,1,0,0,only 1 study has records for this trait
 Heat susceptibility index for grain yield,,210,1,0,0,only 1 study has records for this trait
 PCA of metabolites: PC1,,209,1,53,0,only 1 study has records for this trait
-Harvesting index,,207,1,0,0,only 1 study has records for this trait
 G_2,,207,1,0,0,only 1 study has records for this trait
 plant stature,,206,2,0,0,no record of this trait has a physical position
-Heading date,,205,3,0,0,no record of this trait has a physical position
 Biological yield,,204,1,0,0,only 1 study has records for this trait
 acid detergent fiber,,200,3,23,0,the studies do not map this trait to the same place
 ROV,,199,1,0,0,only 1 study has records for this trait
@@ -288,7 +274,6 @@ WE 56:0,,195,1,46,0,only 1 study has records for this trait
 Total WE,,195,1,34,0,only 1 study has records for this trait
 lead content trait,TO:0001047,193,2,55,0,the studies do not map this trait to the same place
 RIEplant_CP,,192,1,0,0,only 1 study has records for this trait
-Specific leaf area (cm2 g-1),,192,1,0,0,only 1 study has records for this trait
 maize flowering time,,191,1,47,0,only 1 study has records for this trait
 TRV,,191,1,66,0,only 1 study has records for this trait
 updated dataset,,191,1,98,0,only 1 study has records for this trait
@@ -296,13 +281,9 @@ lethal necrosis severity trait,,188,5,71,15,
 RBN,,188,1,0,0,only 1 study has records for this trait
 Zn,,187,2,22,1,
 EH_TC,,183,1,69,0,only 1 study has records for this trait
-Leaf dry weight (g plant-1),,183,1,0,0,only 1 study has records for this trait
-leaf angle,TO:0000206,180,8,53,1,
 above ear plant height,,180,4,54,0,the studies do not map this trait to the same place
 leaf senescence trait,TO:0000249,180,4,60,2,
 IVDMD,,179,3,0,0,no record of this trait has a physical position
-germination rate,TO:0000430,177,8,29,3,
-Yield,,177,9,0,0,no record of this trait has a physical position
 Cd_HN,,177,1,39,0,only 1 study has records for this trait
 grain moisture,,176,4,0,0,no record of this trait has a physical position
 DTS,,175,7,108,7,
@@ -312,7 +293,8 @@ maximum quantum efficiency of PSIs,,173,1,0,0,only 1 study has records for this 
 relative mesocotyl length,,172,2,41,0,the studies do not map this trait to the same place
 MPH.DTT,,170,1,0,0,only 1 study has records for this trait
 SUA,,169,2,0,0,no record of this trait has a physical position
-Oil,,166,9,13,0,the studies do not map this trait to the same place
+leaf angle,TO:0000206,168,7,53,1,
+Heading date,,168,1,0,0,only 1 study has records for this trait
 TT,,164,2,0,0,no record of this trait has a physical position
 EH,,164,14,68,9,
 kernel number per row,TO:0000938,163,6,68,4,
@@ -320,64 +302,55 @@ row number,,163,3,0,0,no record of this trait has a physical position
 Grain oil content,,161,4,50,22,
 BAN_BLUE,,160,1,0,0,only 1 study has records for this trait
 head smut severity trait,,159,6,49,4,
+Oil,,159,8,13,0,the studies do not map this trait to the same place
 GDY_TC,,157,1,60,0,only 1 study has records for this trait
 NVL,,157,1,47,0,only 1 study has records for this trait
 RPF,,156,1,0,0,only 1 study has records for this trait
-Tillers_Hvt,,156,1,0,0,only 1 study has records for this trait
-nodes_Hvt,,156,1,0,0,only 1 study has records for this trait
 KT,,155,5,8,0,the studies do not map this trait to the same place
 RT,,152,1,0,0,only 1 study has records for this trait
 GY.DHS,,152,1,0,0,only 1 study has records for this trait
-Area,,151,4,7,0,the studies do not map this trait to the same place
-Cu,,151,4,15,0,the studies do not map this trait to the same place
 the coefficients of variation of days to anthesis,,150,1,95,0,only 1 study has records for this trait
-gLTG4.1,,150,1,0,0,only 1 study has records for this trait
 RUE,,150,1,0,0,only 1 study has records for this trait
-Heat use efficiency,,150,1,0,0,only 1 study has records for this trait
 ΦPSII,,148,3,9,0,the studies do not map this trait to the same place
 Fusarium verticillioides seed rot resistance,,146,2,59,3,
+salt tolerance,TO:0006001,146,3,44,0,the studies do not map this trait to the same place
 MPH.PH,,146,1,0,0,only 1 study has records for this trait
-Total percentage of phenotypic variance explained,,144,1,0,0,only 1 study has records for this trait
+Area,,145,3,7,0,the studies do not map this trait to the same place
 RIE,,144,1,0,0,only 1 study has records for this trait
 stomatal conductance,TO:0000522,143,4,45,0,the studies do not map this trait to the same place
 22DRI_GY,,143,1,0,0,only 1 study has records for this trait
+Cu,,143,3,15,0,the studies do not map this trait to the same place
 HnDTA,,143,1,51,0,only 1 study has records for this trait
 chlorophyll content,TO:0000495,142,4,30,0,the studies do not map this trait to the same place
 cadmium accumulation,,140,2,19,0,the studies do not map this trait to the same place
 cold tolerance-related traits,,140,1,0,0,only 1 study has records for this trait
-TotBrchs_Hvt,,138,1,0,0,only 1 study has records for this trait
 AD.HS,,138,1,0,0,only 1 study has records for this trait
-Pod weight (g plant-1),,138,1,0,0,only 1 study has records for this trait
-grain width,TO:0000975,137,10,35,1,
-grain length,TO:0000734,136,11,47,1,
-Length,,136,4,2,0,the studies do not map this trait to the same place
 PH_final_TC,,135,1,57,0,only 1 study has records for this trait
 TBN,,135,6,68,4,
 R_2; RGB_2,,135,1,0,0,only 1 study has records for this trait
 DIA,,135,1,0,0,only 1 study has records for this trait
 RATIO,,134,1,0,0,only 1 study has records for this trait
 mercury accumulation,,133,2,57,0,the studies do not map this trait to the same place
+Length,,133,3,2,0,the studies do not map this trait to the same place
 root biomass,,132,2,40,0,the studies do not map this trait to the same place
 Node number below ear,,132,2,48,0,the studies do not map this trait to the same place
-Height_FLW,,132,1,0,0,only 1 study has records for this trait
 ASI.DHS,,132,1,0,0,only 1 study has records for this trait
 Days to 50% anthesis under heat stress,,132,1,0,0,only 1 study has records for this trait
 Common-3,,132,1,0,0,only 1 study has records for this trait
 SPAD,,131,2,0,0,no record of this trait has a physical position
-PC1,,129,4,0,0,no record of this trait has a physical position
 relative grain weight,,128,2,47,0,the studies do not map this trait to the same place
-Biomass_Hvt,,126,1,0,0,only 1 study has records for this trait
 Biomass,,126,1,0,0,only 1 study has records for this trait
-Number of secondary branches,,126,1,0,0,only 1 study has records for this trait
 PIP2;5,,126,1,28,0,only 1 study has records for this trait
 days to flower,,124,5,0,0,no record of this trait has a physical position
 area under the disease progress curve,,124,4,0,0,no record of this trait has a physical position
 KDR25,,124,2,0,0,no record of this trait has a physical position
 ASI,,124,9,81,5,
 ear number,,122,8,0,0,no record of this trait has a physical position
+grain length,TO:0000734,122,9,47,1,
 Number of Seminal Root,,122,3,49,0,the studies do not map this trait to the same place
 TNR,,122,2,9,0,the studies do not map this trait to the same place
 Root Biomass_INDEX,,122,1,0,0,only 1 study has records for this trait
+grain width,TO:0000975,121,8,35,1,
 ASI_LP,,121,1,64,0,only 1 study has records for this trait
 WC,,121,2,66,0,the studies do not map this trait to the same place
 leaf total number,,120,1,0,0,only 1 study has records for this trait
@@ -390,7 +363,7 @@ Grain zinc & iron content,,118,1,0,0,only 1 study has records for this trait
 HL,,118,3,0,0,no record of this trait has a physical position
 neutral detergent fiber,,117,3,12,0,the studies do not map this trait to the same place
 LR_LP,,117,1,38,0,only 1 study has records for this trait
-Seed weight (g plant-1),,117,1,0,0,only 1 study has records for this trait
+PC1,,116,3,0,0,no record of this trait has a physical position
 ASI.WW,,116,3,0,0,no record of this trait has a physical position
 MPH.EW,,115,1,0,0,only 1 study has records for this trait
 transpiration rate,TO:0001018,114,2,48,0,the studies do not map this trait to the same place
@@ -402,58 +375,50 @@ KDR30,,114,2,0,0,no record of this trait has a physical position
 totalT,,113,1,0,0,only 1 study has records for this trait
 Number of aerial roots per node,,112,1,0,0,only 1 study has records for this trait
 fusarium ear rot severity trait,,111,6,46,2,
+yield,,111,7,0,0,no record of this trait has a physical position
 KMC30,,111,1,0,0,only 1 study has records for this trait
-Days to flower initiation,,111,1,0,0,only 1 study has records for this trait
-Stem dry weight (g plant-1),,111,1,0,0,only 1 study has records for this trait
-water use efficiency,TO:0001017,109,3,42,0,the studies do not map this trait to the same place
 seedling vigor trait,,109,4,48,1,
 days to pollination,,109,4,0,0,no record of this trait has a physical position
 B_2,,109,1,0,0,only 1 study has records for this trait
 oil content,,108,3,0,0,no record of this trait has a physical position
 Biomass (vhist1),,108,1,0,0,only 1 study has records for this trait
-Axb_Hvt,,108,1,0,0,only 1 study has records for this trait
 Protein Quality,,107,1,0,0,only 1 study has records for this trait
 Ear leaf length,,106,2,0,0,no record of this trait has a physical position
 KMC40,,106,1,0,0,only 1 study has records for this trait
 KMC15,,106,1,0,0,only 1 study has records for this trait
 kernel weight per ear,TO:0000935,104,3,40,0,the studies do not map this trait to the same place
+water use efficiency,TO:0001017,104,2,42,0,the studies do not map this trait to the same place
 flowering time,,104,3,23,0,the studies do not map this trait to the same place
 LF_BAN,,104,1,0,0,only 1 study has records for this trait
 Biomass (vhist2),,102,1,0,0,only 1 study has records for this trait
-Height_Hvt,,102,1,0,0,only 1 study has records for this trait
 max_Height,,102,1,0,0,only 1 study has records for this trait
 KDR15,,102,2,1,0,the studies do not map this trait to the same place
 KMC25,,102,1,0,0,only 1 study has records for this trait
 Leaf firing,,102,1,0,0,only 1 study has records for this trait
-SPAD chlorophyll meter reading,,102,1,0,0,only 1 study has records for this trait
 Axis,,101,4,4,0,the studies do not map this trait to the same place
 MLN-DS,,101,2,0,0,no record of this trait has a physical position
 culm diameter,,100,7,0,0,no record of this trait has a physical position
 Total Kernel Volume,,99,2,31,0,the studies do not map this trait to the same place
-YDSD,,99,1,0,0,only 1 study has records for this trait
 KMC10,,99,1,0,0,only 1 study has records for this trait
 ED,,99,11,15,1,
 HN,,98,4,0,0,no record of this trait has a physical position
 TRSA,,98,1,46,0,only 1 study has records for this trait
-PC3,,97,3,0,0,no record of this trait has a physical position
 Single environment GWAS,,97,1,54,0,only 1 study has records for this trait
 Density S6,,96,1,0,0,only 1 study has records for this trait
 CEL,,96,2,0,0,no record of this trait has a physical position
-Tillers_FLW,,96,1,0,0,only 1 study has records for this trait
-Till1Hgt_Hvt,,96,1,0,0,only 1 study has records for this trait
-BGR,,96,1,0,0,only 1 study has records for this trait
 Days to female flowering,,96,1,0,0,only 1 study has records for this trait
 "Grain yield under heat stress, Grain yield under water logging stress",,96,1,0,0,only 1 study has records for this trait
 popping expansion volume,TO:0000635,95,3,29,0,the studies do not map this trait to the same place
 metabolizable energy,,94,1,42,0,only 1 study has records for this trait
 DTP,,94,2,80,1,
 Shoot length,,93,4,27,0,the studies do not map this trait to the same place
-fiber elongation,,93,3,0,0,no record of this trait has a physical position
 PH_V6_LP,,93,1,38,0,only 1 study has records for this trait
 KDR20,,93,2,0,0,no record of this trait has a physical position
 abscisic acid concentration,TO:0000478,92,4,0,0,no record of this trait has a physical position
+PC3,,92,2,0,0,no record of this trait has a physical position
 KMC35,,92,1,0,0,only 1 study has records for this trait
 TL,,92,3,5,0,the studies do not map this trait to the same place
+fiber elongation,,91,2,0,0,no record of this trait has a physical position
 Val/BCAA,,91,1,36,0,only 1 study has records for this trait
 GY,,91,6,68,4,
 leaf number below ear,,90,3,37,0,the studies do not map this trait to the same place
@@ -473,13 +438,11 @@ Kernel Depth,,84,2,26,0,the studies do not map this trait to the same place
 AvgDensity,,84,1,0,0,only 1 study has records for this trait
 Convexhull (vhist11),,84,1,0,0,only 1 study has records for this trait
 22DS_GY,,84,1,0,0,only 1 study has records for this trait
-TotBrchs_FLW,,84,1,0,0,only 1 study has records for this trait
 zinc content,,84,2,0,0,no record of this trait has a physical position
 KDR40,,84,2,0,0,no record of this trait has a physical position
 KMC20,,84,1,0,0,only 1 study has records for this trait
 leaf firing and plant death,,84,1,0,0,only 1 study has records for this trait
 Surface Area,,83,4,22,0,the studies do not map this trait to the same place
-fruit length,TO:0002626,83,3,27,0,the studies do not map this trait to the same place
 GE,,83,2,0,0,no record of this trait has a physical position
 23DRI_GY,,83,1,0,0,only 1 study has records for this trait
 specific root length,,83,3,0,0,no record of this trait has a physical position
@@ -487,10 +450,7 @@ EASP,,82,2,26,0,the studies do not map this trait to the same place
 seminal root number,,82,4,0,0,no record of this trait has a physical position
 northern corn leaf blight,,81,6,27,1,
 arsenic accumulation,,81,2,27,0,the studies do not map this trait to the same place
-CI,,81,2,0,0,no record of this trait has a physical position
 Leu/BCAA,,81,1,37,0,only 1 study has records for this trait
-grain size,TO:0000397,80,3,6,0,the studies do not map this trait to the same place
-DPM,,80,1,0,0,only 1 study has records for this trait
 GY.DS,,80,2,0,0,no record of this trait has a physical position
 relative shoot length,,79,2,25,0,the studies do not map this trait to the same place
 leaf elongation rate,TO:0000360,78,2,0,0,no record of this trait has a physical position
@@ -498,11 +458,11 @@ Convexhull (vhist10),,78,1,0,0,only 1 study has records for this trait
 Convexhull (vhist7),,78,1,0,0,only 1 study has records for this trait
 LOV,,78,1,0,0,only 1 study has records for this trait
 NupE,,78,1,0,0,only 1 study has records for this trait
-Height_Veg,,78,1,0,0,only 1 study has records for this trait
+CI,,78,1,0,0,only 1 study has records for this trait
 shank length,,77,2,19,0,the studies do not map this trait to the same place
+grain size,TO:0000397,77,2,6,0,the studies do not map this trait to the same place
 Perimeter,,77,1,0,0,only 1 study has records for this trait
 Common-5,,77,1,0,0,only 1 study has records for this trait
-TP,,76,2,0,0,no record of this trait has a physical position
 RDW/SDW,,76,1,0,0,only 1 study has records for this trait
 NHI,,75,1,0,0,only 1 study has records for this trait
 NutE,,75,1,0,0,only 1 study has records for this trait
@@ -511,6 +471,7 @@ Alpha tocopherol content,,74,2,11,0,the studies do not map this trait to the sam
 leaf chlorophyll content,TO:0012002,74,1,32,0,only 1 study has records for this trait
 Kernels,,74,1,0,0,only 1 study has records for this trait
 example,,74,4,68,3,
+TP,,74,1,0,0,only 1 study has records for this trait
 PHT,,74,1,56,0,only 1 study has records for this trait
 Tar Spot Complex Resistance,,73,4,11,1,
 streak virus incidence,,73,2,31,0,the studies do not map this trait to the same place
@@ -523,10 +484,8 @@ Kuromanin,,72,1,0,0,only 1 study has records for this trait
 Peonidin,,72,1,0,0,only 1 study has records for this trait
 Convexhull (vhist2),,72,1,0,0,only 1 study has records for this trait
 Density T6,,72,1,0,0,only 1 study has records for this trait
-drought tolerance,TO:0000276,72,4,0,0,no record of this trait has a physical position
 23DS_ASI,,72,1,0,0,only 1 study has records for this trait
 23DRI_PH,,72,1,0,0,only 1 study has records for this trait
-Axb_FLW,,72,1,0,0,only 1 study has records for this trait
 Days to male flowering,,72,1,0,0,only 1 study has records for this trait
 Grain yield under heat stress,,72,1,0,0,only 1 study has records for this trait
 sucrose content,TO:0000328,71,7,8,0,the studies do not map this trait to the same place
@@ -540,16 +499,15 @@ rank number per ear,TO:0000941,69,2,22,0,the studies do not map this trait to th
 gray leaf spot severity trait,,69,4,30,1,
 Striga count,,69,4,17,0,the studies do not map this trait to the same place
 KNR,,69,6,13,0,the studies do not map this trait to the same place
-PHI,,69,2,0,0,no record of this trait has a physical position
 Ni,,69,3,17,0,the studies do not map this trait to the same place
 TID,,69,1,44,0,only 1 study has records for this trait
 Common-4,,69,1,0,0,only 1 study has records for this trait
 phosphorus sensitivity,,68,3,0,0,no record of this trait has a physical position
+germination rate,TO:0000430,68,6,29,3,
 CRL,,68,2,0,0,no record of this trait has a physical position
 Additional file 1,,68,1,0,0,only 1 study has records for this trait
 pollen fertility,TO:0000421,67,3,11,0,the studies do not map this trait to the same place
 Caffeic acid,,67,1,0,0,only 1 study has records for this trait
-PC2,,67,3,0,0,no record of this trait has a physical position
 relative anthesis silking interval,,66,3,25,0,the studies do not map this trait to the same place
 alpha to gamma tocopherol ratio,,66,2,14,0,the studies do not map this trait to the same place
 AvgEdgeLength,,66,1,0,0,only 1 study has records for this trait
@@ -557,14 +515,13 @@ Biomass (vhist3),,66,1,0,0,only 1 study has records for this trait
 Biomass (vhist5),,66,1,0,0,only 1 study has records for this trait
 22DS_ASI,,66,1,0,0,only 1 study has records for this trait
 23DS_PH,,66,1,0,0,only 1 study has records for this trait
+drought tolerance,TO:0000276,66,3,0,0,no record of this trait has a physical position
 ZmYield-2015,,66,1,0,0,only 1 study has records for this trait
 "Days to 50% anthesis under heat stress, Leaf firing",,66,1,0,0,only 1 study has records for this trait
 CUPR,,66,1,0,0,only 1 study has records for this trait
-yield-related traits,,66,2,0,0,no record of this trait has a physical position
 Husk tightness,,65,2,24,0,the studies do not map this trait to the same place
 Number of nodes with aerial roots,,65,1,0,0,only 1 study has records for this trait
 PT,,65,3,3,0,the studies do not map this trait to the same place
-PC4,,65,2,0,0,no record of this trait has a physical position
 2022WW,,64,1,0,0,only 1 study has records for this trait
 DS,,64,3,3,0,the studies do not map this trait to the same place
 Pro,,64,3,11,0,the studies do not map this trait to the same place
@@ -574,8 +531,9 @@ tip barren length,,63,1,27,0,only 1 study has records for this trait
 KNPE,,63,2,0,0,no record of this trait has a physical position
 Asx/Total,,63,1,13,0,only 1 study has records for this trait
 Val/Total,,63,1,17,0,only 1 study has records for this trait
-Growing degree of days for flower initiation,,63,1,0,0,only 1 study has records for this trait
+yield-related traits,,63,1,0,0,only 1 study has records for this trait
 F0,,63,1,20,0,only 1 study has records for this trait
+fruit length,TO:0002626,62,1,27,0,only 1 study has records for this trait
 201DS,,62,1,0,0,only 1 study has records for this trait
 lint percentage,,62,1,32,0,only 1 study has records for this trait
 PRL,,61,5,0,0,no record of this trait has a physical position
@@ -583,9 +541,6 @@ kernel number,,61,2,0,0,no record of this trait has a physical position
 seminal root length,TO:0000586,60,2,17,0,the studies do not map this trait to the same place
 MedR,,60,1,0,0,only 1 study has records for this trait
 22WW_PH,,60,1,0,0,only 1 study has records for this trait
-DM,,60,1,0,0,only 1 study has records for this trait
-EP,,60,1,0,0,only 1 study has records for this trait
-SPL,,60,1,0,0,only 1 study has records for this trait
 SENES,,60,1,0,0,only 1 study has records for this trait
 LES,,60,1,0,0,only 1 study has records for this trait
 HTR,,60,1,0,0,only 1 study has records for this trait
@@ -604,7 +559,6 @@ flowering-time traits,,57,1,19,0,only 1 study has records for this trait
 lutein content,TO:0002701,56,2,17,0,the studies do not map this trait to the same place
 average grain weight,TO:0000589,56,3,18,0,the studies do not map this trait to the same place
 date,,56,1,0,0,only 1 study has records for this trait
-height,,56,2,0,0,no record of this trait has a physical position
 Asx/ATT,,56,1,22,0,only 1 study has records for this trait
 Bract,,56,1,3,0,only 1 study has records for this trait
 Number of Seminal Root_INDEX,,56,1,0,0,only 1 study has records for this trait
@@ -612,7 +566,6 @@ iron concentration,TO:0006049,55,2,27,0,the studies do not map this trait to the
 leaf flecking,,55,2,21,0,the studies do not map this trait to the same place
 DA,,55,2,0,0,no record of this trait has a physical position
 Gly/ST,,55,1,5,0,only 1 study has records for this trait
-DMI_BLUP,,55,1,0,0,only 1 study has records for this trait
 nodal root number,,54,1,6,0,only 1 study has records for this trait
 haploid male fertility,,54,4,19,1,
 beta-carotene content,TO:0002695,54,6,14,3,
@@ -621,9 +574,9 @@ Biomass (vhist6),,54,1,0,0,only 1 study has records for this trait
 Convexhull (vhist12),,54,1,0,0,only 1 study has records for this trait
 Convexhull (vhist15),,54,1,0,0,only 1 study has records for this trait
 3D_PC2,,54,1,0,0,only 1 study has records for this trait
+height,,54,1,0,0,only 1 study has records for this trait
 23DRI_ASI,,54,1,0,0,only 1 study has records for this trait
 23WW_ASI,,54,1,0,0,only 1 study has records for this trait
-PP,,54,1,0,0,only 1 study has records for this trait
 CYL,,54,1,0,0,only 1 study has records for this trait
 Bracts,,54,1,0,0,only 1 study has records for this trait
 ZCN8 leaf 7,,54,1,0,0,only 1 study has records for this trait
@@ -676,16 +629,14 @@ XX2019,,48,1,0,0,only 1 study has records for this trait
 22WW_ASI,,48,1,0,0,only 1 study has records for this trait
 22DRI_PH,,48,1,0,0,only 1 study has records for this trait
 HC,,48,1,0,0,only 1 study has records for this trait
+PC2,,48,2,0,0,no record of this trait has a physical position
 Ile,,48,1,3,0,only 1 study has records for this trait
-Awns,,48,1,0,0,only 1 study has records for this trait
 ZmYield-2016,,48,1,0,0,only 1 study has records for this trait
 IVOMD,,48,1,0,0,only 1 study has records for this trait
-100-seed weight (g),,48,1,0,0,only 1 study has records for this trait
-Relative water content,,47,3,1,0,the studies do not map this trait to the same place
-tiller number,TO:0000346,47,4,23,0,the studies do not map this trait to the same place
 RPR3,,47,2,8,0,the studies do not map this trait to the same place
 Glx,,47,1,2,0,only 1 study has records for this trait
 Zn_HN,,47,1,30,0,only 1 study has records for this trait
+PC4,,47,1,0,0,only 1 study has records for this trait
 Rank number,,47,1,0,0,only 1 study has records for this trait
 leaf angle-related traits,,47,1,0,0,only 1 study has records for this trait
 senescence traits,,47,1,41,0,only 1 study has records for this trait
@@ -706,11 +657,9 @@ lignin content,TO:0000731,45,2,20,0,the studies do not map this trait to the sam
 hemicellulose content,,45,2,21,0,the studies do not map this trait to the same place
 Ear height/plant height ratio,,45,1,0,0,only 1 study has records for this trait
 Disease severity,,45,2,4,0,the studies do not map this trait to the same place
-Width,,45,2,0,0,no record of this trait has a physical position
 Arg/Total,,45,1,10,0,only 1 study has records for this trait
 Glx/Total,,45,1,14,0,only 1 study has records for this trait
 Total,,45,1,5,0,only 1 study has records for this trait
-DPB_19YC6,,45,1,0,0,only 1 study has records for this trait
 a highly statistically significant effect,,45,1,0,0,only 1 study has records for this trait
 KMC,,45,1,0,0,only 1 study has records for this trait
 Weight,,45,1,0,0,only 1 study has records for this trait
@@ -725,6 +674,7 @@ RPR4,,44,1,0,0,only 1 study has records for this trait
 GW,,44,4,26,0,the studies do not map this trait to the same place
 STI,,44,1,0,0,only 1 study has records for this trait
 shoot fresh weight,TO:0000571,43,5,13,0,the studies do not map this trait to the same place
+tiller number,TO:0000346,43,3,23,0,the studies do not map this trait to the same place
 Tyr,,43,1,3,0,only 1 study has records for this trait
 MLN-late,,43,1,6,0,only 1 study has records for this trait
 Asparagine,,43,2,25,0,the studies do not map this trait to the same place
@@ -738,14 +688,10 @@ resistance to stalk tunneling by Mediterranean corn borer,,42,1,19,0,only 1 stud
 E1,,42,1,0,0,only 1 study has records for this trait
 NEnergy,,42,1,0,0,only 1 study has records for this trait
 LA/LL,,42,1,0,0,only 1 study has records for this trait
-SDPD,,42,1,0,0,only 1 study has records for this trait
 XC2020,,42,1,0,0,only 1 study has records for this trait
 22DS_PH,,42,1,0,0,only 1 study has records for this trait
 23WW_PH,,42,1,0,0,only 1 study has records for this trait
-PLA,,42,1,0,0,only 1 study has records for this trait
-SP,,42,1,0,0,only 1 study has records for this trait
 GNC,,42,1,0,0,only 1 study has records for this trait
-Tillers_Veg,,42,1,0,0,only 1 study has records for this trait
 RRS,,42,2,2,0,the studies do not map this trait to the same place
 Met/Total,,42,1,7,0,only 1 study has records for this trait
 Thr/Total,,42,1,2,0,only 1 study has records for this trait
@@ -773,10 +719,6 @@ E2,,40,1,0,0,only 1 study has records for this trait
 ASI_TC,,40,1,14,0,only 1 study has records for this trait
 Cys/Total,,40,1,5,0,only 1 study has records for this trait
 PT/Total,,40,1,5,0,only 1 study has records for this trait
-DMI_19YC7,,40,1,0,0,only 1 study has records for this trait
-DPB_BLUP,,40,1,0,0,only 1 study has records for this trait
-DPB_19DT,,40,1,0,0,only 1 study has records for this trait
-DSF_19YC6,,40,1,0,0,only 1 study has records for this trait
 root weight,TO:0000279,39,2,12,0,the studies do not map this trait to the same place
 rough dwarf disease resistance,,39,2,12,0,the studies do not map this trait to the same place
 phaseic acid content,,39,2,16,0,the studies do not map this trait to the same place
@@ -785,8 +727,6 @@ fat and essential oil content,,39,2,13,0,the studies do not map this trait to th
 EH/PH,,39,2,17,0,the studies do not map this trait to the same place
 SBS30_40,,39,1,12,0,only 1 study has records for this trait
 Ser/ST,,39,1,4,0,only 1 study has records for this trait
-Pod to flower ratio,,39,1,0,0,only 1 study has records for this trait
-Number of primary branches,,39,1,0,0,only 1 study has records for this trait
 Pythium aristosporum stalk rot,,39,1,22,0,only 1 study has records for this trait
 Compactness,,39,1,0,0,only 1 study has records for this trait
 PC6,,39,1,0,0,only 1 study has records for this trait
@@ -795,13 +735,10 @@ leaf necrosis,TO:0000652,38,2,12,0,the studies do not map this trait to the same
 drought susceptibility index,TO:0000155,38,1,19,0,only 1 study has records for this trait
 relative hundred grain weight,,38,2,16,0,the studies do not map this trait to the same place
 multi_env_BLUP,,38,1,0,0,only 1 study has records for this trait
-Ash,,38,3,0,0,no record of this trait has a physical position
 Protein As Is,,38,1,0,0,only 1 study has records for this trait
 2023WW,,38,1,0,0,only 1 study has records for this trait
 Roundness,,38,1,0,0,only 1 study has records for this trait
 Met,,38,1,7,0,only 1 study has records for this trait
-GYD,,38,2,0,0,no record of this trait has a physical position
-Tolerance.to.salt.stress,,38,1,0,0,only 1 study has records for this trait
 LA(F2:3),,38,1,15,0,only 1 study has records for this trait
 kernel protein content,,38,2,27,0,the studies do not map this trait to the same place
 "PH, EH",,37,2,0,0,no record of this trait has a physical position
@@ -841,24 +778,15 @@ grain upper surface shape trait,,35,3,15,0,the studies do not map this trait to 
 floury to vitreous ratio,,35,2,13,0,the studies do not map this trait to the same place
 flotation index,,35,2,15,0,the studies do not map this trait to the same place
 SD3,,35,2,1,0,the studies do not map this trait to the same place
-Panicle_length,,35,1,0,0,only 1 study has records for this trait
 -,,35,3,0,0,no record of this trait has a physical position
 HGW,,35,1,2,0,only 1 study has records for this trait
-PC5,,35,2,0,0,no record of this trait has a physical position
-DF_BLUP,,35,1,0,0,only 1 study has records for this trait
-DF_19YC6,,35,1,0,0,only 1 study has records for this trait
-DMI_19YC6,,35,1,0,0,only 1 study has records for this trait
-DPB_18YC,,35,1,0,0,only 1 study has records for this trait
-DSF_19DT,,35,1,0,0,only 1 study has records for this trait
-DSF_19JP,,35,1,0,0,only 1 study has records for this trait
 LW2,,35,3,29,1,
 MRDD resistance,,35,1,0,0,only 1 study has records for this trait
 Visual,,35,1,10,0,only 1 study has records for this trait
 maysin content,TO:0000690,34,2,0,0,no record of this trait has a physical position
 cellulose content,TO:0000993,34,1,15,0,only 1 study has records for this trait
 ear infructescence number,TO:0000443,34,3,13,0,the studies do not map this trait to the same place
-TR,,34,3,1,0,the studies do not map this trait to the same place
-RCC,,34,1,0,0,only 1 study has records for this trait
+Width,,34,1,0,0,only 1 study has records for this trait
 Lys/ATT,,34,1,9,0,only 1 study has records for this trait
 YP,,34,1,0,0,only 1 study has records for this trait
 Cd; Cd_HN,,34,1,8,0,only 1 study has records for this trait
@@ -869,10 +797,11 @@ WSPH,,34,1,0,0,only 1 study has records for this trait
 Transpiration efficiency,,33,2,16,0,the studies do not map this trait to the same place
 leaf orientation value,,33,2,11,0,the studies do not map this trait to the same place
 Relative germination index,,33,4,12,0,the studies do not map this trait to the same place
+Ash,,33,2,0,0,no record of this trait has a physical position
 Wt50k,,33,1,0,0,only 1 study has records for this trait
 His/Total,,33,1,6,0,only 1 study has records for this trait
 FeSc,,33,1,1,0,only 1 study has records for this trait
-Pod yield per plant,,33,1,0,0,only 1 study has records for this trait
+PC5,,33,1,0,0,only 1 study has records for this trait
 LS_LP,,33,1,24,0,only 1 study has records for this trait
 hexose content,TO:0000307,32,2,0,0,no record of this trait has a physical position
 Husk number,,32,4,13,2,
@@ -890,8 +819,6 @@ relative germination rate,,31,5,12,0,the studies do not map this trait to the sa
 beta-carotene to beta-cryptoxanthin and zeaxanthin ratio,,31,2,9,0,the studies do not map this trait to the same place
 root weight to shoot weight ratio,,31,2,11,0,the studies do not map this trait to the same place
 FF,,31,3,7,0,the studies do not map this trait to the same place
-GEBV-PH,,31,1,0,0,only 1 study has records for this trait
-PDPL,,31,1,0,0,only 1 study has records for this trait
 days to heading,TO:0000137,31,2,0,0,no record of this trait has a physical position
 BCAA,,31,1,1,0,only 1 study has records for this trait
 GT/Total,,31,1,7,0,only 1 study has records for this trait
@@ -919,20 +846,13 @@ STGC,,30,1,11,0,only 1 study has records for this trait
 214767691-214836284,,30,1,0,0,only 1 study has records for this trait
 ZZ2020,,30,1,0,0,only 1 study has records for this trait
 Thr/ATT,,30,1,5,0,only 1 study has records for this trait
-pericarp color,TO:0000707,30,1,0,0,only 1 study has records for this trait
 Leaf bloching,,30,1,0,0,only 1 study has records for this trait
 SD4,,30,1,0,0,only 1 study has records for this trait
 NSVB_20YY,,30,1,2,0,only 1 study has records for this trait
 HnLA,,30,1,9,0,only 1 study has records for this trait
-DF_18YC,,30,1,0,0,only 1 study has records for this trait
-DMI_18YC,,30,1,0,0,only 1 study has records for this trait
-DPB_18JP,,30,1,0,0,only 1 study has records for this trait
-DPB_19JP,,30,1,0,0,only 1 study has records for this trait
-Total haulm weight (g plant-1),,30,1,0,0,only 1 study has records for this trait
 PH_BLUE,,30,1,0,0,only 1 study has records for this trait
 n1356,,30,1,0,0,only 1 study has records for this trait
 TBARS,,30,1,11,0,only 1 study has records for this trait
-REC,,29,5,0,0,no record of this trait has a physical position
 Shoot water content,,29,2,10,0,the studies do not map this trait to the same place
 SPH,,29,2,0,0,no record of this trait has a physical position
 RA,,29,2,13,0,the studies do not map this trait to the same place
@@ -950,6 +870,7 @@ anther culturability,TO:0000425,28,2,0,0,no record of this trait has a physical 
 ear circumference,TO:0000681,28,1,0,0,only 1 study has records for this trait
 starch yield,TO:0000697,28,1,0,0,only 1 study has records for this trait
 Striga damage rate,,28,3,12,0,the studies do not map this trait to the same place
+TR,,28,2,1,0,the studies do not map this trait to the same place
 LBNIPP,,28,1,0,0,only 1 study has records for this trait
 Spindle length of tassel,,28,1,0,0,only 1 study has records for this trait
 Tryptophan,,28,2,15,0,the studies do not map this trait to the same place
@@ -965,7 +886,6 @@ AWP1.NARC.2018.D1,,28,1,0,0,only 1 study has records for this trait
 SD2,,28,1,0,0,only 1 study has records for this trait
 CL,,28,1,0,0,only 1 study has records for this trait
 LS,,28,1,0,0,only 1 study has records for this trait
-Leaf shape (LS),,28,1,0,0,only 1 study has records for this trait
 NLB resistance,,28,1,0,0,only 1 study has records for this trait
 maize ear height,,28,1,27,0,only 1 study has records for this trait
 WSKWEI,,28,1,0,0,only 1 study has records for this trait
@@ -1011,13 +931,6 @@ Met/ATT,,25,1,9,0,only 1 study has records for this trait
 TV,,25,3,0,0,no record of this trait has a physical position
 plant aspect,TO:0000737,25,1,10,0,only 1 study has records for this trait
 HnLB,,25,1,8,0,only 1 study has records for this trait
-DF_18JP,,25,1,0,0,only 1 study has records for this trait
-DF_19DT,,25,1,0,0,only 1 study has records for this trait
-DF_19YC7,,25,1,0,0,only 1 study has records for this trait
-DMI_19DT,,25,1,0,0,only 1 study has records for this trait
-DPB_19YC7,,25,1,0,0,only 1 study has records for this trait
-DSF_BLUP,,25,1,0,0,only 1 study has records for this trait
-DSF_18YC,,25,1,0,0,only 1 study has records for this trait
 SP3,,25,3,0,0,no record of this trait has a physical position
 LAr2,,25,2,22,0,the studies do not map this trait to the same place
 Pericarp Thickness Identified,,25,1,13,0,only 1 study has records for this trait
@@ -1028,7 +941,6 @@ MLN AUDPC value,,25,1,0,0,only 1 study has records for this trait
 reducing sugar content,TO:0000318,24,2,0,0,no record of this trait has a physical position
 water content of shoots and leaves,,24,2,9,0,the studies do not map this trait to the same place
 pollen shedding,,24,2,4,0,the studies do not map this trait to the same place
-grain protein content,TO:0001136,24,2,0,0,no record of this trait has a physical position
 SRUE,,24,1,0,0,only 1 study has records for this trait
 WMSR,,24,1,0,0,only 1 study has records for this trait
 Biomass (vhist10),,24,1,0,0,only 1 study has records for this trait
@@ -1038,28 +950,22 @@ Ankom Crude Fiber,,24,1,0,0,only 1 study has records for this trait
 LA/LW,,24,1,0,0,only 1 study has records for this trait
 18799251-18900273,,24,1,0,0,only 1 study has records for this trait
 ZZ2019,,24,1,0,0,only 1 study has records for this trait
-P100,,24,1,0,0,only 1 study has records for this trait
 Grain yield (GY),,24,1,0,0,only 1 study has records for this trait
 "The traits include CBR (callus browning rate), CDR (callus differentiating rate), CPN (callus plantlet number), CRR (cal",,24,1,0,0,only 1 study has records for this trait
-Panicle compactness and shape,,24,1,0,0,only 1 study has records for this trait
-OsRCA-2016,,24,1,0,0,only 1 study has records for this trait
 Primary Root Length_INDEX,,24,1,0,0,only 1 study has records for this trait
 DFA 5–5,,24,3,16,8,
 Heat susceptibility index for leaf scorching,,24,1,0,0,only 1 study has records for this trait
 Days to 50% anthesis under drought stress,,24,1,0,0,only 1 study has records for this trait
 RFR,,24,1,0,0,only 1 study has records for this trait
-Salt.germination...ic.50..valu,,24,1,0,0,only 1 study has records for this trait
 HnDTS,,24,1,7,0,only 1 study has records for this trait
 LA1,,24,1,0,0,only 1 study has records for this trait
-Days to 50% flowering (DF),,24,1,0,0,only 1 study has records for this trait
 four subpopulations GWAS result QTL result,,24,1,24,0,only 1 study has records for this trait
 LW3,,24,2,20,1,
 resistance to southern corn leaf blight,,24,1,23,0,only 1 study has records for this trait
 DMY,,24,2,0,0,no record of this trait has a physical position
 15 traits evaluated,,24,1,24,0,only 1 study has records for this trait
 resistance to Anthracnose stalk rot and leaf blight caused,,24,1,0,0,only 1 study has records for this trait
-germination percentage,,23,2,0,0,no record of this trait has a physical position
-Flower: fragrance,,23,1,0,0,only 1 study has records for this trait
+REC,,23,4,0,0,no record of this trait has a physical position
 EX,,23,2,1,0,the studies do not map this trait to the same place
 PR,,23,2,7,0,the studies do not map this trait to the same place
 TGWP,,23,2,1,0,the studies do not map this trait to the same place
@@ -1077,6 +983,7 @@ GLS DS,,22,2,0,0,no record of this trait has a physical position
 relative shoot dry weight,,22,4,8,0,the studies do not map this trait to the same place
 beta-xanthophyll to alpha-xanthophyll ratio,,22,2,2,0,the studies do not map this trait to the same place
 TB,,22,2,6,0,the studies do not map this trait to the same place
+germination percentage,,22,1,0,0,only 1 study has records for this trait
 EW_12HN,,22,1,0,0,only 1 study has records for this trait
 EAD,,22,2,0,0,no record of this trait has a physical position
 KWC35,,22,1,2,0,only 1 study has records for this trait
@@ -1099,13 +1006,11 @@ plant fresh weight,TO:0000442,21,4,8,0,the studies do not map this trait to the 
 days to pollen shedding,,21,2,7,0,the studies do not map this trait to the same place
 abscisic acid content,TO:0002667,21,2,9,0,the studies do not map this trait to the same place
 EPO,,21,2,6,0,the studies do not map this trait to the same place
-Panicle_number,TO:0000152,21,2,0,0,no record of this trait has a physical position
+grain protein content,TO:0001136,21,1,0,0,only 1 study has records for this trait
 γT,,21,1,0,0,only 1 study has records for this trait
 PER,,21,2,0,0,no record of this trait has a physical position
 Ala/AT,,21,1,5,0,only 1 study has records for this trait
 HnTLN,,21,1,4,0,only 1 study has records for this trait
-"Harvest index (HI, %)",,21,1,0,0,only 1 study has records for this trait
-"Yield (YLD, g)",,21,1,0,0,only 1 study has records for this trait
 internally seedborne F,,21,1,0,0,only 1 study has records for this trait
 Cu_JM2,,21,1,16,0,only 1 study has records for this trait
 Erythrofuranose,,21,1,20,0,only 1 study has records for this trait
@@ -1114,6 +1019,7 @@ AA,,21,1,21,0,only 1 study has records for this trait
 FER resistance,,21,2,13,0,the studies do not map this trait to the same place
 n1405,,21,1,0,0,only 1 study has records for this trait
 Deficient,,21,1,0,0,only 1 study has records for this trait
+relative water content,,20,2,1,0,the studies do not map this trait to the same place
 sucrose phosphate synthase activity,,20,2,0,0,no record of this trait has a physical position
 Crown Root Fresh weight,,20,2,7,0,the studies do not map this trait to the same place
 Seminal Root Fresh weight,,20,2,8,0,the studies do not map this trait to the same place
@@ -1134,7 +1040,6 @@ ASI.Peshawer.2018.D2,,20,1,0,0,only 1 study has records for this trait
 PGP 35C,,20,1,0,0,only 1 study has records for this trait
 ALVB_20KF,,20,1,0,0,only 1 study has records for this trait
 BD,,20,3,3,0,the studies do not map this trait to the same place
-DSF_19YC7,,20,1,0,0,only 1 study has records for this trait
 EGW,,20,2,1,0,the studies do not map this trait to the same place
 LN,,20,1,0,0,only 1 study has records for this trait
 Cd; Cd_HN; Cd_JM2,,20,1,6,0,only 1 study has records for this trait
@@ -1149,10 +1054,8 @@ both MLN disease severity,,20,1,2,0,only 1 study has records for this trait
 ear rot resistance,,19,2,8,0,the studies do not map this trait to the same place
 Haploid fertility,,19,2,6,0,the studies do not map this trait to the same place
 AveLSM,,19,1,0,0,only 1 study has records for this trait
-DWR,,19,1,0,0,only 1 study has records for this trait
 boll number,,19,1,0,0,only 1 study has records for this trait
 BRW,,19,1,1,0,only 1 study has records for this trait
-SSC,,19,3,0,0,no record of this trait has a physical position
 His,,19,1,4,0,only 1 study has records for this trait
 germination,,19,2,13,0,the studies do not map this trait to the same place
 GCACD,,19,1,14,0,only 1 study has records for this trait
@@ -1185,8 +1088,6 @@ LA/LL/LW,,18,1,0,0,only 1 study has records for this trait
 2023DRI,,18,1,0,0,only 1 study has records for this trait
 IMW,,18,1,0,0,only 1 study has records for this trait
 SBS30_Ear,,18,1,7,0,only 1 study has records for this trait
-GEBV-GD,,18,1,0,0,only 1 study has records for this trait
-FWS,,18,1,0,0,only 1 study has records for this trait
 KW_BLUP,,18,1,0,0,only 1 study has records for this trait
 NSR,,18,1,0,0,only 1 study has records for this trait
 162418111-162481454,,18,1,0,0,only 1 study has records for this trait
@@ -1197,9 +1098,6 @@ XX2020,,18,1,0,0,only 1 study has records for this trait
 14WH_46 DAP,,18,1,0,0,only 1 study has records for this trait
 23WW_GY,,18,1,0,0,only 1 study has records for this trait
 10KW,,18,2,0,0,no record of this trait has a physical position
-PUENP-E1,,18,1,0,0,only 1 study has records for this trait
-PCLP-E3,,18,1,0,0,only 1 study has records for this trait
-Root Length (RL),,18,2,0,0,no record of this trait has a physical position
 LRD,,18,1,0,0,only 1 study has records for this trait
 Cys,,18,1,8,0,only 1 study has records for this trait
 Tyr/Total,,18,1,3,0,only 1 study has records for this trait
@@ -1221,8 +1119,6 @@ TAVB_20KF,,18,1,3,0,only 1 study has records for this trait
 HfLA,,18,1,0,0,only 1 study has records for this trait
 LNPS,,18,1,8,0,only 1 study has records for this trait
 LA3,,18,1,0,0,only 1 study has records for this trait
-Leaf area (cm2),,18,1,0,0,only 1 study has records for this trait
-Days to maturity (DM),,18,1,0,0,only 1 study has records for this trait
 LL1,,18,3,15,0,the studies do not map this trait to the same place
 phenotypic variation explained,,18,2,11,0,the studies do not map this trait to the same place
 PhPC2,,18,1,16,0,only 1 study has records for this trait
@@ -1240,15 +1136,12 @@ Silking photoperiod response,,17,2,6,0,the studies do not map this trait to the 
 Husk thickness,,17,4,6,0,the studies do not map this trait to the same place
 NDVI,,17,2,3,0,the studies do not map this trait to the same place
 ET,,17,1,0,0,only 1 study has records for this trait
-manganese content,TO:0020091,17,2,0,0,no record of this trait has a physical position
-fruit shape,TO:0002628,17,2,0,0,no record of this trait has a physical position
 N2ndBR,,17,1,1,0,only 1 study has records for this trait
 Ile/BCAA,,17,1,7,0,only 1 study has records for this trait
 BD_SqRt,,17,1,0,0,only 1 study has records for this trait
 KM,,17,1,0,0,only 1 study has records for this trait
 KWC40,,17,1,1,0,only 1 study has records for this trait
 Hemicelluloses,,17,1,0,0,only 1 study has records for this trait
-Leaf index,,17,1,0,0,only 1 study has records for this trait
 HfDTS,,17,1,6,0,only 1 study has records for this trait
 SCS,,17,2,3,0,the studies do not map this trait to the same place
 LL3,,17,3,13,0,the studies do not map this trait to the same place
@@ -1274,8 +1167,6 @@ flour particle size,TO:0002646,16,1,7,0,only 1 study has records for this trait
 MBT,,16,1,0,0,only 1 study has records for this trait
 2022WS,,16,1,0,0,only 1 study has records for this trait
 "2022WS,2022DRI",,16,1,0,0,only 1 study has records for this trait
-Stem: number of prickles,,16,1,0,0,only 1 study has records for this trait
-BL,,16,1,0,0,only 1 study has records for this trait
 CW_11HB,,16,1,0,0,only 1 study has records for this trait
 STL,,16,2,0,0,no record of this trait has a physical position
 EAL,,16,2,0,0,no record of this trait has a physical position
@@ -1318,17 +1209,9 @@ total root number,,15,4,5,0,the studies do not map this trait to the same place
 leaf roll degree,,15,2,6,0,the studies do not map this trait to the same place
 the amount of aflatoxin,,15,3,5,0,the studies do not map this trait to the same place
 Relative days to 50% root germination,,15,2,5,0,the studies do not map this trait to the same place
-Oxalate,,15,1,0,0,only 1 study has records for this trait
-SW1,,15,1,0,0,only 1 study has records for this trait
 NSVB,,15,1,15,0,only 1 study has records for this trait
 PROL,,15,2,1,0,the studies do not map this trait to the same place
-Salt germination,,15,1,0,0,only 1 study has records for this trait
 Coleoptile dry weight,,15,2,0,0,no record of this trait has a physical position
-DF_19JP,,15,1,0,0,only 1 study has records for this trait
-"Shoot dry weight (SDW, g)",,15,1,0,0,only 1 study has records for this trait
-"Plant height (PHT, cm)",,15,1,0,0,only 1 study has records for this trait
-Plant stand (PS),,15,1,0,0,only 1 study has records for this trait
-"100-seed weight (100-SDW, g)",,15,1,0,0,only 1 study has records for this trait
 Senecence,,15,1,0,0,only 1 study has records for this trait
 SP4,,15,3,0,0,no record of this trait has a physical position
 RPL4,,15,1,0,0,only 1 study has records for this trait
@@ -1373,6 +1256,8 @@ KDR_4_2,,14,1,0,0,only 1 study has records for this trait
 KDR_5_1,,14,1,0,0,only 1 study has records for this trait
 34 DAP,,14,1,0,0,only 1 study has records for this trait
 10KL,,14,2,0,0,no record of this trait has a physical position
+manganese content,TO:0020091,14,1,0,0,only 1 study has records for this trait
+SSC,,14,1,0,0,only 1 study has records for this trait
 SIZEL,,14,1,0,0,only 1 study has records for this trait
 2014FS,,14,1,0,0,only 1 study has records for this trait
 Bundle density,,14,1,0,0,only 1 study has records for this trait
@@ -1417,9 +1302,6 @@ relative total dry weight,,13,2,5,0,the studies do not map this trait to the sam
 relative fresh root weight,,13,2,3,0,the studies do not map this trait to the same place
 husk length,,13,3,5,0,the studies do not map this trait to the same place
 Grain iron content,,13,2,0,0,no record of this trait has a physical position
-fruit weight,TO:0002746,13,2,0,0,no record of this trait has a physical position
-Flower: number of petals,,13,1,0,0,only 1 study has records for this trait
-DWS,,13,1,0,0,only 1 study has records for this trait
 NCR,,13,1,1,0,only 1 study has records for this trait
 Ala/Total,,13,1,6,0,only 1 study has records for this trait
 Red parenchyma,,13,1,0,0,only 1 study has records for this trait
@@ -1473,7 +1355,6 @@ Density,,12,2,2,0,the studies do not map this trait to the same place
 "2023WW,2023WS",,12,1,0,0,only 1 study has records for this trait
 "2023WW,2023WS,2023DRI",,12,1,0,0,only 1 study has records for this trait
 IMH,,12,1,0,0,only 1 study has records for this trait
-spike length,,12,4,0,0,no record of this trait has a physical position
 CW_11CQ,,12,1,0,0,only 1 study has records for this trait
 Angle,,12,1,0,0,only 1 study has records for this trait
 N1stBR,,12,1,0,0,only 1 study has records for this trait
@@ -1503,10 +1384,6 @@ N1stBR,,12,1,0,0,only 1 study has records for this trait
 22DRI_ASI,,12,1,0,0,only 1 study has records for this trait
 Kernel width,,12,1,0,0,only 1 study has records for this trait
 FirLW1,,12,1,0,0,only 1 study has records for this trait
-RDWNP-E2,,12,1,0,0,only 1 study has records for this trait
-PUENP-E3,,12,1,0,0,only 1 study has records for this trait
-PCLP-E1,,12,1,0,0,only 1 study has records for this trait
-PCLP-E2,,12,1,0,0,only 1 study has records for this trait
 SB + TE,,12,1,12,0,only 1 study has records for this trait
 Shoot Biomass (SB) + Transpiration efficiency (TE),,12,1,0,0,only 1 study has records for this trait
 Rooting Depth (RD),,12,1,0,0,only 1 study has records for this trait
@@ -1526,11 +1403,6 @@ ASLVB_20YY,,12,1,1,0,only 1 study has records for this trait
 SSPS,,12,1,3,0,only 1 study has records for this trait
 WWP,,12,1,0,0,only 1 study has records for this trait
 FLA,,12,1,0,0,only 1 study has records for this trait
-Biological yield (g plant-1),,12,1,0,0,only 1 study has records for this trait
-"R-T ratio (RTR, %)",,12,1,0,0,only 1 study has records for this trait
-Plant width PWD (cm),,12,1,0,0,only 1 study has records for this trait
-"Biomass (BM, g)",,12,1,0,0,only 1 study has records for this trait
-Drought tolerance indices (DTI),,12,1,0,0,only 1 study has records for this trait
 LL2,,12,3,9,0,the studies do not map this trait to the same place
 Aspergillus flavus resistance,,12,1,0,0,only 1 study has records for this trait
 RGB_2; R_2,,12,1,0,0,only 1 study has records for this trait
@@ -1571,7 +1443,6 @@ Gibberellin inhibitor response,,11,2,4,0,the studies do not map this trait to th
 xanthophyll content,TO:0000301,11,2,2,0,the studies do not map this trait to the same place
 GDUSLK,,11,1,6,0,only 1 study has records for this trait
 FW,,11,2,0,0,no record of this trait has a physical position
-gLTG1.2,,11,1,0,0,only 1 study has records for this trait
 GDY_LP,,11,1,8,0,only 1 study has records for this trait
 NLBR,,11,1,1,0,only 1 study has records for this trait
 Totale,,11,3,0,0,no record of this trait has a physical position
@@ -1582,7 +1453,6 @@ ASI_Opt,,11,1,0,0,only 1 study has records for this trait
 IVCWRD,,11,1,0,0,only 1 study has records for this trait
 Striga damage rating at 8 WAP,,11,1,0,0,only 1 study has records for this trait
 LEH_20YY,,11,1,1,0,only 1 study has records for this trait
-days to flowering,,11,1,0,0,only 1 study has records for this trait
 ED traits,,11,1,8,0,only 1 study has records for this trait
 GER resistance,,11,2,4,0,the studies do not map this trait to the same place
 GCAEL,,11,1,9,0,only 1 study has records for this trait
@@ -1630,14 +1500,13 @@ EV,,10,1,6,0,only 1 study has records for this trait
 "2023WS,2023DRI",,10,1,0,0,only 1 study has records for this trait
 158025769-158085956,,10,1,0,0,only 1 study has records for this trait
 SecLW1,,10,1,0,0,only 1 study has records for this trait
-C20:1n-9,,10,1,0,0,only 1 study has records for this trait
 IN,,10,1,0,0,only 1 study has records for this trait
 SLL,,10,1,0,0,only 1 study has records for this trait
+Root Length (RL),,10,1,0,0,only 1 study has records for this trait
 Root Volume (RV),,10,1,0,0,only 1 study has records for this trait
 LRDPR,,10,1,0,0,only 1 study has records for this trait
 L5W,,10,1,0,0,only 1 study has records for this trait
 L6W,,10,1,0,0,only 1 study has records for this trait
-ST-SFW,,10,1,0,0,only 1 study has records for this trait
 Seminal Root Fresh weight_INDEX,,10,1,0,0,only 1 study has records for this trait
 Root Shoot Ratio_INDEX,,10,1,0,0,only 1 study has records for this trait
 Total Root Fresh weight_CK,,10,1,0,0,only 1 study has records for this trait
@@ -1653,13 +1522,7 @@ RSL,,10,2,0,0,no record of this trait has a physical position
 RRAD,,10,2,0,0,no record of this trait has a physical position
 BRA,,10,1,0,0,only 1 study has records for this trait
 BRD,,10,1,0,0,only 1 study has records for this trait
-a*,,10,2,0,0,no record of this trait has a physical position
 small vascular bundle number,TO:0000558,10,1,0,0,only 1 study has records for this trait
-BDS,,10,1,0,0,only 1 study has records for this trait
-NPP,,10,1,0,0,only 1 study has records for this trait
-DMI_18JP,,10,1,0,0,only 1 study has records for this trait
-DMI_19JP,,10,1,0,0,only 1 study has records for this trait
-Leaf blade color (LBC),,10,1,0,0,only 1 study has records for this trait
 CEL/NDF,,10,1,0,0,only 1 study has records for this trait
 RPL3,,10,1,0,0,only 1 study has records for this trait
 LRMC,,10,1,0,0,only 1 study has records for this trait
@@ -1696,20 +1559,14 @@ beta-carotene to alpha carotene ratio,,9,2,2,0,the studies do not map this trait
 beta-carotene to zeaxanthin ratio,,9,2,3,0,the studies do not map this trait to the same place
 setback viscosity,,9,2,4,0,the studies do not map this trait to the same place
 large vascular bundle number to leaf area ratio,TO:0000538,9,2,3,0,the studies do not map this trait to the same place
-NA,,9,2,3,0,the studies do not map this trait to the same place
 Lubb09LSM,,9,1,0,0,only 1 study has records for this trait
 fiber micronaire,,9,1,0,0,only 1 study has records for this trait
 phiPSII induction amplitude,,9,1,0,0,only 1 study has records for this trait
 WUwd,,9,1,5,0,only 1 study has records for this trait
 BAwd,,9,1,4,0,only 1 study has records for this trait
 3555256-3615256,,9,1,0,0,only 1 study has records for this trait
-C14:0,,9,1,0,0,only 1 study has records for this trait
-C16:1n-7,,9,1,0,0,only 1 study has records for this trait
-C20:0,,9,2,0,0,no record of this trait has a physical position
-Calyx shape,,9,1,0,0,only 1 study has records for this trait
 SB2,,9,1,0,0,only 1 study has records for this trait
 gibberella ear rot resistance,,9,1,0,0,only 1 study has records for this trait
-C18:2,,9,2,0,0,no record of this trait has a physical position
 CZL074 × LaPostaSeqC7-F103-1-2-1-1B–Pop2,,9,1,0,0,only 1 study has records for this trait
 BO4.H,,9,1,0,0,only 1 study has records for this trait
 Striga damage rating at 10 WAP,,9,1,0,0,only 1 study has records for this trait
@@ -1723,7 +1580,6 @@ NPH,,9,1,0,0,only 1 study has records for this trait
 Total soluble sugars,,9,1,0,0,only 1 study has records for this trait
 tryptophan content,TO:0002674,9,1,0,0,only 1 study has records for this trait
 PHT_DS,,9,1,0,0,only 1 study has records for this trait
-Seeds/pod (SPD),,9,1,0,0,only 1 study has records for this trait
 plantHT,,9,1,0,0,only 1 study has records for this trait
 FM,,9,1,0,0,only 1 study has records for this trait
 multiple diseases,,9,1,0,0,only 1 study has records for this trait
@@ -1802,8 +1658,6 @@ Embryo Oil,,8,1,0,0,only 1 study has records for this trait
 Reducing/Soluble sugar ratio,,8,1,0,0,only 1 study has records for this trait
 TCAR,,8,1,0,0,only 1 study has records for this trait
 AEPH,,8,1,4,0,only 1 study has records for this trait
-fruit width,TO:0002627,8,1,0,0,only 1 study has records for this trait
-Fruit wall thickness,,8,1,0,0,only 1 study has records for this trait
 KR_11CQ,,8,1,0,0,only 1 study has records for this trait
 KW_11YN,,8,1,0,0,only 1 study has records for this trait
 EW_11HB,,8,1,0,0,only 1 study has records for this trait
@@ -1816,7 +1670,6 @@ LR_TC,,8,1,7,0,only 1 study has records for this trait
 RE,,8,1,0,0,only 1 study has records for this trait
 ForLW1,,8,1,0,0,only 1 study has records for this trait
 SecLW3,,8,1,0,0,only 1 study has records for this trait
-Flower size,,8,1,0,0,only 1 study has records for this trait
 ALL,,8,1,0,0,only 1 study has records for this trait
 PLP,,8,1,0,0,only 1 study has records for this trait
 SLD,,8,1,0,0,only 1 study has records for this trait
@@ -1851,10 +1704,8 @@ LEPS,,8,1,1,0,only 1 study has records for this trait
 BSH-LTC,,8,1,0,0,only 1 study has records for this trait
 SCLEP,,8,1,0,0,only 1 study has records for this trait
 Striga damage ratings at 10 WAP,,8,1,0,0,only 1 study has records for this trait
-NIC,,8,1,0,0,only 1 study has records for this trait
-Root width (RW),,8,1,0,0,only 1 study has records for this trait
+a*,,8,1,0,0,only 1 study has records for this trait
 Rawdata: Stepwise regression outputs of QEI mapping form sof,,8,1,0,0,only 1 study has records for this trait
-Plant height (cm),,8,2,2,0,the studies do not map this trait to the same place
 SEN6_WW,,8,1,0,0,only 1 study has records for this trait
 SEN6_DS,,8,1,0,0,only 1 study has records for this trait
 PHT_WW,,8,1,0,0,only 1 study has records for this trait
@@ -1927,12 +1778,6 @@ DPS,,7,1,5,0,only 1 study has records for this trait
 WUEww,,7,1,5,0,only 1 study has records for this trait
 WUEwd,,7,1,4,0,only 1 study has records for this trait
 "GZn, GFe",,7,1,0,0,only 1 study has records for this trait
-LD11,,7,1,0,0,only 1 study has records for this trait
-Fruit Positions,,7,1,0,0,only 1 study has records for this trait
-Young shoot: intensity of anthocyanin coloration,,7,1,0,0,only 1 study has records for this trait
-Leaf: intensity of green color,,7,1,0,0,only 1 study has records for this trait
-Petal: length,,7,1,0,0,only 1 study has records for this trait
-Young shoot: intensity of anthocyanin content,,7,1,0,0,only 1 study has records for this trait
 52 DAP,,7,1,0,0,only 1 study has records for this trait
 AUDDC_4_3,,7,1,0,0,only 1 study has records for this trait
 46 DAP,,7,1,0,0,only 1 study has records for this trait
@@ -1941,17 +1786,13 @@ AUDDC_5_4,,7,1,0,0,only 1 study has records for this trait
 KDR_5_4,,7,1,0,0,only 1 study has records for this trait
 KDR_3_1,,7,1,0,0,only 1 study has records for this trait
 58 DAP,,7,1,0,0,only 1 study has records for this trait
-C16:0,,7,3,0,0,no record of this trait has a physical position
-C20:2n-6,,7,1,0,0,only 1 study has records for this trait
 Mo,,7,2,1,0,the studies do not map this trait to the same place
 1 support interval equivalent to a 1-LOD drop from the peak,,7,1,0,0,only 1 study has records for this trait
-grain length to width ratio,TO:0000411,7,1,0,0,only 1 study has records for this trait
-Galactose,,7,2,5,0,the studies do not map this trait to the same place
 ASI_LowN,,7,1,0,0,only 1 study has records for this trait
-C18:1,,7,2,0,0,no record of this trait has a physical position
 CZL0618 × LaPostaSeqC7-F71-1-2-1-1B–Pop1,,7,1,0,0,only 1 study has records for this trait
 Non-lignified fraction,,7,1,0,0,only 1 study has records for this trait
 CWR,,7,1,0,0,only 1 study has records for this trait
+C18:2,,7,1,0,0,only 1 study has records for this trait
 "RFS, FDS, FFS",,7,1,0,0,only 1 study has records for this trait
 EILN,,7,2,1,0,the studies do not map this trait to the same place
 R/S ratio,,7,1,0,0,only 1 study has records for this trait
@@ -1962,8 +1803,6 @@ Protein content_Opt,,7,1,0,0,only 1 study has records for this trait
 Root branching number,,7,1,0,0,only 1 study has records for this trait
 phosphorus content,TO:0001024,7,1,0,0,only 1 study has records for this trait
 Striga damage at 10 WAP,,7,1,0,0,only 1 study has records for this trait
-days to maturity,TO:0000469,7,1,0,0,only 1 study has records for this trait
-Q1,,7,2,0,0,no record of this trait has a physical position
 DW,,7,1,0,0,only 1 study has records for this trait
 SL5,,7,1,0,0,only 1 study has records for this trait
 plant resistance to fusarium,,7,1,0,0,only 1 study has records for this trait
@@ -2078,13 +1917,10 @@ throuth viscosity,,6,1,3,0,only 1 study has records for this trait
 Relative germ length,,6,1,3,0,only 1 study has records for this trait
 speed of accumulated germination,,6,1,3,0,only 1 study has records for this trait
 Coefficient of germination rate.,,6,1,3,0,only 1 study has records for this trait
+NA,,6,1,3,0,only 1 study has records for this trait
 AVG,,6,1,0,0,only 1 study has records for this trait
 FIBER,,6,1,0,0,only 1 study has records for this trait
 CSta09LSM,,6,1,0,0,only 1 study has records for this trait
-MQTL1.1,,6,4,0,0,no record of this trait has a physical position
-MQTL1.2,,6,4,0,0,no record of this trait has a physical position
-MQTL1.3,,6,4,0,0,no record of this trait has a physical position
-MQTL1.4,,6,4,0,0,no record of this trait has a physical position
 GY-HN,,6,1,0,0,only 1 study has records for this trait
 DMC2,,6,1,3,0,only 1 study has records for this trait
 SL3,,6,2,1,0,the studies do not map this trait to the same place
@@ -2122,10 +1958,7 @@ Rate_NonPoladj,,6,1,0,0,only 1 study has records for this trait
 EHC,,6,1,0,0,only 1 study has records for this trait
 Grain,,6,1,0,0,only 1 study has records for this trait
 Plant,,6,1,0,0,only 1 study has records for this trait
-SD10,,6,1,0,0,only 1 study has records for this trait
 SUC,,6,2,0,0,no record of this trait has a physical position
-Cc,,6,1,0,0,only 1 study has records for this trait
-NFFI,,6,1,0,0,only 1 study has records for this trait
 KR_11HB,,6,1,0,0,only 1 study has records for this trait
 PH_V6_TC,,6,1,3,0,only 1 study has records for this trait
 16944272-17004647,,6,1,0,0,only 1 study has records for this trait
@@ -2268,25 +2101,7 @@ qKRE2-3-1,,6,1,0,0,only 1 study has records for this trait
 qKRE2-6-1,,6,1,0,0,only 1 study has records for this trait
 qKRE2-3-2,,6,1,0,0,only 1 study has records for this trait
 qKRE2-5-2,,6,1,0,0,only 1 study has records for this trait
-C18:1n-9,,6,1,0,0,only 1 study has records for this trait
 HSIMF,,6,1,0,0,only 1 study has records for this trait
-RSNP-E2,,6,1,0,0,only 1 study has records for this trait
-PupNP-E1,,6,1,0,0,only 1 study has records for this trait
-PUENP-E2,,6,1,0,0,only 1 study has records for this trait
-CoNP-E1,,6,1,0,0,only 1 study has records for this trait
-CiNP-E1,,6,1,0,0,only 1 study has records for this trait
-PupLP-E1,,6,1,0,0,only 1 study has records for this trait
-PUELP-E1,,6,1,0,0,only 1 study has records for this trait
-CoLP-E1,,6,1,0,0,only 1 study has records for this trait
-CiLP-E2,,6,1,0,0,only 1 study has records for this trait
-PCLP-E4,,6,1,0,0,only 1 study has records for this trait
-PCLP-E5,,6,1,0,0,only 1 study has records for this trait
-BYLP-E3,,6,1,0,0,only 1 study has records for this trait
-BYLP-E5,,6,1,0,0,only 1 study has records for this trait
-PupLP-E3,,6,1,0,0,only 1 study has records for this trait
-PupLP-E4,,6,1,0,0,only 1 study has records for this trait
-PUELP-E3,,6,1,0,0,only 1 study has records for this trait
-PUELP-E5,,6,1,0,0,only 1 study has records for this trait
 PLD,,6,1,0,0,only 1 study has records for this trait
 SRL_S,,6,1,0,0,only 1 study has records for this trait
 SRL_T,,6,1,0,0,only 1 study has records for this trait
@@ -2295,7 +2110,6 @@ K,,6,1,0,0,only 1 study has records for this trait
 CGR,,6,1,0,0,only 1 study has records for this trait
 * Genes harboring or nearby NRTEs associated with target traits.,,6,1,0,0,only 1 study has records for this trait
 Table S2. Significantly associated SNPs identified by GWAS i,,6,1,0,0,only 1 study has records for this trait
-Male sterility,,6,1,0,0,only 1 study has records for this trait
 Significant association: -logP≥4.57.,,6,1,0,0,only 1 study has records for this trait
 Significant association: -logP>5.75.,,6,1,0,0,only 1 study has records for this trait
 HSILL,,6,1,0,0,only 1 study has records for this trait
@@ -2335,10 +2149,8 @@ RRDW,,6,1,0,0,only 1 study has records for this trait
 RTL,,6,1,0,0,only 1 study has records for this trait
 Protein content LN,,6,1,0,0,only 1 study has records for this trait
 Emerged Striga plants at 8WAP,,6,1,0,0,only 1 study has records for this trait
-L*,,6,2,0,0,no record of this trait has a physical position
 hue,,6,1,0,0,only 1 study has records for this trait
-TS,,6,1,0,0,only 1 study has records for this trait
-Root fresh weight (RFW),,6,1,0,0,only 1 study has records for this trait
+PHI,,6,1,0,0,only 1 study has records for this trait
 Days to 50% silking,,6,1,0,0,only 1 study has records for this trait
 Number of kernels per ear,,6,1,0,0,only 1 study has records for this trait
 carotene content,TO:0000289,6,1,0,0,only 1 study has records for this trait
@@ -2346,21 +2158,10 @@ Ears per plants,,6,1,0,0,only 1 study has records for this trait
 Medulla 1,,6,1,0,0,only 1 study has records for this trait
 SEN4_WW,,6,1,0,0,only 1 study has records for this trait
 SEN4_DS,,6,1,0,0,only 1 study has records for this trait
-"Root depth (RDp, cm)",,6,1,0,0,only 1 study has records for this trait
-"Root dry weight (RDW, g)",,6,1,0,0,only 1 study has records for this trait
-"Root surface area (RSA, cm2)",,6,1,0,0,only 1 study has records for this trait
-Morphological Traits,,6,1,0,0,only 1 study has records for this trait
-Phenological traits,,6,1,0,0,only 1 study has records for this trait
-Pods/plant (POD),,6,1,0,0,only 1 study has records for this trait
-Drought Indices,,6,1,0,0,only 1 study has records for this trait
-Drought tolerance index (DTI),,6,1,0,0,only 1 study has records for this trait
-Primary branches (PBS),,6,1,0,0,only 1 study has records for this trait
-Drought susceptibility indices (DSI),,6,1,0,0,only 1 study has records for this trait
 DSS,,6,1,0,0,only 1 study has records for this trait
 GLAD,,6,1,0,0,only 1 study has records for this trait
 Leaf rolling,,6,1,0,0,only 1 study has records for this trait
 SL4,,6,1,0,0,only 1 study has records for this trait
-PHC,,6,2,0,0,no record of this trait has a physical position
 "EL, KRN",,6,2,5,0,the studies do not map this trait to the same place
 Relative germination rate (2018),,6,1,5,0,only 1 study has records for this trait
 CCEFS,,6,1,0,0,only 1 study has records for this trait
@@ -2473,8 +2274,10 @@ Mining candidate genes for maize plant height,,5,1,0,0,only 1 study has records 
 Primary Root Fresh weight,,5,2,2,0,the studies do not map this trait to the same place
 specific leaf weight,TO:0001122,5,2,2,0,the studies do not map this trait to the same place
 ear infructescence position ratio,TO:0000966,5,2,2,0,the studies do not map this trait to the same place
-MQTL2.2,,5,4,0,0,no record of this trait has a physical position
-MQTL4.1,,5,4,0,0,no record of this trait has a physical position
+MQTL1.1,,5,3,0,0,no record of this trait has a physical position
+MQTL1.2,,5,3,0,0,no record of this trait has a physical position
+MQTL1.3,,5,3,0,0,no record of this trait has a physical position
+MQTL1.4,,5,3,0,0,no record of this trait has a physical position
 MQTL1.5,,5,3,0,0,no record of this trait has a physical position
 MQTL1.6,,5,3,0,0,no record of this trait has a physical position
 MQTL1.7,,5,3,0,0,no record of this trait has a physical position
@@ -2483,14 +2286,10 @@ MQTL6.2,,5,3,0,0,no record of this trait has a physical position
 MQTL6.3,,5,3,0,0,no record of this trait has a physical position
 RPR1,,5,1,5,0,only 1 study has records for this trait
 R_2; RGB_2; B_1,,5,1,0,0,only 1 study has records for this trait
-1k_weight,,5,1,0,0,only 1 study has records for this trait
 Fv/Fm,,5,1,0,0,only 1 study has records for this trait
 Tww,,5,1,0,0,only 1 study has records for this trait
 Desnity,,5,1,5,0,only 1 study has records for this trait
 REHPH,,5,1,2,0,only 1 study has records for this trait
-LD09,,5,1,0,0,only 1 study has records for this trait
-LD10,,5,1,0,0,only 1 study has records for this trait
-Brix,,5,2,0,0,no record of this trait has a physical position
 45689697-45749782,,5,1,0,0,only 1 study has records for this trait
 170053645-170113645,,5,1,0,0,only 1 study has records for this trait
 169520065-169580065,,5,1,0,0,only 1 study has records for this trait
@@ -2501,8 +2300,6 @@ Brix,,5,2,0,0,no record of this trait has a physical position
 19985496-20045496,,5,1,0,0,only 1 study has records for this trait
 14318677-14378677,,5,1,0,0,only 1 study has records for this trait
 19406467-19466467,,5,1,0,0,only 1 study has records for this trait
-C20:3n-6,,5,1,0,0,only 1 study has records for this trait
-Internode length,,5,1,0,0,only 1 study has records for this trait
 Shoot Biomass (SB),,5,1,0,0,only 1 study has records for this trait
 Tyr/PT,,5,1,0,0,only 1 study has records for this trait
 "aRepresents the left , peak and right border of the confidence interval ( 2 LOD drop from the peak)",,5,1,0,0,only 1 study has records for this trait
@@ -2511,7 +2308,6 @@ cLOD value of the corresponding QTL.,,5,1,0,0,only 1 study has records for this 
 dAdditive effect,,5,1,0,0,only 1 study has records for this trait
 eThe phenotypic variation explained by the corresponding QTL.,,5,1,0,0,only 1 study has records for this trait
 "fBB, KB and ZY correspond to linkage population B73/By804, Kui3/B77 and Zong3/Yu87-1 RIL populations, respectively.",,5,1,0,0,only 1 study has records for this trait
-ST-DFW,,5,1,0,0,only 1 study has records for this trait
 Leave,,5,1,1,0,only 1 study has records for this trait
 DFA 8–O–4,,5,3,2,1,
 GY_Opt,,5,1,0,0,only 1 study has records for this trait
@@ -2522,25 +2318,19 @@ CML505 × CZL99017–Pop4,,5,1,0,0,only 1 study has records for this trait
 2 PVE means phenotypic variation explained,,5,1,0,0,only 1 study has records for this trait
 Bundle fraction,,5,1,0,0,only 1 study has records for this trait
 FAeth,,5,1,0,0,only 1 study has records for this trait
+C18:1,,5,1,0,0,only 1 study has records for this trait
 SFA/USFA,,5,1,0,0,only 1 study has records for this trait
 C24:0,,5,1,0,0,only 1 study has records for this trait
 CSA,,5,1,4,0,only 1 study has records for this trait
 ASI-WS-18,,5,1,0,0,only 1 study has records for this trait
 EBM-WS-17,,5,1,0,0,only 1 study has records for this trait
 Stay green characteristic,,5,1,2,0,only 1 study has records for this trait
-b*,,5,3,1,0,the studies do not map this trait to the same place
 phosphorus concentration,TO:0006045,5,1,0,0,only 1 study has records for this trait
 large vascular bundle number,TO:0000539,5,1,0,0,only 1 study has records for this trait
 Striga damage at 8 WAP,,5,1,0,0,only 1 study has records for this trait
-NSP,,5,1,0,0,only 1 study has records for this trait
-DSF_18JP,,5,1,0,0,only 1 study has records for this trait
-"a:DSF- days to seed formation;18 and 19 represent the years of 2018 and 2019, DT :Dangtu; JP:Jiangpu; 2019YC6 and 2019YC",,5,1,0,0,only 1 study has records for this trait
-"b:SNP marker associated with the days to seed formation(-log10(P)≥-log10(1/61,174)=4.787).",,5,1,0,0,only 1 study has records for this trait
-c:SNP position (bp) on soybean genome assembly Wm82.a2.v1,,5,1,0,0,only 1 study has records for this trait
 Forks,,5,1,0,0,only 1 study has records for this trait
 NDVI_DS,,5,1,0,0,only 1 study has records for this trait
 ADL/NDF,,5,1,0,0,only 1 study has records for this trait
-Growth7 ?,,5,1,0,0,only 1 study has records for this trait
 hundred grain weight,,5,3,1,0,the studies do not map this trait to the same place
 "KRN, ED",,5,1,4,0,only 1 study has records for this trait
 "KRN, EL",,5,1,5,0,only 1 study has records for this trait
@@ -2553,6 +2343,7 @@ Length_PR,,5,1,5,0,only 1 study has records for this trait
 PH_DRI,,5,1,4,0,only 1 study has records for this trait
 Intercept,,5,1,0,0,only 1 study has records for this trait
 RFW,,5,1,4,0,only 1 study has records for this trait
+Galactose,,5,1,5,0,only 1 study has records for this trait
 Arabinose1,,5,1,5,0,only 1 study has records for this trait
 Glycine,,5,1,5,0,only 1 study has records for this trait
 MU3_HEX_S,,5,1,0,0,only 1 study has records for this trait
@@ -2676,6 +2467,7 @@ YNOheat,,5,1,1,0,only 1 study has records for this trait
 resistance to Fusarium stalk rot,,5,1,5,0,only 1 study has records for this trait
 Grain yield under low N,,5,1,5,0,only 1 study has records for this trait
 Starch content under low N,,5,1,4,0,only 1 study has records for this trait
+PHC,,5,1,0,0,only 1 study has records for this trait
 "8-8’, 8-O-4’-TriFA",,5,1,0,0,only 1 study has records for this trait
 Molar proportion anthocyanins,,5,1,5,0,only 1 study has records for this trait
 "Absmax (log, truncated dataset)",,5,1,5,0,only 1 study has records for this trait
@@ -2701,37 +2493,23 @@ MAX,,4,1,0,0,only 1 study has records for this trait
 AFT,,4,1,0,0,only 1 study has records for this trait
 chr9.S_110657959,,4,1,0,0,only 1 study has records for this trait
 chr9.S_110659989,,4,1,0,0,only 1 study has records for this trait
+MQTL2.2,,4,3,0,0,no record of this trait has a physical position
+MQTL4.1,,4,3,0,0,no record of this trait has a physical position
 MQTL9.1,,4,3,0,0,no record of this trait has a physical position
 MQTL10.3,,4,3,0,0,no record of this trait has a physical position
 MQTL10.4,,4,3,0,0,no record of this trait has a physical position
-MQTL2.1,,4,3,0,0,no record of this trait has a physical position
-MQTL3.1,,4,3,0,0,no record of this trait has a physical position
-MQTL3.2,,4,3,0,0,no record of this trait has a physical position
-MQTL8.1,,4,3,0,0,no record of this trait has a physical position
-MQTL8.2,,4,3,0,0,no record of this trait has a physical position
-MQTL10.1,,4,3,0,0,no record of this trait has a physical position
-MQTL10.2,,4,3,0,0,no record of this trait has a physical position
 Level_1; RGB_2,,4,1,0,0,only 1 study has records for this trait
 444/21YS,,4,1,0,0,only 1 study has records for this trait
 PUtE,,4,1,0,0,only 1 study has records for this trait
-1k_volume,,4,1,0,0,only 1 study has records for this trait
 LAR,,4,1,1,0,only 1 study has records for this trait
 "PC, KO, PQ",,4,1,0,0,only 1 study has records for this trait
-Culm_length,,4,1,0,0,only 1 study has records for this trait
-awn length,TO:0000072,4,2,0,0,no record of this trait has a physical position
 PCoAinoc,,4,1,0,0,only 1 study has records for this trait
 TMT,,4,1,0,0,only 1 study has records for this trait
 HSI-ZY,,4,1,2,0,only 1 study has records for this trait
 "2022WW,2022WS,2023WW,2023WS,2022DRI,2023DRI",,4,1,0,0,only 1 study has records for this trait
 "2022DRI,2023DRI",,4,1,0,0,only 1 study has records for this trait
 Clomazone SPAD & GWAS-meta (SPAD),,4,1,0,0,only 1 study has records for this trait
-SD09,,4,1,0,0,only 1 study has records for this trait
 DEX,,4,1,0,0,only 1 study has records for this trait
-Dried flower weight,,4,1,0,0,only 1 study has records for this trait
-CH_238,,4,1,0,0,only 1 study has records for this trait
-QLT_Chr04,,4,1,0,0,only 1 study has records for this trait
-Leaf: glossiness of upper side,,4,1,0,0,only 1 study has records for this trait
-FWR,,4,1,0,0,only 1 study has records for this trait
 KW_11HB,,4,1,0,0,only 1 study has records for this trait
 KW_11HN,,4,1,0,0,only 1 study has records for this trait
 EW_11CQ,,4,1,0,0,only 1 study has records for this trait
@@ -2756,10 +2534,6 @@ SecLW2,,4,1,0,0,only 1 study has records for this trait
 ThiLW2,,4,1,0,0,only 1 study has records for this trait
 ForLW2,,4,1,0,0,only 1 study has records for this trait
 SecLW4,,4,1,0,0,only 1 study has records for this trait
-C18:0,,4,2,0,0,no record of this trait has a physical position
-Main stem length,,4,1,0,0,only 1 study has records for this trait
-Stem colour,,4,1,0,0,only 1 study has records for this trait
-fruit diameter,TO:0000848,4,1,0,0,only 1 study has records for this trait
 HSIDY,,4,1,0,0,only 1 study has records for this trait
 HSIDYA,,4,1,0,0,only 1 study has records for this trait
 TNL_P,,4,1,0,0,only 1 study has records for this trait
@@ -2769,18 +2543,14 @@ TNL_S,,4,1,0,0,only 1 study has records for this trait
 SAL,,4,1,0,0,only 1 study has records for this trait
 SLP,,4,1,0,0,only 1 study has records for this trait
 TLP,,4,1,0,0,only 1 study has records for this trait
-Arabinose,,4,1,0,0,only 1 study has records for this trait
-Xylose/Arabinose ratio,,4,1,0,0,only 1 study has records for this trait
 Lodging,,4,1,0,0,only 1 study has records for this trait
 SB1,,4,1,0,0,only 1 study has records for this trait
-SSW,,4,1,0,0,only 1 study has records for this trait
 RL1015,,4,1,0,0,only 1 study has records for this trait
 Average Diameter_INDEX,,4,1,0,0,only 1 study has records for this trait
 Shoot Fresh weight_INDEX,,4,1,0,0,only 1 study has records for this trait
 Root Max Length_INDEX,,4,1,0,0,only 1 study has records for this trait
 Total Root Length _T,,4,1,0,0,only 1 study has records for this trait
 Plant Height_CK,,4,1,0,0,only 1 study has records for this trait
-AL,,4,1,0,0,only 1 study has records for this trait
 Reference,,4,1,0,0,only 1 study has records for this trait
 "6. Meng, X., Muszynski, M.G. & Danilevskaya, O.N. The FT-like ZCN8 gene functions as a floral activator and is involved",,4,1,0,0,only 1 study has records for this trait
 "14. Brooks, L. et al. Microdissection of shoot meristem functional domains. PLoS Genet 5, e1000476 (2009).",,4,1,0,0,only 1 study has records for this trait
@@ -2798,8 +2568,10 @@ Lignified fraction,,4,1,0,0,only 1 study has records for this trait
 C18:3,,4,1,0,0,only 1 study has records for this trait
 C16:1,,4,1,0,0,only 1 study has records for this trait
 C18:0/C18:1,,4,1,0,0,only 1 study has records for this trait
+C20:0,,4,1,0,0,only 1 study has records for this trait
 C20:0/C22:0,,4,1,0,0,only 1 study has records for this trait
 C18:1/C18:2,,4,1,0,0,only 1 study has records for this trait
+spike length,,4,1,0,0,only 1 study has records for this trait
 RDS,,4,1,0,0,only 1 study has records for this trait
 RFS,,4,1,0,0,only 1 study has records for this trait
 SLS,,4,1,0,0,only 1 study has records for this trait
@@ -2817,16 +2589,11 @@ ASSVB_20YY,,4,1,0,0,only 1 study has records for this trait
 qASI-Delay2-1,,4,1,0,0,only 1 study has records for this trait
 Malondialdehyde content,,4,1,0,0,only 1 study has records for this trait
 Phosphorus utilization efficiency,,4,1,0,0,only 1 study has records for this trait
-hundred seed weight,,4,1,0,0,only 1 study has records for this trait
-PMR,,4,1,0,0,only 1 study has records for this trait
-Leaf length (LL),,4,1,0,0,only 1 study has records for this trait
-Number of branches,,4,1,0,0,only 1 study has records for this trait
 Ear lenght,,4,1,0,0,only 1 study has records for this trait
 Fasciation,,4,1,0,0,only 1 study has records for this trait
 Cob diameter 1,,4,1,0,0,only 1 study has records for this trait
 Cob diameter 3,,4,1,0,0,only 1 study has records for this trait
 Medulla 2,,4,1,0,0,only 1 study has records for this trait
-Growth9,,4,1,0,0,only 1 study has records for this trait
 PE,,4,1,0,0,only 1 study has records for this trait
 19GY,,4,1,0,0,only 1 study has records for this trait
 quantitative variation,,4,1,4,0,only 1 study has records for this trait
@@ -3011,11 +2778,14 @@ exocarp thickness,TO:0000907,3,2,1,0,the studies do not map this trait to the sa
 root bushiness,,3,2,1,0,the studies do not map this trait to the same place
 19GY/GY,,3,1,0,0,only 1 study has records for this trait
 MQTL10.6,,3,2,0,0,no record of this trait has a physical position
+MQTL2.1,,3,2,0,0,no record of this trait has a physical position
 MQTL2.3,,3,2,0,0,no record of this trait has a physical position
 MQTL2.4,,3,2,0,0,no record of this trait has a physical position
 MQTL2.5,,3,2,0,0,no record of this trait has a physical position
 MQTL2.6,,3,2,0,0,no record of this trait has a physical position
 MQTL2.7,,3,2,0,0,no record of this trait has a physical position
+MQTL3.1,,3,2,0,0,no record of this trait has a physical position
+MQTL3.2,,3,2,0,0,no record of this trait has a physical position
 MQTL3.3,,3,2,0,0,no record of this trait has a physical position
 MQTL3.4,,3,2,0,0,no record of this trait has a physical position
 MQTL3.5,,3,2,0,0,no record of this trait has a physical position
@@ -3041,6 +2811,8 @@ MQTL7.4,,3,2,0,0,no record of this trait has a physical position
 MQTL7.5,,3,2,0,0,no record of this trait has a physical position
 MQTL7.6,,3,2,0,0,no record of this trait has a physical position
 MQTL7.7,,3,2,0,0,no record of this trait has a physical position
+MQTL8.1,,3,2,0,0,no record of this trait has a physical position
+MQTL8.2,,3,2,0,0,no record of this trait has a physical position
 MQTL8.3,,3,2,0,0,no record of this trait has a physical position
 MQTL8.4,,3,2,0,0,no record of this trait has a physical position
 MQTL8.5,,3,2,0,0,no record of this trait has a physical position
@@ -3050,6 +2822,8 @@ MQTL9.2,,3,2,0,0,no record of this trait has a physical position
 MQTL9.3,,3,2,0,0,no record of this trait has a physical position
 MQTL9.4,,3,2,0,0,no record of this trait has a physical position
 MQTL9.5,,3,2,0,0,no record of this trait has a physical position
+MQTL10.1,,3,2,0,0,no record of this trait has a physical position
+MQTL10.2,,3,2,0,0,no record of this trait has a physical position
 "201DS,201DRI",,3,1,0,0,only 1 study has records for this trait
 Percentage (%) : Estimated by the ratio of the number of superior alleles for each stable loci within different group w,,3,1,0,0,only 1 study has records for this trait
 JAGLS9a,,3,2,0,0,no record of this trait has a physical position
@@ -3063,17 +2837,6 @@ KO,,3,1,0,0,only 1 study has records for this trait
 Note: aPosition of the MQTL on the high-density genetic map,,3,1,0,0,only 1 study has records for this trait
 Imazamox SPAD & GWAS-meta (Injury Rate),,3,1,0,0,only 1 study has records for this trait
 seed area,,3,1,0,0,only 1 study has records for this trait
-GD,,3,1,0,0,only 1 study has records for this trait
-gLTG5.1,,3,1,0,0,only 1 study has records for this trait
-Soluble Sugar,,3,1,0,0,only 1 study has records for this trait
-Node counts,,3,1,0,0,only 1 study has records for this trait
-Internodes lenght index,,3,1,0,0,only 1 study has records for this trait
-CH_178,,3,1,0,0,only 1 study has records for this trait
-CC_218,,3,1,0,0,only 1 study has records for this trait
-CH_225,,3,1,0,0,only 1 study has records for this trait
-CC_178,,3,1,0,0,only 1 study has records for this trait
-Leaf: anthocyanin coloration,,3,1,0,0,only 1 study has records for this trait
-GH,,3,1,0,0,only 1 study has records for this trait
 cPositive or negative addictive effect values indicates that the alleles from Zheng58 or Teosinte increased the phenoty,,3,1,0,0,only 1 study has records for this trait
 214770421-214830421,,3,1,0,0,only 1 study has records for this trait
 81449824-81509824,,3,1,0,0,only 1 study has records for this trait
@@ -3085,16 +2848,13 @@ cPositive or negative addictive effect values indicates that the alleles from Zh
 221388418-221448418,,3,1,0,0,only 1 study has records for this trait
 168128455-168188455,,3,1,0,0,only 1 study has records for this trait
 81284919-81344919,,3,1,0,0,only 1 study has records for this trait
-fruit position,TO:1000011,3,1,0,0,only 1 study has records for this trait
-Immature fruit colour,,3,1,0,0,only 1 study has records for this trait
+awn length,TO:0000072,3,1,0,0,only 1 study has records for this trait
 GY + SB + TE,,3,1,3,0,only 1 study has records for this trait
 Grain Yield (GY) + Shoot Biomass (SB) + Transpiration efficiency (TE),,3,1,0,0,only 1 study has records for this trait
-Xylose,,3,1,0,0,only 1 study has records for this trait
-ST-DGR,,3,1,0,0,only 1 study has records for this trait
 "12. Urano D, Jackson D, Jones AM. A G protein alpha null mutation confers prolificacy potential in maize. J Exp Bot 66,4",,3,1,0,0,only 1 study has records for this trait
-PCS,,3,1,0,0,only 1 study has records for this trait
-Carotene,,3,1,0,0,only 1 study has records for this trait
 Rind fraction,,3,1,0,0,only 1 study has records for this trait
+C16:0,,3,1,0,0,only 1 study has records for this trait
+C18:0,,3,1,0,0,only 1 study has records for this trait
 qZEAL-ZnSc2-1,,3,1,0,0,only 1 study has records for this trait
 qZEAL-SDW2-1,,3,1,0,0,only 1 study has records for this trait
 qZEAL-SDW2-2,,3,1,0,0,only 1 study has records for this trait
@@ -3107,12 +2867,9 @@ AOS_20YY,,3,1,1,0,only 1 study has records for this trait
 Starch content_Opt,,3,1,0,0,only 1 study has records for this trait
 Oil content_Opt,,3,1,0,0,only 1 study has records for this trait
 Coleoptile to root length ratio,,3,1,0,0,only 1 study has records for this trait
+b*,,3,2,1,0,the studies do not map this trait to the same place
 Chroma,,3,1,0,0,only 1 study has records for this trait
-RS,,3,1,0,0,only 1 study has records for this trait
 Moisture content (%),,3,1,0,0,only 1 study has records for this trait
-Q2,,3,2,0,0,no record of this trait has a physical position
-Q3,,3,2,0,0,no record of this trait has a physical position
-Membrane injury index (%),,3,1,0,0,only 1 study has records for this trait
 Days to 50% tasseling,,3,1,0,0,only 1 study has records for this trait
 Number of kernels per row,,3,1,0,0,only 1 study has records for this trait
 Ear diameter 1,,3,1,0,0,only 1 study has records for this trait
@@ -3124,17 +2881,6 @@ Rachis 1,,3,1,0,0,only 1 study has records for this trait
 NDVI4_WW,,3,1,0,0,only 1 study has records for this trait
 NDVI4_DS,,3,1,0,0,only 1 study has records for this trait
 EPP_WW,,3,1,0,0,only 1 study has records for this trait
-"Root length density (RLD, cm cm-3)",,3,1,0,0,only 1 study has records for this trait
-"Root volume (RV, cm3)",,3,1,0,0,only 1 study has records for this trait
-Secondry branches (SBS),,3,1,0,0,only 1 study has records for this trait
-Transpiration related traits,,3,1,0,0,only 1 study has records for this trait
-Delta carbon ratio (δ13C),,3,1,0,0,only 1 study has records for this trait
-Lignin,,3,1,0,0,only 1 study has records for this trait
-Xylan,,3,1,0,0,only 1 study has records for this trait
-FrM,,3,1,0,0,only 1 study has records for this trait
-SDM,,3,2,1,0,the studies do not map this trait to the same place
-DrC,,3,1,0,0,only 1 study has records for this trait
-SdF,,3,1,0,0,only 1 study has records for this trait
 17LD chlorophyll content,,3,1,3,0,only 1 study has records for this trait
 DMC1,,3,1,3,0,only 1 study has records for this trait
 R_2; RGB_2; Gray_2,,3,1,0,0,only 1 study has records for this trait
@@ -3695,18 +3441,6 @@ PH_3,,2,1,0,0,only 1 study has records for this trait
 2023WS,,2,1,0,0,only 1 study has records for this trait
 Chloransulam SPAD & Injury Rate,,2,1,0,0,only 1 study has records for this trait
 Šimić et al. (2012),,2,1,0,0,only 1 study has records for this trait
-gLTG6.1,,2,1,0,0,only 1 study has records for this trait
-Harvest maturity,,2,1,0,0,only 1 study has records for this trait
-CH_165,,2,1,0,0,only 1 study has records for this trait
-CC_245,,2,1,0,0,only 1 study has records for this trait
-CC_198,,2,1,0,0,only 1 study has records for this trait
-CH_205,,2,1,0,0,only 1 study has records for this trait
-CC_195,,2,1,0,0,only 1 study has records for this trait
-CH_218,,2,1,0,0,only 1 study has records for this trait
-CH_189,,2,1,0,0,only 1 study has records for this trait
-CC_189,,2,1,0,0,only 1 study has records for this trait
-Y2,,2,1,0,0,only 1 study has records for this trait
-NSLI,,2,1,0,0,only 1 study has records for this trait
 KR_BLUP,,2,1,0,0,only 1 study has records for this trait
 KR_11YN,,2,1,0,0,only 1 study has records for this trait
 KR_12HN,,2,1,0,0,only 1 study has records for this trait
@@ -4092,10 +3826,6 @@ qSyn4-PLHT-29,,2,1,0,0,only 1 study has records for this trait
 qSyn4-PLHT-30,,2,1,0,0,only 1 study has records for this trait
 qSyn4-PLHT-31,,2,1,0,0,only 1 study has records for this trait
 qSyn4-PLHT-32,,2,1,0,0,only 1 study has records for this trait
-C20:4n-6,,2,1,0,0,only 1 study has records for this trait
-plant width,TO:0006062,2,1,0,0,only 1 study has records for this trait
-Lateral branch number,,2,1,0,0,only 1 study has records for this trait
-stamen number,TO:0000225,2,1,0,0,only 1 study has records for this trait
 HSIFF,,2,1,0,0,only 1 study has records for this trait
 HSILS,,2,1,0,0,only 1 study has records for this trait
 TSL,,2,1,0,0,only 1 study has records for this trait
@@ -4105,8 +3835,6 @@ c The allele before the slash represents the favorable allele.,,2,1,0,0,only 1 s
 "d MAF, minor allele frequency.",,2,1,0,0,only 1 study has records for this trait
 "e R2, proportion of the phenotypic variance explained by the SNP.",,2,1,0,0,only 1 study has records for this trait
 g A plausible biological candidate gene in the locus or the nearest annotated gene to the leading SNP. The pleiotropy ca,,2,1,0,0,only 1 study has records for this trait
-POL%C,,2,1,0,0,only 1 study has records for this trait
-ST-SGR,,2,1,0,0,only 1 study has records for this trait
 AlaAT-1,,2,1,0,0,only 1 study has records for this trait
 AlaAT-2,,2,1,0,0,only 1 study has records for this trait
 AlaAT-3,,2,1,0,0,only 1 study has records for this trait
@@ -4157,7 +3885,6 @@ Root Biomass_CK,,2,1,0,0,only 1 study has records for this trait
 Primary Root Fresh weight_CK,,2,1,0,0,only 1 study has records for this trait
 Number of Seminal Root_CK,,2,1,0,0,only 1 study has records for this trait
 Total Root Length _CK,,2,1,0,0,only 1 study has records for this trait
-FN,,2,1,0,0,only 1 study has records for this trait
 DFAT,,2,1,0,0,only 1 study has records for this trait
 DFA 8–5 l,,2,1,0,0,only 1 study has records for this trait
 a The normalized additive effect is defined as the additive effect divided by the standard deviation of specific trait.,,2,1,0,0,only 1 study has records for this trait
@@ -4220,7 +3947,6 @@ KSRSVI,,2,1,0,0,only 1 study has records for this trait
 XYRGR/XYRSVI,,2,1,0,0,only 1 study has records for this trait
 XYRGL,,2,1,0,0,only 1 study has records for this trait
 Flowering related traits in the field,,2,1,0,0,only 1 study has records for this trait
-0–17.4,,2,1,0,0,only 1 study has records for this trait
 KWC15,,2,1,0,0,only 1 study has records for this trait
 31:mrMLM; 2:FASTmrMLM; 3:FASTmrEMMA; 4:pLARmEB; 5:ISIS EM-BLASSO;,,2,1,0,0,only 1 study has records for this trait
 Functional group/gene ontology term,,2,1,0,0,only 1 study has records for this trait
@@ -4421,11 +4147,6 @@ Grain manganese concentrations,,2,1,0,0,only 1 study has records for this trait
 Root median width,,2,1,0,0,only 1 study has records for this trait
 Superoxide dismutase activity,,2,1,0,0,only 1 study has records for this trait
 Root tissue density,,2,1,0,0,only 1 study has records for this trait
-Root external color (REC),,2,1,0,0,only 1 study has records for this trait
-Root sugar content (RSC),,2,1,0,0,only 1 study has records for this trait
-Leaf veins red color intensity (LVRCI),,2,1,0,0,only 1 study has records for this trait
-lm4897,,2,1,0,0,only 1 study has records for this trait
-lm6274,,2,1,0,0,only 1 study has records for this trait
 Ears number,,2,1,0,0,only 1 study has records for this trait
 Ear diameter 2,,2,1,0,0,only 1 study has records for this trait
 Ear diameter 4,,2,1,0,0,only 1 study has records for this trait
@@ -4434,12 +4155,8 @@ Kernel dept,,2,1,0,0,only 1 study has records for this trait
 Cob diameter 2,,2,1,0,0,only 1 study has records for this trait
 Rachis 2,,2,1,0,0,only 1 study has records for this trait
 NDVI_WW,,2,1,0,0,only 1 study has records for this trait
-Growth4,,2,1,0,0,only 1 study has records for this trait
-Growth8,,2,1,0,0,only 1 study has records for this trait
-Growth3,,2,1,0,0,only 1 study has records for this trait
-Asha,,2,1,0,0,only 1 study has records for this trait
-DrM,,2,1,0,0,only 1 study has records for this trait
 PCont,,2,1,2,0,only 1 study has records for this trait
+SDM,,2,1,1,0,only 1 study has records for this trait
 "KRN, CD",,2,1,2,0,only 1 study has records for this trait
 "ED, KRN",,2,1,2,0,only 1 study has records for this trait
 Total lignin,,2,1,1,0,only 1 study has records for this trait
@@ -4630,6 +4347,7 @@ n1384,,2,1,0,0,only 1 study has records for this trait
 n2068,,2,1,0,0,only 1 study has records for this trait
 Full inbred panel (1689 lines) analysis,,2,1,2,0,only 1 study has records for this trait
 NWA,,2,1,0,0,only 1 study has records for this trait
+Plant height (cm),,2,1,2,0,only 1 study has records for this trait
 CS11-WS-US a,,2,1,2,0,only 1 study has records for this trait
 CS11-WW-USa,,2,1,2,0,only 1 study has records for this trait
 CS12-WW (average from raw data),,2,1,2,0,only 1 study has records for this trait
@@ -4709,143 +4427,15 @@ Bin9.03,,1,1,0,0,only 1 study has records for this trait
 "¥FarmCPU=1, mrMLM=2, FASTmrMLM=3, FASTmrEMMA=4, pLARmEB=5, pKWmEB=6 and ISIS EM-BLASSO=7",,1,1,0,0,only 1 study has records for this trait
 "‡r2 (%): the proportion of total phenotypic variation explained by each QTN, GY (grain yield); AD (days to 50% anthesis)",,1,1,0,0,only 1 study has records for this trait
 "PC, PQ",,1,1,0,0,only 1 study has records for this trait
-Panicle_enclosure,,1,1,0,0,only 1 study has records for this trait
 a The absolute value the ratio of dominant and additive effect.,,1,1,0,0,only 1 study has records for this trait
 b The ratio of dominant and total variance.,,1,1,0,0,only 1 study has records for this trait
 c The allele substitution effect.,,1,1,0,0,only 1 study has records for this trait
-a SNPs on the left and right boundaries of variant.,,1,1,0,0,only 1 study has records for this trait
 c The minor allele frequency of variants. There showns the minimum MAF of all SNPs in this region.,,1,1,0,0,only 1 study has records for this trait
 Clomazone SPAD & Injury Rate,,1,1,0,0,only 1 study has records for this trait
 Flumioxazin SPAD & GWAS-meta (SPAD),,1,1,0,0,only 1 study has records for this trait
 Flumioxazin SPAD & GWAS-meta (Injury Rate),,1,1,0,0,only 1 study has records for this trait
 QTL-qMd3,,1,1,0,0,only 1 study has records for this trait
 QTL-qMd9,,1,1,0,0,only 1 study has records for this trait
-Expansion coefficient (EC),,1,1,0,0,only 1 study has records for this trait
-Percentage of unpopped seeds (PUS),,1,1,0,0,only 1 study has records for this trait
-gLTG1.3,,1,1,0,0,only 1 study has records for this trait
-gLTG1.1,,1,1,0,0,only 1 study has records for this trait
-Note: 2019_S: 2019 Summer; 2020_S: 2020 Summer. RGR: Relativ,,1,1,0,0,only 1 study has records for this trait
-Lu03_25720369,,1,1,0,0,only 1 study has records for this trait
-Lu07_2061590,,1,1,0,0,only 1 study has records for this trait
-Lu03_26447877,,1,1,0,0,only 1 study has records for this trait
-Lu06_13328461,,1,1,0,0,only 1 study has records for this trait
-Lu01_10588059,,1,1,0,0,only 1 study has records for this trait
-Lu05_13873867,,1,1,0,0,only 1 study has records for this trait
-Lu03_16958776,,1,1,0,0,only 1 study has records for this trait
-Lu04_15178685,,1,1,0,0,only 1 study has records for this trait
-Lu05_1853936,,1,1,0,0,only 1 study has records for this trait
-Lu04_193594,,1,1,0,0,only 1 study has records for this trait
-Lu04_12076818,,1,1,0,0,only 1 study has records for this trait
-Lu07_1625677,,1,1,0,0,only 1 study has records for this trait
-Lu02_4526997,,1,1,0,0,only 1 study has records for this trait
-Lu05_13783875,,1,1,0,0,only 1 study has records for this trait
-Lu02_21752266,,1,1,0,0,only 1 study has records for this trait
-Lu06_1935251,,1,1,0,0,only 1 study has records for this trait
-Lu09_7554199,,1,1,0,0,only 1 study has records for this trait
-Lu09_16956184,,1,1,0,0,only 1 study has records for this trait
-Lu01_3743383,,1,1,0,0,only 1 study has records for this trait
-Lu01_10099509,,1,1,0,0,only 1 study has records for this trait
-Lu03_25087235,,1,1,0,0,only 1 study has records for this trait
-Lu05_285281,,1,1,0,0,only 1 study has records for this trait
-Lu07_3130629,,1,1,0,0,only 1 study has records for this trait
-Lu09_17509381,,1,1,0,0,only 1 study has records for this trait
-Lu04_8901147,,1,1,0,0,only 1 study has records for this trait
-Lu01_25320812,,1,1,0,0,only 1 study has records for this trait
-Lu06_15926914,,1,1,0,0,only 1 study has records for this trait
-Lu03_19423426,,1,1,0,0,only 1 study has records for this trait
-Lu03_25577301,,1,1,0,0,only 1 study has records for this trait
-Lu04_19849582,,1,1,0,0,only 1 study has records for this trait
-Lu06_15152239,,1,1,0,0,only 1 study has records for this trait
-Lu03_12371782,,1,1,0,0,only 1 study has records for this trait
-Lu08_18395581,,1,1,0,0,only 1 study has records for this trait
-Lu09_809203,,1,1,0,0,only 1 study has records for this trait
-Lu02_5448811,,1,1,0,0,only 1 study has records for this trait
-Lu04_18087236,,1,1,0,0,only 1 study has records for this trait
-Lu02_3984384,,1,1,0,0,only 1 study has records for this trait
-Lu02_22966267,,1,1,0,0,only 1 study has records for this trait
-Lu05_5724521,,1,1,0,0,only 1 study has records for this trait
-Lu01_25320875,,1,1,0,0,only 1 study has records for this trait
-Lu03_19423386,,1,1,0,0,only 1 study has records for this trait
-Lu01_5723512,,1,1,0,0,only 1 study has records for this trait
-Lu02_22847296,,1,1,0,0,only 1 study has records for this trait
-Lu02_4526841,,1,1,0,0,only 1 study has records for this trait
-Lu01_1553082,,1,1,0,0,only 1 study has records for this trait
-Lu06_1027899,,1,1,0,0,only 1 study has records for this trait
-Lu06_17233382,,1,1,0,0,only 1 study has records for this trait
-Lu02_21781085,,1,1,0,0,only 1 study has records for this trait
-q100SW5.1,,1,1,0,0,only 1 study has records for this trait
-q100SW7.1,,1,1,0,0,only 1 study has records for this trait
-qSptL1 a,,1,1,0,0,only 1 study has records for this trait
-qSptL2 b,,1,1,0,0,only 1 study has records for this trait
-qSptL4 c,,1,1,0,0,only 1 study has records for this trait
-qSptW1 a,,1,1,0,0,only 1 study has records for this trait
-qSptW2 b,,1,1,0,0,only 1 study has records for this trait
-qSptW5 c,,1,1,0,0,only 1 study has records for this trait
-qRED2 e,,1,1,0,0,only 1 study has records for this trait
-qRED4 d,,1,1,0,0,only 1 study has records for this trait
-qSpdL3 f,,1,1,0,0,only 1 study has records for this trait
-qSpdTD2 f,,1,1,0,0,only 1 study has records for this trait
-qSpdMD2 e,,1,1,0,0,only 1 study has records for this trait
-qSpdBD1 e,,1,1,0,0,only 1 study has records for this trait
-qPdL1 d,,1,1,0,0,only 1 study has records for this trait
-qPdD1 b,,1,1,0,0,only 1 study has records for this trait
-qPH1 h,,1,1,0,0,only 1 study has records for this trait
-qLL6 g,,1,1,0,0,only 1 study has records for this trait
-qLW2 b,,1,1,0,0,only 1 study has records for this trait
-qLW3 h,,1,1,0,0,only 1 study has records for this trait
-qLW5 g,,1,1,0,0,only 1 study has records for this trait
-Fresh biomass,,1,1,0,0,only 1 study has records for this trait
-Sexual maturity,,1,1,0,0,only 1 study has records for this trait
-Stem diameter average,,1,1,0,0,only 1 study has records for this trait
-Canopy diameter,,1,1,0,0,only 1 study has records for this trait
-CC_238,,1,1,0,0,only 1 study has records for this trait
-CC_205,,1,1,0,0,only 1 study has records for this trait
-CC_212,,1,1,0,0,only 1 study has records for this trait
-CC_225,,1,1,0,0,only 1 study has records for this trait
-CC_258,,1,1,0,0,only 1 study has records for this trait
-CC_220,,1,1,0,0,only 1 study has records for this trait
-Leaf: intensity of green colour,,1,1,0,0,only 1 study has records for this trait
-OAR1_295631193.1,,1,1,0,0,only 1 study has records for this trait
-s70811.1,,1,1,0,0,only 1 study has records for this trait
-oar3_OAR3_205317699,,1,1,0,0,only 1 study has records for this trait
-oar3_OAR3_51629320,,1,1,0,0,only 1 study has records for this trait
-oar3_OAR5_20685591,,1,1,0,0,only 1 study has records for this trait
-oar3_OAR6_76493072,,1,1,0,0,only 1 study has records for this trait
-OAR10_10753846.1,,1,1,0,0,only 1 study has records for this trait
-OAR10_19917915.1,,1,1,0,0,only 1 study has records for this trait
-OAR1_261110486.1,,1,1,0,0,only 1 study has records for this trait
-OAR2_146559731.1,,1,1,0,0,only 1 study has records for this trait
-oar3_OAR2_15224729,,1,1,0,0,only 1 study has records for this trait
-OAR3_207261036.1,,1,1,0,0,only 1 study has records for this trait
-OAR4_19365053.1,,1,1,0,0,only 1 study has records for this trait
-oar3_OAR10_11050844,,1,1,0,0,only 1 study has records for this trait
-OAR1_275933888.1,,1,1,0,0,only 1 study has records for this trait
-OAR1_74623022.1,,1,1,0,0,only 1 study has records for this trait
-s34287.1,,1,1,0,0,only 1 study has records for this trait
-s71272.1,,1,1,0,0,only 1 study has records for this trait
-OAR2_70498239.1,,1,1,0,0,only 1 study has records for this trait
-OAR3_95542489.1,,1,1,0,0,only 1 study has records for this trait
-oar3_OAR3_151363534,,1,1,0,0,only 1 study has records for this trait
-s51044.1,,1,1,0,0,only 1 study has records for this trait
-OAR5_78691693.1,,1,1,0,0,only 1 study has records for this trait
-oar3_OAR6_47319130,,1,1,0,0,only 1 study has records for this trait
-s07104.1,,1,1,0,0,only 1 study has records for this trait
-OAR10_17813468.1,,1,1,0,0,only 1 study has records for this trait
-Polarity,,1,1,0,0,only 1 study has records for this trait
-SL/GR/GI,,1,1,0,0,only 1 study has records for this trait
-SL/GI,,1,1,0,0,only 1 study has records for this trait
-RL/SL/GP,,1,1,0,0,only 1 study has records for this trait
-SL/GP,,1,1,0,0,only 1 study has records for this trait
-SL/RL,,1,1,0,0,only 1 study has records for this trait
-GI/GR,,1,1,0,0,only 1 study has records for this trait
-SL/GR/GI/GP,,1,1,0,0,only 1 study has records for this trait
-germination index,,1,1,0,0,only 1 study has records for this trait
-SL/RL/GP/GI,,1,1,0,0,only 1 study has records for this trait
-GI/GR/SL,,1,1,0,0,only 1 study has records for this trait
-GI/SL,,1,1,0,0,only 1 study has records for this trait
-SL/GR,,1,1,0,0,only 1 study has records for this trait
-GP/SL,,1,1,0,0,only 1 study has records for this trait
-GR/RL,,1,1,0,0,only 1 study has records for this trait
 qPH1-1W,,1,1,0,0,only 1 study has records for this trait
 qPH2-1W,,1,1,0,0,only 1 study has records for this trait
 qPH2-2W,,1,1,0,0,only 1 study has records for this trait
@@ -4935,35 +4525,12 @@ Asi10b,,1,1,0,0,only 1 study has records for this trait
 Asi3a,,1,1,0,0,only 1 study has records for this trait
 Asi3b,,1,1,0,0,only 1 study has records for this trait
 R T 2 (%),,1,1,0,0,only 1 study has records for this trait
-rMQTL1.1,,1,1,0,0,only 1 study has records for this trait
-rMQTL1.2,,1,1,0,0,only 1 study has records for this trait
-rMQTL1.3,,1,1,0,0,only 1 study has records for this trait
-rMQTL2.1,,1,1,0,0,only 1 study has records for this trait
-rMQTL2.2,,1,1,0,0,only 1 study has records for this trait
-rMQTL2.3,,1,1,0,0,only 1 study has records for this trait
-rMQTL3.1,,1,1,0,0,only 1 study has records for this trait
-rMQTL3.2,,1,1,0,0,only 1 study has records for this trait
-rMQTL3.3,,1,1,0,0,only 1 study has records for this trait
-rMQTL4.1,,1,1,0,0,only 1 study has records for this trait
-rMQTL5.1,,1,1,0,0,only 1 study has records for this trait
-rMQTL5.2,,1,1,0,0,only 1 study has records for this trait
-rMQTL6.1,,1,1,0,0,only 1 study has records for this trait
-rMQTL6.2,,1,1,0,0,only 1 study has records for this trait
-rMQTL7.1,,1,1,0,0,only 1 study has records for this trait
-rMQTL7.2,,1,1,0,0,only 1 study has records for this trait
-rMQTL7.3,,1,1,0,0,only 1 study has records for this trait
-rMQTL8.1,,1,1,0,0,only 1 study has records for this trait
-rMQTL8.2,,1,1,0,0,only 1 study has records for this trait
-rMQTL8.3,,1,1,0,0,only 1 study has records for this trait
-rMQTL9.1,,1,1,0,0,only 1 study has records for this trait
 QTLGLSchr1,,1,1,0,0,only 1 study has records for this trait
 QTLGLSchr6,,1,1,0,0,only 1 study has records for this trait
 QTLGLSchr7,,1,1,0,0,only 1 study has records for this trait
 QTLGLSchr8,,1,1,0,0,only 1 study has records for this trait
 q2.09HR,,1,1,0,0,only 1 study has records for this trait
 q5.03HR,,1,1,0,0,only 1 study has records for this trait
-C20:3n6,,1,1,0,0,only 1 study has records for this trait
-C18:3n-3,,1,1,0,0,only 1 study has records for this trait
 qVb1‐1,,1,1,0,0,only 1 study has records for this trait
 qVb1‐2,,1,1,0,0,only 1 study has records for this trait
 qVb2‐1,,1,1,0,0,only 1 study has records for this trait
@@ -5003,7 +4570,6 @@ b LOD: Log10-likelihood value.,,1,1,0,0,only 1 study has records for this trait
 d Additive effect: The negative value of additive effect ind,,1,1,0,0,only 1 study has records for this trait
 e PC: Physical coordinate,,1,1,0,0,only 1 study has records for this trait
 f GC: Genetic coordinate.,,1,1,0,0,only 1 study has records for this trait
-Cellulose,,1,1,0,0,only 1 study has records for this trait
 4dPRL6–1,,1,1,0,0,only 1 study has records for this trait
 4dPSC1–1,,1,1,0,0,only 1 study has records for this trait
 4dPSC1–2,,1,1,0,0,only 1 study has records for this trait
@@ -5040,9 +4606,6 @@ Cellulose,,1,1,0,0,only 1 study has records for this trait
 14dTRV8–1,,1,1,0,0,only 1 study has records for this trait
 14d ARD1–1,,1,1,0,0,only 1 study has records for this trait
 14dARD8–1,,1,1,0,0,only 1 study has records for this trait
-1@45.1,,1,1,0,0,only 1 study has records for this trait
-4@92.8,,1,1,0,0,only 1 study has records for this trait
-9@45.9,,1,1,0,0,only 1 study has records for this trait
 qRps1–1,,1,1,0,0,only 1 study has records for this trait
 qRps4–1,,1,1,0,0,only 1 study has records for this trait
 qRps5–1,,1,1,0,0,only 1 study has records for this trait
@@ -5168,25 +4731,9 @@ qKWPES9-5,,1,1,0,0,only 1 study has records for this trait
 qKWPES10-1,,1,1,0,0,only 1 study has records for this trait
 qKWPES10-2,,1,1,0,0,only 1 study has records for this trait
 qKWPES10-3,,1,1,0,0,only 1 study has records for this trait
-SS,,1,1,0,0,only 1 study has records for this trait
-SSD,,1,1,0,0,only 1 study has records for this trait
-WS,,1,1,0,0,only 1 study has records for this trait
 DFA 8–5,,1,1,0,0,only 1 study has records for this trait
 "Notes: Chra, Chromsome; LODb, Logarithm of odds for each QTL; LOD(AbyE)c , the logarithm of odds for the interaction of",,1,1,0,0,only 1 study has records for this trait
 Flowering related traits in platform,,1,1,0,0,only 1 study has records for this trait
-101.5–113.3,,1,1,0,0,only 1 study has records for this trait
-8.1–17.4,,1,1,0,0,only 1 study has records for this trait
-81.6–99.7,,1,1,0,0,only 1 study has records for this trait
-187.4–193.1,,1,1,0,0,only 1 study has records for this trait
-137.9–147.2,,1,1,0,0,only 1 study has records for this trait
-132.5–133.9,,1,1,0,0,only 1 study has records for this trait
-44.0–47.5,,1,1,0,0,only 1 study has records for this trait
-122.0–138.8,,1,1,0,0,only 1 study has records for this trait
-122.2–138.8,,1,1,0,0,only 1 study has records for this trait
-0–22.9,,1,1,0,0,only 1 study has records for this trait
-107.4–113.3,,1,1,0,0,only 1 study has records for this trait
-63.7–77.4,,1,1,0,0,only 1 study has records for this trait
-IV,,1,1,0,0,only 1 study has records for this trait
 CZL0723 × CZL0724–Pop5,,1,1,0,0,only 1 study has records for this trait
 qRDWv3-1-1,,1,1,0,0,only 1 study has records for this trait
 qRDW/SDWv3-1-1,,1,1,0,0,only 1 study has records for this trait
@@ -5222,14 +4769,6 @@ qFERzp5.116,,1,1,0,0,only 1 study has records for this trait
 qFERzp7.034,,1,1,0,0,only 1 study has records for this trait
 DC + LS + RSF,,1,1,0,0,only 1 study has records for this trait
 DC + RSF,,1,1,0,0,only 1 study has records for this trait
-2020-qsg4.1,,1,1,0,0,only 1 study has records for this trait
-2020-qsg5.1,,1,1,0,0,only 1 study has records for this trait
-2020-qsg5.2,,1,1,0,0,only 1 study has records for this trait
-2020-qsg6.1,,1,1,0,0,only 1 study has records for this trait
-2021-qsg2.1,,1,1,0,0,only 1 study has records for this trait
-2021-qsg5.1,,1,1,0,0,only 1 study has records for this trait
-2021-qsg6.1,,1,1,0,0,only 1 study has records for this trait
-2021-qsg8.1,,1,1,0,0,only 1 study has records for this trait
 Grain yield Opt,,1,1,0,0,only 1 study has records for this trait
 Grain nickel concentration,,1,1,0,0,only 1 study has records for this trait
 Grain molybdenum concentration,,1,1,0,0,only 1 study has records for this trait
@@ -5240,61 +4779,15 @@ root system width,TO:0001057,1,1,0,0,only 1 study has records for this trait
 Average root diameter,,1,1,0,0,only 1 study has records for this trait
 percent germination,TO:0010001,1,1,0,0,only 1 study has records for this trait
 shoot system phosphorus content,TO:0020114,1,1,0,0,only 1 study has records for this trait
+L*,,1,1,0,0,only 1 study has records for this trait
 Striga count at 8 WAP,,1,1,0,0,only 1 study has records for this trait
 "Supplementary Table 3 Significant SNPs detected for days to silking, plant height and seed-set and the proportion of ex",,1,1,0,0,only 1 study has records for this trait
+Q1,,1,1,0,0,only 1 study has records for this trait
+Q2,,1,1,0,0,only 1 study has records for this trait
+Q3,,1,1,0,0,only 1 study has records for this trait
 Q4,,1,1,0,0,only 1 study has records for this trait
 Q5,,1,1,0,0,only 1 study has records for this trait
 Tips,,1,1,0,0,only 1 study has records for this trait
-np4769,,1,1,0,0,only 1 study has records for this trait
-np4774,,1,1,0,0,only 1 study has records for this trait
-np4819,,1,1,0,0,only 1 study has records for this trait
-np1699,,1,1,0,0,only 1 study has records for this trait
-np1697,,1,1,0,0,only 1 study has records for this trait
-lm3672,,1,1,0,0,only 1 study has records for this trait
-hk579,,1,1,0,0,only 1 study has records for this trait
-lm5382,,1,1,0,0,only 1 study has records for this trait
-lm3891,,1,1,0,0,only 1 study has records for this trait
-hk574,,1,1,0,0,only 1 study has records for this trait
-np3798,,1,1,0,0,only 1 study has records for this trait
-lm4904,,1,1,0,0,only 1 study has records for this trait
-lm6426,,1,1,0,0,only 1 study has records for this trait
-lm3920,,1,1,0,0,only 1 study has records for this trait
-np4264,,1,1,0,0,only 1 study has records for this trait
-lm4881,,1,1,0,0,only 1 study has records for this trait
-lm4900,,1,1,0,0,only 1 study has records for this trait
-hk328,,1,1,0,0,only 1 study has records for this trait
-lm2614,,1,1,0,0,only 1 study has records for this trait
-np3880,,1,1,0,0,only 1 study has records for this trait
-hk24,,1,1,0,0,only 1 study has records for this trait
-lm5526,,1,1,0,0,only 1 study has records for this trait
-lm130,,1,1,0,0,only 1 study has records for this trait
-lm3155,,1,1,0,0,only 1 study has records for this trait
-lm3936,,1,1,0,0,only 1 study has records for this trait
-lm3525,,1,1,0,0,only 1 study has records for this trait
-np2247,,1,1,0,0,only 1 study has records for this trait
-lm5533,,1,1,0,0,only 1 study has records for this trait
-lm5819,,1,1,0,0,only 1 study has records for this trait
-np5097,,1,1,0,0,only 1 study has records for this trait
-np5669,,1,1,0,0,only 1 study has records for this trait
-np5643,,1,1,0,0,only 1 study has records for this trait
-np5885,,1,1,0,0,only 1 study has records for this trait
-np528,,1,1,0,0,only 1 study has records for this trait
-np151,,1,1,0,0,only 1 study has records for this trait
-hk587,,1,1,0,0,only 1 study has records for this trait
-np162,,1,1,0,0,only 1 study has records for this trait
-np128,,1,1,0,0,only 1 study has records for this trait
-lm5824,,1,1,0,0,only 1 study has records for this trait
-np5681,,1,1,0,0,only 1 study has records for this trait
-np5677,,1,1,0,0,only 1 study has records for this trait
-lm489,,1,1,0,0,only 1 study has records for this trait
-lm3456,,1,1,0,0,only 1 study has records for this trait
-np359,,1,1,0,0,only 1 study has records for this trait
-np357,,1,1,0,0,only 1 study has records for this trait
-lm483,,1,1,0,0,only 1 study has records for this trait
-lm484,,1,1,0,0,only 1 study has records for this trait
-lm417,,1,1,0,0,only 1 study has records for this trait
-np4773,,1,1,0,0,only 1 study has records for this trait
-DBH growth per year,,1,1,0,0,only 1 study has records for this trait
 pc1_c1,,1,1,0,0,only 1 study has records for this trait
 pc1_c2,,1,1,0,0,only 1 study has records for this trait
 pc2_c1,,1,1,0,0,only 1 study has records for this trait
@@ -5307,39 +4800,12 @@ pc2_m1,,1,1,0,0,only 1 study has records for this trait
 pc2_m2,,1,1,0,0,only 1 study has records for this trait
 pc2_m3,,1,1,0,0,only 1 study has records for this trait
 pc3_m1,,1,1,0,0,only 1 study has records for this trait
-S_Vung_CA1511,,1,1,0,0,only 1 study has records for this trait
-S_Vung_CA1513,,1,1,0,0,only 1 study has records for this trait
-S_Vung_CA1519,,1,1,0,0,only 1 study has records for this trait
-S_Vung_CA1838,,1,1,0,0,only 1 study has records for this trait
-S_Vung_CA1840,,1,1,0,0,only 1 study has records for this trait
-S_Vung_CA2146,,1,1,0,0,only 1 study has records for this trait
-Growth1,,1,1,0,0,only 1 study has records for this trait
-Growth6,,1,1,0,0,only 1 study has records for this trait
-q‐Zea‐1‐JF,,1,1,0,0,only 1 study has records for this trait
-q‐Crt‐1‐JF,,1,1,0,0,only 1 study has records for this trait
-q‐Lut‐1‐JF,,1,1,0,0,only 1 study has records for this trait
-q‐Zea‐5‐JF,,1,1,0,0,only 1 study has records for this trait
-q‐Tot‐8‐JF,,1,1,0,0,only 1 study has records for this trait
-q‐Cryp‐8‐JF,,1,1,0,0,only 1 study has records for this trait
-q‐Crt‐8‐JF,,1,1,0,0,only 1 study has records for this trait
-q‐Vio‐8‐JF,,1,1,0,0,only 1 study has records for this trait
-q‐Cryp‐8‐CJ,,1,1,0,0,only 1 study has records for this trait
-q‐Crt‐8‐CJ,,1,1,0,0,only 1 study has records for this trait
-q‐Vio‐8‐CJ,,1,1,0,0,only 1 study has records for this trait
-q‐Lut‐8‐CJ,,1,1,0,0,only 1 study has records for this trait
-q‐Tot‐8‐CJ,,1,1,0,0,only 1 study has records for this trait
-q‐Crt‐3‐IJ,,1,1,0,0,only 1 study has records for this trait
-q‐Cryp‐8‐IJ,,1,1,0,0,only 1 study has records for this trait
-q‐Crt‐8‐IJ,,1,1,0,0,only 1 study has records for this trait
-q‐Lut‐8‐IJ,,1,1,0,0,only 1 study has records for this trait
-q‐Tot‐8‐IJ,,1,1,0,0,only 1 study has records for this trait
 MQTL1.8,,1,1,0,0,only 1 study has records for this trait
 MQTL1.9,,1,1,0,0,only 1 study has records for this trait
 MQTL5.4,,1,1,0,0,only 1 study has records for this trait
 MQTL5.5,,1,1,0,0,only 1 study has records for this trait
 MQTL5.7,,1,1,0,0,only 1 study has records for this trait
 MQTL5.8,,1,1,0,0,only 1 study has records for this trait
-Glucan,,1,1,0,0,only 1 study has records for this trait
 CRA1,,1,1,0,0,only 1 study has records for this trait
 CRA2,,1,1,0,0,only 1 study has records for this trait
 CRA3,,1,1,0,0,only 1 study has records for this trait
@@ -5383,47 +4849,6 @@ SPAD1,,1,1,0,0,only 1 study has records for this trait
 SPAD2,,1,1,0,0,only 1 study has records for this trait
 SPAD3,,1,1,0,0,only 1 study has records for this trait
 SPAD4,,1,1,0,0,only 1 study has records for this trait
-ht-2.1,,1,1,0,0,only 1 study has records for this trait
-ht-5.1,,1,1,0,0,only 1 study has records for this trait
-ht-7.1,,1,1,0,0,only 1 study has records for this trait
-sb-2.1,,1,1,0,0,only 1 study has records for this trait
-sb-3.1,,1,1,0,0,only 1 study has records for this trait
-sb-4.1,,1,1,0,0,only 1 study has records for this trait
-sb-7.1,,1,1,0,0,only 1 study has records for this trait
-ln-2.1,,1,1,0,0,only 1 study has records for this trait
-ht-2.2,,1,1,0,0,only 1 study has records for this trait
-ht-7.2,,1,1,0,0,only 1 study has records for this trait
-sa-2.1,,1,1,0,0,only 1 study has records for this trait
-sa-3.1,,1,1,0,0,only 1 study has records for this trait
-sa-7.1,,1,1,0,0,only 1 study has records for this trait
-ln-2.2,,1,1,0,0,only 1 study has records for this trait
-pw-1.1,,1,1,0,0,only 1 study has records for this trait
-pw-2.1,,1,1,0,0,only 1 study has records for this trait
-pw-4.1,,1,1,0,0,only 1 study has records for this trait
-pw-7.1,,1,1,0,0,only 1 study has records for this trait
-pw-8.1,,1,1,0,0,only 1 study has records for this trait
-pl-2.1,,1,1,0,0,only 1 study has records for this trait
-pl-3.1,,1,1,0,0,only 1 study has records for this trait
-pl-7.1,,1,1,0,0,only 1 study has records for this trait
-spc2-2.1,,1,1,0,0,only 1 study has records for this trait
-spc2-3.1,,1,1,0,0,only 1 study has records for this trait
-rl-1.1,,1,1,0,0,only 1 study has records for this trait
-rl-3.1,,1,1,0,0,only 1 study has records for this trait
-rl-7.1,,1,1,0,0,only 1 study has records for this trait
-rb-2.1,,1,1,0,0,only 1 study has records for this trait
-rb-7.1,,1,1,0,0,only 1 study has records for this trait
-rl-1.2,,1,1,0,0,only 1 study has records for this trait
-rl-2.1,,1,1,0,0,only 1 study has records for this trait
-rl-3.2,,1,1,0,0,only 1 study has records for this trait
-rl-4.1,,1,1,0,0,only 1 study has records for this trait
-ra-2.1,,1,1,0,0,only 1 study has records for this trait
-ra-4.1,,1,1,0,0,only 1 study has records for this trait
-rpc2-2.1,,1,1,0,0,only 1 study has records for this trait
-rpc2-3.1,,1,1,0,0,only 1 study has records for this trait
-rpc2-7.1,,1,1,0,0,only 1 study has records for this trait
-rpc3-7.1,,1,1,0,0,only 1 study has records for this trait
-TAc,,1,1,0,0,only 1 study has records for this trait
-AnC,,1,1,0,0,only 1 study has records for this trait
 20ER,,1,1,0,0,only 1 study has records for this trait
 17BLUP chlorophyll content,,1,1,1,0,only 1 study has records for this trait
 17FS chlorophyll content,,1,1,1,0,only 1 study has records for this trait
