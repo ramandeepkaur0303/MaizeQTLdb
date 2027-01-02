@@ -15,6 +15,7 @@ import { useAssemblyView } from '../lib/assemblyView'
 import { Region, chrOfGene, findGenes, recordRegion } from '../lib/expression'
 import CandidateGeneCell from '../components/CandidateGeneCell'
 import { useCSV } from '../lib/useCSV'
+import { loadCSV } from '../lib/csv'
 import { QTLRecord, EpistaticRecord, MetaQTLRecord, CandidateGeneRecord } from '../lib/types'
 import { columns as epistaticColumns } from './EpistaticPage'
 import { columns as metaColumns } from './MetaQTLPage'
@@ -218,6 +219,18 @@ export default function AdvancedSearch() {
     setParams(next, { replace: true })
   }, [f, setParams])
 
+  // No record of this crop carries a curator's multi-trait flag; its multi-trait loci are the ones found
+  // within studies (the Multi-trait page). Their records are what "Multi-trait only" keeps. Loaded on first use.
+  const [within, setWithin] = useState<Set<string> | null>(null)
+  useEffect(() => {
+    if (!f.multiTraitOnly || within) return
+    let live = true
+    loadCSV<{ record_ids?: string }>('multitrait_within_study.csv')
+      .then((rows) => live && setWithin(new Set(rows.flatMap((w) => (w.record_ids ?? '').split(/[;\s]+/).filter(Boolean)))))
+      .catch(() => live && setWithin(new Set()))
+    return () => { live = false }
+  }, [f.multiTraitOnly, within])
+
   const data = useMemo<Row[]>(
     () => records.map((r) => ({ ...r, category: normalizeTrait(r), sub_trait: normalizeSubTrait(r) ?? '' })),
     [records]
@@ -335,7 +348,7 @@ export default function AdvancedSearch() {
         if (raw === '' || Number.isNaN(p) || p < pMin || p > pMax) return false
       }
       if ((f.hasCandidateGene || intent.gene) && !String(r.candidate_gene ?? '').trim()) return false
-      if (f.multiTraitOnly && !isMultiTraitQTL(r)) return false
+      if (f.multiTraitOnly && !isMultiTraitQTL(r) && !within?.has(r.id)) return false
       if (locus0) {
         // a gene id also matches records that name it as their candidate
         const named = locus0.gene && String(r.candidate_gene ?? '').toLowerCase().includes(locus0.gene.toLowerCase())
@@ -346,7 +359,7 @@ export default function AdvancedSearch() {
       return true
     })
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, picks, intent, locus, valid])
+  }, [data, picks, intent, locus, valid, within])
 
   // The same free text and chromosome, applied to the other datasets.
   const chrOk = (c?: string) =>
